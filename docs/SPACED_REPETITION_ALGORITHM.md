@@ -1,0 +1,3 @@
+# Spaced repetition algorithm
+
+The starter scheduler is a transparent heuristic in `reviewFlashcard`, not a claim of validated retention or an exact SM-2 implementation. Again resets repetitions and schedules 10 minutes; Hard schedules at least 1 day and modestly scales an existing interval; Good starts at 1 day, then 6 days, then rounds interval × ease; Easy starts at 4 days, then 8 days, then rounds interval × ease × 1.3. Ease is bounded 1.3–3 and updates after Good/Easy. Time is stored as ISO UTC. Tests verify initial ratings. No research validation, timezone-specific reminder, lapse analytics or notification service exists.

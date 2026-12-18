@@ -1,0 +1,3 @@
+# Phase 5 verification (Phase 6 prerequisite)
+
+The Phase 5 report and browser evidence were inspected before Phase 6 edits. Existing validation scripts and the production browser fixture are run for this checkpoint; prior artifacts are retained under `docs/evidence/`. See [Phase 5 report](PHASE_5_COMPLETION_REPORT.md), [Phase 5 browser log](evidence/phase5-browser.jsonl), and [medical validation](MEDICAL_VALIDATION_REPORT.md). The two lesson modules remain Draft and their geometry references are empty. Phase 5 did not implement pathology meshes or clinical review. Current run outcomes are recorded in [test results](TEST_RESULTS.md). This is not a claim that every prior feature received manual clinical or device certification.

@@ -1,0 +1,1950 @@
+{
+  "scope": "Representative Chrome desktop journeys and observed screen controls. A visible control entry only establishes presence.",
+  "features": [
+    {
+      "id": "navigation",
+      "screen": "Home \u00b7 Library \u00b7 Explore",
+      "source": "app/studio-shell.tsx",
+      "expectedBehavior": "Switch screens and browse datasets.",
+      "actualTestedBehavior": "Chrome pointer navigation reached all three screens.",
+      "unitTest": "not-mapped",
+      "integrationTest": "passed",
+      "endToEndTest": "passed",
+      "manualVerification": "not-run",
+      "productionVerification": "passed",
+      "limitations": "Loading failure covered separately.",
+      "medicalReview": "not-applicable",
+      "releaseBlocker": "no-known-blocker-in-tested-path",
+      "evidence": "../evidence/rescue/release-interactions.jsonl"
+    },
+    {
+      "id": "geometry",
+      "screen": "Explore",
+      "source": "app/scene.tsx",
+      "expectedBehavior": "Load and draw the selected model.",
+      "actualTestedBehavior": "The primary view rendered and both model manifests were exercised.",
+      "unitTest": "covered-in-repository-suite",
+      "integrationTest": "passed",
+      "endToEndTest": "passed",
+      "manualVerification": "not-run",
+      "productionVerification": "passed",
+      "limitations": "Physical devices and browser matrix remain open.",
+      "medicalReview": "pending",
+      "releaseBlocker": "no-known-blocker-in-tested-path",
+      "evidence": "../evidence/rescue/release-benchmark.jsonl"
+    },
+    {
+      "id": "search",
+      "screen": "Explore \u00b7 command palette",
+      "source": "app/local-search.ts",
+      "expectedBehavior": "Find a matching anatomy term and inspect it.",
+      "actualTestedBehavior": "Femur and uterus were selected and named in browser evidence.",
+      "unitTest": "not-mapped",
+      "integrationTest": "passed",
+      "endToEndTest": "passed",
+      "manualVerification": "not-run",
+      "productionVerification": "passed",
+      "limitations": "Every synonym, source ID, and format was not verified.",
+      "medicalReview": "pending",
+      "releaseBlocker": "no-known-blocker-in-tested-path",
+      "evidence": "../evidence/rescue/release-benchmark.jsonl"
+    },
+    {
+      "id": "selection",
+      "screen": "Explore",
+      "source": "app/scene.tsx",
+      "expectedBehavior": "Select visible geometry and show its inspector.",
+      "actualTestedBehavior": "Named canvas and search picks succeeded; right-click and selection stayed separate.",
+      "unitTest": "not-mapped",
+      "integrationTest": "passed",
+      "endToEndTest": "passed",
+      "manualVerification": "not-run",
+      "productionVerification": "passed",
+      "limitations": "Occluded anatomy and every clipping combination remain open.",
+      "medicalReview": "pending",
+      "releaseBlocker": "no-known-blocker-in-tested-path",
+      "evidence": "../evidence/rescue/release-benchmark.jsonl"
+    },
+    {
+      "id": "visibility",
+      "screen": "Explore \u00b7 Viewer tools",
+      "source": "app/page.tsx",
+      "expectedBehavior": "Change visible systems, isolate and recover hidden anatomy.",
+      "actualTestedBehavior": "Sensory peel and Undo passed in the targeted run. One extended run missed the Undo postcondition. A repeated run passed with a confirmed history change.",
+      "unitTest": "covered-in-repository-suite",
+      "integrationTest": "passed-with-limitations",
+      "endToEndTest": "passed-with-limitations",
+      "manualVerification": "not-run",
+      "productionVerification": "passed-with-limitations",
+      "limitations": "Coverage is representative across systems.",
+      "medicalReview": "pending",
+      "releaseBlocker": "needs-repeated-verification",
+      "evidence": "../evidence/rescue/release-interactions.jsonl"
+    },
+    {
+      "id": "camera",
+      "screen": "Explore \u00b7 Viewer tools",
+      "source": "app/scene.tsx",
+      "expectedBehavior": "Orbit and change projection.",
+      "actualTestedBehavior": "Drag orbit, wheel zoom and Shift-drag pan each changed rendered pixels. Auto-orbit is profiled separately.",
+      "unitTest": "not-mapped",
+      "integrationTest": "passed",
+      "endToEndTest": "passed",
+      "manualVerification": "not-run",
+      "productionVerification": "passed",
+      "limitations": "Physical trackpad pan and touch pinch unverified.",
+      "medicalReview": "not-applicable",
+      "releaseBlocker": "no-known-blocker-in-tested-path",
+      "evidence": "../evidence/rescue/acceptance-repeat.jsonl"
+    },
+    {
+      "id": "explosion",
+      "screen": "Explore \u00b7 Viewer tools",
+      "source": "app/viewer-controls.tsx",
+      "expectedBehavior": "Explode by scope and reassemble.",
+      "actualTestedBehavior": "The active group reached 80% and returned to 0%.",
+      "unitTest": "not-mapped",
+      "integrationTest": "passed",
+      "endToEndTest": "passed",
+      "manualVerification": "not-run",
+      "productionVerification": "passed",
+      "limitations": "Every scope and direction pair was not tested.",
+      "medicalReview": "not-applicable",
+      "releaseBlocker": "no-known-blocker-in-tested-path",
+      "evidence": "../evidence/rescue/extended-viewer.jsonl"
+    },
+    {
+      "id": "materials",
+      "screen": "Viewer tools",
+      "source": "app/viewer-controls.tsx",
+      "expectedBehavior": "Adjust opacity and appearance of the drawing.",
+      "actualTestedBehavior": "X-ray and keep-selection-opaque controls were exercised in the viewer sequence.",
+      "unitTest": "not-mapped",
+      "integrationTest": "passed-with-limitations",
+      "endToEndTest": "passed-with-limitations",
+      "manualVerification": "not-run",
+      "productionVerification": "passed-with-limitations",
+      "limitations": "Per-material visual correctness needs a screenshot comparison.",
+      "medicalReview": "not-applicable",
+      "releaseBlocker": "broader-coverage-required",
+      "evidence": "../evidence/rescue/extended-viewer.jsonl"
+    },
+    {
+      "id": "planes",
+      "screen": "Viewer tools",
+      "source": "app/viewer-controls.tsx",
+      "expectedBehavior": "Apply clipping settings to visible geometry.",
+      "actualTestedBehavior": "Oblique controls, saved clip and different scene output were exercised.",
+      "unitTest": "covered-in-repository-suite",
+      "integrationTest": "passed",
+      "endToEndTest": "passed",
+      "manualVerification": "not-run",
+      "productionVerification": "passed",
+      "limitations": "All plane and thickness combinations and medical interpretation remain unverified.",
+      "medicalReview": "not-applicable",
+      "releaseBlocker": "no-known-blocker-in-tested-path",
+      "evidence": "../evidence/rescue/extended-viewer.jsonl"
+    },
+    {
+      "id": "measure-distance",
+      "screen": "Explore \u00b7 Workspace",
+      "source": "app/page.tsx",
+      "expectedBehavior": "Pick two surfaces and show a distance.",
+      "actualTestedBehavior": "Two canvas surface picks produced a distance label, then Clear measurements removed it from workspace and viewport.",
+      "unitTest": "not-mapped",
+      "integrationTest": "passed",
+      "endToEndTest": "passed",
+      "manualVerification": "not-run",
+      "productionVerification": "passed",
+      "limitations": "No clinical calibration.",
+      "medicalReview": "pending",
+      "releaseBlocker": "no-known-blocker-in-tested-path",
+      "evidence": "../evidence/rescue/extended-viewer.jsonl"
+    },
+    {
+      "id": "measure-angle",
+      "screen": "Workspace",
+      "source": "app/workspace-data.ts",
+      "expectedBehavior": "Compute an angle from three points.",
+      "actualTestedBehavior": "Source and math path present.",
+      "unitTest": "covered-in-repository-suite",
+      "integrationTest": "not-run",
+      "endToEndTest": "not-run",
+      "manualVerification": "not-run",
+      "productionVerification": "not-run",
+      "limitations": "Dedicated three-point browser journey outstanding.",
+      "medicalReview": "pending",
+      "releaseBlocker": "broader-coverage-required",
+      "evidence": "../evidence/rescue/unit-validation.log"
+    },
+    {
+      "id": "annotation",
+      "screen": "Workspace",
+      "source": "app/workspace-panel.tsx",
+      "expectedBehavior": "Create a pin or stroke and preserve previous work.",
+      "actualTestedBehavior": "Pin, undo, redo, drawing and Escape cancellation exercised.",
+      "unitTest": "not-mapped",
+      "integrationTest": "passed",
+      "endToEndTest": "passed",
+      "manualVerification": "not-run",
+      "productionVerification": "passed",
+      "limitations": "All annotation variants and touch cancellation not tested.",
+      "medicalReview": "not-applicable",
+      "releaseBlocker": "no-known-blocker-in-tested-path",
+      "evidence": "../evidence/rescue/extended-viewer.jsonl"
+    },
+    {
+      "id": "workspace",
+      "screen": "Workspace",
+      "source": "app/workspace-data.ts",
+      "expectedBehavior": "Save, restore and exchange a workspace.",
+      "actualTestedBehavior": "Saved workspace reopened and round-tripped through a downloaded JSON file.",
+      "unitTest": "covered-in-repository-suite",
+      "integrationTest": "passed",
+      "endToEndTest": "passed",
+      "manualVerification": "not-run",
+      "productionVerification": "passed",
+      "limitations": "Device-wide backup and cross-version compatibility need broader testing.",
+      "medicalReview": "not-applicable",
+      "releaseBlocker": "no-known-blocker-in-tested-path",
+      "evidence": "../evidence/rescue/extended-viewer.jsonl"
+    },
+    {
+      "id": "comparison",
+      "screen": "Workspace \u00b7 Compare",
+      "source": "app/compare-view.tsx",
+      "expectedBehavior": "Open second viewport and follow primary camera.",
+      "actualTestedBehavior": "Second WebGL canvas drew and the follow-camera control was exercised.",
+      "unitTest": "not-mapped",
+      "integrationTest": "passed",
+      "endToEndTest": "passed",
+      "manualVerification": "not-run",
+      "productionVerification": "passed",
+      "limitations": "Mirrored selection and cross-browser reliability unverified.",
+      "medicalReview": "not-applicable",
+      "releaseBlocker": "no-known-blocker-in-tested-path",
+      "evidence": "../evidence/rescue/extended-viewer.jsonl"
+    },
+    {
+      "id": "image",
+      "screen": "Workspace \u00b7 presentation",
+      "source": "app/image-export.ts",
+      "expectedBehavior": "Download an image of the current viewport.",
+      "actualTestedBehavior": "Downloaded a non-empty PNG with valid signature.",
+      "unitTest": "not-mapped",
+      "integrationTest": "passed",
+      "endToEndTest": "passed",
+      "manualVerification": "not-run",
+      "productionVerification": "passed",
+      "limitations": "All export options and native dialogs not independently verified.",
+      "medicalReview": "not-applicable",
+      "releaseBlocker": "no-known-blocker-in-tested-path",
+      "evidence": "../evidence/rescue/extended-viewer.jsonl"
+    },
+    {
+      "id": "fullscreen",
+      "screen": "Presentation",
+      "source": "app/page.tsx",
+      "expectedBehavior": "Enter or exit browser fullscreen.",
+      "actualTestedBehavior": "Source connected to the fullscreen API.",
+      "unitTest": "not-mapped",
+      "integrationTest": "not-run",
+      "endToEndTest": "not-run",
+      "manualVerification": "not-run",
+      "productionVerification": "not-run",
+      "limitations": "Requires an appropriate browser/platform session.",
+      "medicalReview": "not-applicable",
+      "releaseBlocker": "broader-coverage-required",
+      "evidence": null
+    },
+    {
+      "id": "keyboard",
+      "screen": "Settings \u00b7 Study \u00b7 command palette",
+      "source": "app/page.tsx",
+      "expectedBehavior": "Respect focused dialog and dismiss using Escape.",
+      "actualTestedBehavior": "Study stayed active through Ctrl+K, then the palette could open independently.",
+      "unitTest": "not-mapped",
+      "integrationTest": "passed",
+      "endToEndTest": "passed",
+      "manualVerification": "not-run",
+      "productionVerification": "passed",
+      "limitations": "All shortcut combinations and assistive technologies not tested.",
+      "medicalReview": "not-applicable",
+      "releaseBlocker": "no-known-blocker-in-tested-path",
+      "evidence": "../evidence/rescue/release-interactions.jsonl"
+    },
+    {
+      "id": "practice",
+      "screen": "Study \u00b7 Practice",
+      "source": "app/education-panel.tsx",
+      "expectedBehavior": "Answer, submit, review, resume and retake.",
+      "actualTestedBehavior": "The 1/2 result and two attempts survived dialog close; retake was clean.",
+      "unitTest": "covered-in-repository-suite",
+      "integrationTest": "passed",
+      "endToEndTest": "passed",
+      "manualVerification": "not-run",
+      "productionVerification": "passed",
+      "limitations": "Only two draft single-choice items.",
+      "medicalReview": "pending",
+      "releaseBlocker": "no-known-blocker-in-tested-path",
+      "evidence": "../evidence/rescue/release-interactions.jsonl"
+    },
+    {
+      "id": "study-recovery",
+      "screen": "Study \u00b7 Progress",
+      "source": "app/education.ts",
+      "expectedBehavior": "Preserve grade when a write fails and restore from valid backup.",
+      "actualTestedBehavior": "Controlled write failure and confirmed corrupt-record replacement passed.",
+      "unitTest": "covered-in-repository-suite",
+      "integrationTest": "passed",
+      "endToEndTest": "passed",
+      "manualVerification": "not-run",
+      "productionVerification": "passed",
+      "limitations": "No cloud synchronization.",
+      "medicalReview": "not-applicable",
+      "releaseBlocker": "no-known-blocker-in-tested-path",
+      "evidence": "../evidence/rescue/release-interactions.jsonl"
+    },
+    {
+      "id": "flashcards",
+      "screen": "Study \u00b7 Flashcards",
+      "source": "app/education-panel.tsx",
+      "expectedBehavior": "Add, reveal and rate a personal card.",
+      "actualTestedBehavior": "A browser-created fixture was revealed and rated.",
+      "unitTest": "covered-in-repository-suite",
+      "integrationTest": "passed",
+      "endToEndTest": "passed",
+      "manualVerification": "not-run",
+      "productionVerification": "passed",
+      "limitations": "Long-term schedules and deck imports remain unverified.",
+      "medicalReview": "not-applicable",
+      "releaseBlocker": "no-known-blocker-in-tested-path",
+      "evidence": "../evidence/rescue/final-study.jsonl"
+    },
+    {
+      "id": "notes",
+      "screen": "Study \u00b7 Notes",
+      "source": "app/education-panel.tsx",
+      "expectedBehavior": "Create a local note.",
+      "actualTestedBehavior": "Saved note was visible in Study.",
+      "unitTest": "not-mapped",
+      "integrationTest": "passed",
+      "endToEndTest": "passed",
+      "manualVerification": "not-run",
+      "productionVerification": "passed",
+      "limitations": "Large and concurrent records not broadly tested.",
+      "medicalReview": "not-applicable",
+      "releaseBlocker": "no-known-blocker-in-tested-path",
+      "evidence": "../evidence/rescue/final-study.jsonl"
+    },
+    {
+      "id": "progress",
+      "screen": "Study \u00b7 Progress",
+      "source": "app/education-panel.tsx",
+      "expectedBehavior": "Display recorded personal practice history.",
+      "actualTestedBehavior": "Answered results affected the displayed metrics.",
+      "unitTest": "not-mapped",
+      "integrationTest": "passed",
+      "endToEndTest": "passed",
+      "manualVerification": "not-run",
+      "productionVerification": "passed",
+      "limitations": "Accuracy is based on answered items.",
+      "medicalReview": "not-applicable",
+      "releaseBlocker": "no-known-blocker-in-tested-path",
+      "evidence": "../evidence/rescue/final-study.jsonl"
+    },
+    {
+      "id": "lessons",
+      "screen": "Study \u00b7 Learn \u00b7 Medical learning",
+      "source": "app/medical-library.tsx",
+      "expectedBehavior": "Open and play the named lesson.",
+      "actualTestedBehavior": "Breathing opened directly, played and paused; other timeline coverage in Phase 5 check.",
+      "unitTest": "covered-in-repository-suite",
+      "integrationTest": "passed",
+      "endToEndTest": "passed",
+      "manualVerification": "not-run",
+      "productionVerification": "passed",
+      "limitations": "Schematic draft educational content.",
+      "medicalReview": "pending",
+      "releaseBlocker": "no-known-blocker-in-tested-path",
+      "evidence": "../evidence/rescue/release-interactions.jsonl"
+    },
+    {
+      "id": "settings",
+      "screen": "Settings",
+      "source": "app/interface-panel.tsx",
+      "expectedBehavior": "Apply themes and change panel geometry.",
+      "actualTestedBehavior": "Ten theme choices, six viewport dimensions, a panel width change, theme JSON round trip and catalogue retry passed.",
+      "unitTest": "not-mapped",
+      "integrationTest": "passed",
+      "endToEndTest": "passed",
+      "manualVerification": "not-run",
+      "productionVerification": "passed",
+      "limitations": "Native sizing and all controls not covered.",
+      "medicalReview": "not-applicable",
+      "releaseBlocker": "no-known-blocker-in-tested-path",
+      "evidence": "../evidence/rescue/final-interface.jsonl"
+    },
+    {
+      "id": "offline",
+      "screen": "Offline library",
+      "source": "app/offline-packages.ts",
+      "expectedBehavior": "Install packages and use them after an offline restart.",
+      "actualTestedBehavior": "Both models, lesson, practice, package integrity, worker update and personal backup were exercised with origin stopped for the offline portion.",
+      "unitTest": "covered-in-repository-suite",
+      "integrationTest": "passed",
+      "endToEndTest": "passed",
+      "manualVerification": "not-run",
+      "productionVerification": "passed",
+      "limitations": "Actual installation and browser eviction remain device-specific.",
+      "medicalReview": "not-applicable",
+      "releaseBlocker": "no-known-blocker-in-tested-path",
+      "evidence": "../evidence/rescue/release-offline/browser.json"
+    },
+    {
+      "id": "linux",
+      "screen": "Linux wrapper",
+      "source": "desktop/human-atlas.py",
+      "expectedBehavior": "Render bundled anatomy from loopback.",
+      "actualTestedBehavior": "Extracted Debian package rendered five geometry chunks in GTK/WebKit 2.52 and the host served verified raw and compressed geometry.",
+      "unitTest": "not-mapped",
+      "integrationTest": "passed",
+      "endToEndTest": "passed",
+      "manualVerification": "not-run",
+      "productionVerification": "passed",
+      "limitations": "Other native platform builds are unavailable.",
+      "medicalReview": "not-applicable",
+      "releaseBlocker": "no-known-blocker-in-tested-path",
+      "evidence": "../evidence/rescue/native.jsonl"
+    },
+    {
+      "id": "exams",
+      "screen": "No active screen",
+      "source": "app/education.ts",
+      "expectedBehavior": "Offer formal exams and 3D, timed or alternate question types.",
+      "actualTestedBehavior": "No formal examination UI or data path exists.",
+      "unitTest": "not-mapped",
+      "integrationTest": "not-run",
+      "endToEndTest": "missing",
+      "manualVerification": "not-run",
+      "productionVerification": "missing",
+      "limitations": "Requires separately reviewed content and implementation.",
+      "medicalReview": "pending",
+      "releaseBlocker": "yes",
+      "evidence": null
+    },
+    {
+      "id": "pathology",
+      "screen": "Medical learning",
+      "source": "app/medical-library.tsx",
+      "expectedBehavior": "Visualize licensed disease geometry.",
+      "actualTestedBehavior": "The catalogue explicitly labels unavailable disease assets.",
+      "unitTest": "not-mapped",
+      "integrationTest": "not-run",
+      "endToEndTest": "missing",
+      "manualVerification": "not-run",
+      "productionVerification": "missing",
+      "limitations": "No verified licensed pathology geometry.",
+      "medicalReview": "pending",
+      "releaseBlocker": "yes",
+      "evidence": null
+    },
+    {
+      "id": "browser-tools",
+      "screen": "Settings",
+      "source": "app/agent-tools.ts",
+      "expectedBehavior": "Expose opt-in anatomy lookup to a supporting browser.",
+      "actualTestedBehavior": "Source exposes two browser-dependent registrations.",
+      "unitTest": "not-mapped",
+      "integrationTest": "not-run",
+      "endToEndTest": "not-run",
+      "manualVerification": "not-run",
+      "productionVerification": "not-run",
+      "limitations": "No AI tutor and no verified compatible external client.",
+      "medicalReview": "not-applicable",
+      "releaseBlocker": "broader-coverage-required",
+      "evidence": null
+    }
+  ],
+  "observedControls": {
+    "viewer": [
+      {
+        "tag": "button",
+        "label": "Human Atlas home",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Explore",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Library",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Home",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Study and practice",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Open command palette",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Settings",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "select",
+        "label": "Anatomical model",
+        "type": null,
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Search anatomy",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Viewer tools",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Medical learning",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "About this atlas",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "All",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Skeleton",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Organs",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Skeleton\n296",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "span",
+        "label": "Show skeleton",
+        "type": null,
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Muscles\n402",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "span",
+        "label": "Show muscles",
+        "type": null,
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Heart\n23",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "span",
+        "label": "Show heart",
+        "type": null,
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Sensory organs\n45",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "span",
+        "label": "Show sensory organs",
+        "type": null,
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Arteries\n639",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "span",
+        "label": "Show arteries",
+        "type": null,
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Veins\n404",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "span",
+        "label": "Show veins",
+        "type": null,
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Nervous system\n139",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "span",
+        "label": "Show nervous system",
+        "type": null,
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Respiratory\n119",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "span",
+        "label": "Show respiratory",
+        "type": null,
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Digestive\n97",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "span",
+        "label": "Show digestive",
+        "type": null,
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Urinary\n6",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "span",
+        "label": "Show urinary",
+        "type": null,
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Lymphatic\n3",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "span",
+        "label": "Show lymphatic",
+        "type": null,
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Endocrine\n4",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "span",
+        "label": "Show endocrine",
+        "type": null,
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Reproductive\n12",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "span",
+        "label": "Show reproductive",
+        "type": null,
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Body surface\n5",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "span",
+        "label": "Show body surface",
+        "type": null,
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Connective tissue\n40",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "span",
+        "label": "Show connective tissue",
+        "type": null,
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Hide all",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "three-quarter view",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "front view",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "side view",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "back view",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Rotate body",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Reset view and layers",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "input",
+        "label": null,
+        "type": "range",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Assemble and reset",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Anatomical navigation",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Open workspace",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Source & credits",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Quick start",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Dissection",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Cross-section",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Measure",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Annotate",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Compare",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Undo dissection",
+        "type": "button",
+        "disabled": true
+      },
+      {
+        "tag": "button",
+        "label": "Redo dissection",
+        "type": "button",
+        "disabled": true
+      }
+    ],
+    "library": [
+      {
+        "tag": "button",
+        "label": "Human Atlas home",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Explore",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Library",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Home",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Study and practice",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Open command palette",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Settings",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Open model",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Open model",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "input",
+        "label": "Search library structures",
+        "type": "search",
+        "disabled": false
+      },
+      {
+        "tag": "select",
+        "label": "Filter library by system",
+        "type": null,
+        "disabled": false
+      },
+      {
+        "tag": "select",
+        "label": "Filter library by region",
+        "type": null,
+        "disabled": false
+      },
+      {
+        "tag": "select",
+        "label": "Filter library by side",
+        "type": null,
+        "disabled": false
+      },
+      {
+        "tag": "select",
+        "label": "Sort library results",
+        "type": null,
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "grid library view",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "list library view",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "compact library view",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Skeleton\n296 pieces",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Muscles\n402 pieces",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Heart\n23 pieces",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Sensory organs\n45 pieces",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Arteries\n639 pieces",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Veins\n404 pieces",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Nervous system\n139 pieces",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Respiratory\n119 pieces",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Digestive\n97 pieces",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Urinary\n6 pieces",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Lymphatic\n3 pieces",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Endocrine\n4 pieces",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Reproductive\n12 pieces",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Body surface\n5 pieces",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Connective tissue\n40 pieces",
+        "type": "button",
+        "disabled": false
+      }
+    ],
+    "home": [
+      {
+        "tag": "button",
+        "label": "Human Atlas home",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Explore",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Library",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Home",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Study and practice",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Open command palette",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Settings",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Continue exploring",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Browse the library",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Skeleton",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Muscles",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Heart",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Sensory organs",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Upper limb anatomy",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Lower limb anatomy",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Thoracic anatomy",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Abdominal anatomy",
+        "type": "button",
+        "disabled": false
+      }
+    ],
+    "practice": [
+      {
+        "tag": "button",
+        "label": "Close study and practice",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Learn",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Practice",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Flashcards",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Notes",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Progress",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "input",
+        "label": "They relax and fill.",
+        "type": "radio",
+        "disabled": false
+      },
+      {
+        "tag": "input",
+        "label": "They contract and eject blood.",
+        "type": "radio",
+        "disabled": false
+      },
+      {
+        "tag": "input",
+        "label": "They stop receiving blood permanently.",
+        "type": "radio",
+        "disabled": false
+      },
+      {
+        "tag": "input",
+        "label": "The pulmonary arteries close for the entire phase.",
+        "type": "radio",
+        "disabled": false
+      },
+      {
+        "tag": "input",
+        "label": "Contracts and moves downward.",
+        "type": "radio",
+        "disabled": false
+      },
+      {
+        "tag": "input",
+        "label": "Relaxes and moves upward.",
+        "type": "radio",
+        "disabled": false
+      },
+      {
+        "tag": "input",
+        "label": "Closes the trachea.",
+        "type": "radio",
+        "disabled": false
+      },
+      {
+        "tag": "input",
+        "label": "Compresses the lungs directly.",
+        "type": "radio",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Submit practice",
+        "type": "button",
+        "disabled": false
+      }
+    ],
+    "viewer tools": [
+      {
+        "tag": "select",
+        "label": "Camera preset",
+        "type": null,
+        "disabled": false
+      },
+      {
+        "tag": "input",
+        "label": "Orthographic projection",
+        "type": "checkbox",
+        "disabled": false
+      },
+      {
+        "tag": "input",
+        "label": "Rotation sensitivity",
+        "type": "range",
+        "disabled": false
+      },
+      {
+        "tag": "input",
+        "label": "Zoom sensitivity",
+        "type": "range",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Save camera",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Restore camera",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Focus selection",
+        "type": "button",
+        "disabled": true
+      },
+      {
+        "tag": "select",
+        "label": "Quality\nAutomatic\nLow\nBalanced\nHigh\nUltra",
+        "type": null,
+        "disabled": false
+      },
+      {
+        "tag": "select",
+        "label": "Geometry band\nEntire body\nHighest band\nUpper-middle band\nLower-middle band\nLowest band",
+        "type": null,
+        "disabled": false
+      },
+      {
+        "tag": "input",
+        "label": "Opacity",
+        "type": "range",
+        "disabled": false
+      },
+      {
+        "tag": "select",
+        "label": "Opacity system\nSkeleton\nMuscles\nHeart\nSensory organs\nArteries\nVeins\nNervous system\nRespiratory\nDigestive\nUrinary\nLymphatic\nEndocrine\nReproductive\nBody surface\nConnective tissue",
+        "type": null,
+        "disabled": false
+      },
+      {
+        "tag": "input",
+        "label": "System opacity",
+        "type": "range",
+        "disabled": false
+      },
+      {
+        "tag": "input",
+        "label": "Selected opacity",
+        "type": "range",
+        "disabled": true
+      },
+      {
+        "tag": "input",
+        "label": "Group opacity",
+        "type": "range",
+        "disabled": true
+      },
+      {
+        "tag": "input",
+        "label": "Keep selected anatomy opaque",
+        "type": "checkbox",
+        "disabled": false
+      },
+      {
+        "tag": "input",
+        "label": "Selection color",
+        "type": "color",
+        "disabled": false
+      },
+      {
+        "tag": "input",
+        "label": "Label selected structures",
+        "type": "checkbox",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "X-ray opacity",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Ghost surroundings",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Color selected structures",
+        "type": "button",
+        "disabled": true
+      },
+      {
+        "tag": "button",
+        "label": "Reset materials",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "select",
+        "label": "Explosion scope\nVisible anatomy\nSelection\nSystem\nActive source group",
+        "type": null,
+        "disabled": false
+      },
+      {
+        "tag": "input",
+        "label": "Explosion distance",
+        "type": "range",
+        "disabled": false
+      },
+      {
+        "tag": "select",
+        "label": "Explosion direction\nRadial\nSuperior\nInferior\nLeftward\nRightward\nAnterior\nPosterior",
+        "type": null,
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Explode active scope",
+        "type": null,
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Reassemble anatomy",
+        "type": null,
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Hide selection",
+        "type": "button",
+        "disabled": true
+      },
+      {
+        "tag": "button",
+        "label": "Show selection",
+        "type": "button",
+        "disabled": true
+      },
+      {
+        "tag": "button",
+        "label": "Undo",
+        "type": "button",
+        "disabled": true
+      },
+      {
+        "tag": "button",
+        "label": "Redo",
+        "type": "button",
+        "disabled": true
+      },
+      {
+        "tag": "button",
+        "label": "Restore all removed structures",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Remove next display layer",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Restore body view",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Save dissection",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Restore saved dissection",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Remove current band",
+        "type": "button",
+        "disabled": true
+      },
+      {
+        "tag": "select",
+        "label": "Remove system\nSelect a system\nSkeleton\nMuscles\nHeart\nSensory organs\nArteries\nVeins\nNervous system\nRespiratory\nDigestive\nUrinary\nLymphatic\nEndocrine\nReproductive\nBody surface\nConnective tissue",
+        "type": null,
+        "disabled": false
+      },
+      {
+        "tag": "input",
+        "label": "Show plane grids",
+        "type": "checkbox",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Midsagittal",
+        "type": null,
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Parasagittal",
+        "type": null,
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Transverse slab",
+        "type": null,
+        "disabled": false
+      },
+      {
+        "tag": "input",
+        "label": "Sagittal",
+        "type": "checkbox",
+        "disabled": false
+      },
+      {
+        "tag": "input",
+        "label": "Coronal",
+        "type": "checkbox",
+        "disabled": false
+      },
+      {
+        "tag": "input",
+        "label": "Transverse",
+        "type": "checkbox",
+        "disabled": false
+      },
+      {
+        "tag": "input",
+        "label": "Oblique",
+        "type": "checkbox",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Reset planes",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Close",
+        "type": "button",
+        "disabled": false
+      }
+    ],
+    "learn": [
+      {
+        "tag": "button",
+        "label": "Close study and practice",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Learn",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Practice",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Flashcards",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Notes",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Progress",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Open lesson",
+        "type": "button",
+        "disabled": false
+      },
+      {
+        "tag": "button",
+        "label": "Open lesson",
+        "type": "button",
+        "disabled": false
+      }
+    ]
+  },
+  "continuousAcceptanceRun": "not-run-as-one-profile",
+  "acceptanceScenario": [
+    {
+      "step": 1,
+      "action": "Launch the application.",
+      "status": "covered-in-separate-journeys",
+      "evidence": "../evidence/rescue/release-benchmark.jsonl"
+    },
+    {
+      "step": 2,
+      "action": "Open the anatomical library.",
+      "status": "covered-in-separate-journeys",
+      "evidence": "../evidence/rescue/release-interactions.jsonl"
+    },
+    {
+      "step": 3,
+      "action": "Select an available human model.",
+      "status": "covered-in-separate-journeys",
+      "evidence": "../evidence/rescue/release-interactions.jsonl"
+    },
+    {
+      "step": 4,
+      "action": "Wait for actual geometry.",
+      "status": "covered-in-separate-journeys",
+      "evidence": "../evidence/rescue/release-benchmark.jsonl"
+    },
+    {
+      "step": 5,
+      "action": "Rotate the body.",
+      "status": "covered-in-separate-journeys",
+      "evidence": "../evidence/rescue/acceptance-repeat.jsonl"
+    },
+    {
+      "step": 6,
+      "action": "Zoom.",
+      "status": "covered-in-separate-journeys",
+      "evidence": "../evidence/rescue/acceptance-repeat.jsonl"
+    },
+    {
+      "step": 7,
+      "action": "Pan.",
+      "status": "covered-in-separate-journeys",
+      "evidence": "../evidence/rescue/acceptance-repeat.jsonl"
+    },
+    {
+      "step": 8,
+      "action": "Search for a known organ or bone.",
+      "status": "covered-in-separate-journeys",
+      "evidence": "../evidence/rescue/release-benchmark.jsonl"
+    },
+    {
+      "step": 9,
+      "action": "Select the result.",
+      "status": "covered-in-separate-journeys",
+      "evidence": "../evidence/rescue/release-benchmark.jsonl"
+    },
+    {
+      "step": 10,
+      "action": "Verify the correct anatomy highlights.",
+      "status": "covered-in-separate-journeys",
+      "evidence": "../evidence/rescue/release-benchmark.jsonl"
+    },
+    {
+      "step": 11,
+      "action": "Open anatomical information.",
+      "status": "covered-in-separate-journeys",
+      "evidence": "../evidence/rescue/release-benchmark.jsonl"
+    },
+    {
+      "step": 12,
+      "action": "Isolate the selected structure.",
+      "status": "covered-in-separate-journeys",
+      "evidence": "../evidence/rescue/release-benchmark.jsonl"
+    },
+    {
+      "step": 13,
+      "action": "Restore surrounding anatomy.",
+      "status": "covered-in-separate-journeys",
+      "evidence": "../evidence/rescue/release-benchmark.jsonl"
+    },
+    {
+      "step": 14,
+      "action": "Hide a structure.",
+      "status": "covered-in-separate-journeys",
+      "evidence": "../evidence/rescue/release-benchmark.jsonl"
+    },
+    {
+      "step": 15,
+      "action": "Undo.",
+      "status": "covered-in-separate-journeys",
+      "evidence": "../evidence/rescue/release-benchmark.jsonl"
+    },
+    {
+      "step": 16,
+      "action": "Redo.",
+      "status": "covered-in-separate-journeys",
+      "evidence": "../evidence/rescue/release-benchmark.jsonl"
+    },
+    {
+      "step": 17,
+      "action": "Restore anatomy.",
+      "status": "covered-in-separate-journeys",
+      "evidence": "../evidence/rescue/release-benchmark.jsonl"
+    },
+    {
+      "step": 18,
+      "action": "Activate transparency.",
+      "status": "partial",
+      "evidence": "../evidence/rescue/extended-viewer.jsonl"
+    },
+    {
+      "step": 19,
+      "action": "Adjust opacity.",
+      "status": "partial",
+      "evidence": "../evidence/rescue/extended-viewer.jsonl"
+    },
+    {
+      "step": 20,
+      "action": "Reset opacity.",
+      "status": "partial",
+      "evidence": "../evidence/rescue/extended-viewer.jsonl"
+    },
+    {
+      "step": 21,
+      "action": "Activate virtual dissection.",
+      "status": "covered-in-separate-journeys",
+      "evidence": "../evidence/rescue/release-interactions.jsonl"
+    },
+    {
+      "step": 22,
+      "action": "Remove an available structure.",
+      "status": "covered-in-separate-journeys",
+      "evidence": "../evidence/rescue/release-interactions.jsonl"
+    },
+    {
+      "step": 23,
+      "action": "Undo dissection.",
+      "status": "covered-in-separate-journeys",
+      "evidence": "../evidence/rescue/release-interactions.jsonl"
+    },
+    {
+      "step": 24,
+      "action": "Activate clipping.",
+      "status": "partial",
+      "evidence": "../evidence/rescue/extended-viewer.jsonl"
+    },
+    {
+      "step": 25,
+      "action": "Move a clipping plane.",
+      "status": "partial",
+      "evidence": "../evidence/rescue/extended-viewer.jsonl"
+    },
+    {
+      "step": 26,
+      "action": "Reset clipping.",
+      "status": "partial",
+      "evidence": "../evidence/rescue/extended-viewer.jsonl"
+    },
+    {
+      "step": 27,
+      "action": "Activate measurement where supported.",
+      "status": "covered-in-separate-journeys",
+      "evidence": "../evidence/rescue/extended-viewer.jsonl"
+    },
+    {
+      "step": 28,
+      "action": "Complete a measurement.",
+      "status": "covered-in-separate-journeys",
+      "evidence": "../evidence/rescue/extended-viewer.jsonl"
+    },
+    {
+      "step": 29,
+      "action": "Clear the measurement.",
+      "status": "covered-in-separate-journeys",
+      "evidence": "../evidence/rescue/extended-viewer.jsonl"
+    },
+    {
+      "step": 30,
+      "action": "Activate annotation.",
+      "status": "covered-in-separate-journeys",
+      "evidence": "../evidence/rescue/extended-viewer.jsonl"
+    },
+    {
+      "step": 31,
+      "action": "Add an annotation.",
+      "status": "covered-in-separate-journeys",
+      "evidence": "../evidence/rescue/extended-viewer.jsonl"
+    },
+    {
+      "step": 32,
+      "action": "Remove the annotation.",
+      "status": "covered-in-separate-journeys",
+      "evidence": "../evidence/rescue/extended-viewer.jsonl"
+    },
+    {
+      "step": 33,
+      "action": "Switch theme.",
+      "status": "covered-in-separate-journeys",
+      "evidence": "../evidence/rescue/final-interface.jsonl"
+    },
+    {
+      "step": 34,
+      "action": "Resize a panel.",
+      "status": "covered-in-separate-journeys",
+      "evidence": "../evidence/rescue/final-interface.jsonl"
+    },
+    {
+      "step": 35,
+      "action": "Close and reopen the information panel.",
+      "status": "covered-in-separate-journeys",
+      "evidence": "../evidence/rescue/final-interface.jsonl"
+    },
+    {
+      "step": 36,
+      "action": "Navigate to education.",
+      "status": "covered-in-separate-journeys",
+      "evidence": "../evidence/rescue/release-interactions.jsonl"
+    },
+    {
+      "step": 37,
+      "action": "Open an available quiz.",
+      "status": "covered-in-separate-journeys",
+      "evidence": "../evidence/rescue/release-interactions.jsonl"
+    },
+    {
+      "step": 38,
+      "action": "Start the quiz.",
+      "status": "covered-in-separate-journeys",
+      "evidence": "../evidence/rescue/release-interactions.jsonl"
+    },
+    {
+      "step": 39,
+      "action": "Answer the first question.",
+      "status": "covered-in-separate-journeys",
+      "evidence": "../evidence/rescue/release-interactions.jsonl"
+    },
+    {
+      "step": 40,
+      "action": "Continue to another question.",
+      "status": "covered-in-separate-journeys",
+      "evidence": "../evidence/rescue/release-interactions.jsonl"
+    },
+    {
+      "step": 41,
+      "action": "Navigate backward where supported.",
+      "status": "unavailable-in-current-quiz",
+      "evidence": null
+    },
+    {
+      "step": 42,
+      "action": "Verify the previous answer persists.",
+      "status": "covered-in-separate-journeys",
+      "evidence": "../evidence/rescue/release-interactions.jsonl"
+    },
+    {
+      "step": 43,
+      "action": "Complete the quiz.",
+      "status": "covered-in-separate-journeys",
+      "evidence": "../evidence/rescue/release-interactions.jsonl"
+    },
+    {
+      "step": 44,
+      "action": "Submit the quiz.",
+      "status": "covered-in-separate-journeys",
+      "evidence": "../evidence/rescue/release-interactions.jsonl"
+    },
+    {
+      "step": 45,
+      "action": "Verify the score.",
+      "status": "covered-in-separate-journeys",
+      "evidence": "../evidence/rescue/release-interactions.jsonl"
+    },
+    {
+      "step": 46,
+      "action": "Review answers.",
+      "status": "covered-in-separate-journeys",
+      "evidence": "../evidence/rescue/release-interactions.jsonl"
+    },
+    {
+      "step": 47,
+      "action": "Open a flashcard deck where available.",
+      "status": "covered-in-separate-journeys",
+      "evidence": "../evidence/rescue/final-study.jsonl"
+    },
+    {
+      "step": 48,
+      "action": "Reveal a card.",
+      "status": "covered-in-separate-journeys",
+      "evidence": "../evidence/rescue/final-study.jsonl"
+    },
+    {
+      "step": 49,
+      "action": "Submit a rating.",
+      "status": "covered-in-separate-journeys",
+      "evidence": "../evidence/rescue/final-study.jsonl"
+    },
+    {
+      "step": 50,
+      "action": "Verify learning progress.",
+      "status": "covered-in-separate-journeys",
+      "evidence": "../evidence/rescue/final-study.jsonl"
+    },
+    {
+      "step": 51,
+      "action": "Return to anatomy.",
+      "status": "covered-in-separate-journeys",
+      "evidence": "../evidence/rescue/release-offline/browser.json"
+    },
+    {
+      "step": 52,
+      "action": "Verify the renderer still works.",
+      "status": "covered-in-separate-journeys",
+      "evidence": "../evidence/rescue/release-offline/browser.json"
+    },
+    {
+      "step": 53,
+      "action": "Save a workspace.",
+      "status": "covered-in-separate-journeys",
+      "evidence": "../evidence/rescue/extended-viewer.jsonl"
+    },
+    {
+      "step": 54,
+      "action": "Reload the application.",
+      "status": "covered-in-separate-journeys",
+      "evidence": "../evidence/rescue/release-offline/browser.json"
+    },
+    {
+      "step": 55,
+      "action": "Restore the workspace.",
+      "status": "covered-in-separate-journeys",
+      "evidence": "../evidence/rescue/extended-viewer.jsonl"
+    },
+    {
+      "step": 56,
+      "action": "Verify preferences.",
+      "status": "covered-in-separate-journeys",
+      "evidence": "../evidence/rescue/final-interface.jsonl"
+    },
+    {
+      "step": 57,
+      "action": "Verify saved educational progress.",
+      "status": "covered-in-separate-journeys",
+      "evidence": "../evidence/rescue/release-offline/browser.json"
+    },
+    {
+      "step": 58,
+      "action": "Inspect runtime errors.",
+      "status": "covered-in-separate-journeys",
+      "evidence": "../evidence/rescue/release-interactions.jsonl"
+    },
+    {
+      "step": 59,
+      "action": "Inspect resource usage.",
+      "status": "covered-in-separate-journeys",
+      "evidence": "../evidence/rescue/release-benchmark.jsonl"
+    },
+    {
+      "step": 60,
+      "action": "Record the final result.",
+      "status": "recorded",
+      "evidence": "FINAL_RESCUE_COMPLETION_REPORT.md"
+    }
+  ]
+}

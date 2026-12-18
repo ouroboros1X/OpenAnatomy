@@ -1,0 +1,8 @@
+OBJ: import, units, geometry, concept mapping and IDs passed
+FBX: import, units, geometry, concept mapping and IDs passed
+STL: import, units, geometry, concept mapping and IDs passed
+PLY: import, units, geometry, concept mapping and IDs passed
+GLTF: import, units, geometry, concept mapping and IDs passed
+GLB: import, units, geometry, concept mapping and IDs passed
+BLEND: import, units, geometry, concept mapping and IDs passed
+Invalid source SHA-256 rejected

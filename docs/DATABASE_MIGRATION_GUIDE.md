@@ -1,0 +1,3 @@
+# Database migration
+
+Phase 7 reads existing Phase 6 `localStorage` keys without rewriting or migrating their schemas. Browser site data is origin-specific. Keep the origin stable during a hosting migration or export a personal backup and restore it on the new origin. Linux launchers use a separate WebKit profile and fixed loopback port. Use `--data-dir` to designate a profile. The versioned backup validates individual record types and rejects unknown schema versions. Export before a future database migration. Power-loss-safe transactions across all localStorage keys and database repair tooling are outstanding.

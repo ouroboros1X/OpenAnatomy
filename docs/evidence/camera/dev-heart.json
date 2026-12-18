@@ -1,0 +1,116 @@
+{
+  "renderer": "ANGLE (Intel, Mesa Intel(R) Iris(R) Xe Graphics (ADL GT2), OpenGL ES 3.2)",
+  "url": "http://127.0.0.1:3016/",
+  "zoom": [],
+  "isolation": [
+    {
+      "names": [
+        "heart"
+      ],
+      "selectedCount": 83,
+      "renderedVisibleCount": 83,
+      "preIsolationVisibleCount": 379,
+      "cameraRotationDegrees": 0.0505,
+      "screenBounds": {
+        "center": {
+          "x": 652.0446442590863,
+          "y": 372.2079516486195,
+          "z": 0.9951463746026299
+        },
+        "minX": 441.38682522845676,
+        "maxX": 910.6131738440827,
+        "minY": 162.05234649883604,
+        "maxY": 631.9479337342367,
+        "depthValid": true
+      },
+      "canvas": {
+        "x": 0,
+        "y": 54,
+        "width": 1440,
+        "height": 846
+      },
+      "overlappingPanels": [],
+      "projectedCenterToPrincipalPixels": 0.0001,
+      "freeRectangle": {
+        "available": {
+          "x": 274,
+          "y": 64,
+          "width": 804,
+          "height": 666,
+          "center": {
+            "x": 676,
+            "y": 397
+          }
+        },
+        "projectedBoxCenterToFreeCenterPixels": 0.0001,
+        "maximumOccupancy": 0.7055
+      },
+      "centerToForwardRayWorld": 0,
+      "geometryTranslationDelta": 0,
+      "insideCanvas": true,
+      "isolatedOnly": true,
+      "orbitAngleDegrees": 20.7532,
+      "orbitCenterDriftPixels": 0.0001,
+      "restoration": {
+        "viewMaxDelta": 0.0008,
+        "projectionMaxDelta": 0,
+        "visibilityRestored": true
+      },
+      "pass": true
+    }
+  ],
+  "regressions": [
+    {
+      "name": "idle render on demand",
+      "intervalMs": 240,
+      "draws": 0
+    }
+  ],
+  "initial": {
+    "canvas": {
+      "x": 0,
+      "y": 54,
+      "width": 1440,
+      "height": 846
+    },
+    "projection": [
+      1.9216259717941284,
+      0,
+      0,
+      0,
+      0,
+      3.270852565765381,
+      0,
+      0,
+      0,
+      0,
+      -1.0000200271606445,
+      -1,
+      0,
+      0,
+      -0.002000019885599613,
+      0
+    ],
+    "view": [
+      0.9438583850860596,
+      -0.018678313121199608,
+      0.32982194423675537,
+      0,
+      0,
+      0.9984002709388733,
+      0.05654090642929077,
+      0,
+      -0.33035042881965637,
+      -0.053366608917713165,
+      0.9423484802246094,
+      0,
+      -5.065392549852277e-16,
+      -0.6789122223854065,
+      -4.038447856903076,
+      1
+    ],
+    "draws": 77
+  },
+  "exceptions": [],
+  "failures": []
+}

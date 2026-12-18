@@ -1,0 +1,33 @@
+{
+  "male": {
+    "atlas.json": "c359f4bcd2cba90b7411d66d5e9fc04dc81294d46cd5c1e8b212c824f2e5bbee",
+    "body-0.bin": "b33b2b5aac20f35fbf6871f916607bf3c4d386321c8c0fdadcca6b5d24e3641e",
+    "body-1.bin": "aa077a4675f0d0dd3c9b0af39dc8cf6bcb348c3bf7d283478d4206ce30a5a0de",
+    "body-2.bin": "4b3acfc35b91e4427eaca0e3be897d33f144354342ae0e52a2328b582ca8bdbe",
+    "body-3.bin": "6febb76b50423331f66802a63bb43f04f99ce08129837015910eed43d0719268",
+    "body-4.bin": "0509e6c996fe5b935ace770a5dbf2d83a474330b7e541a844052a080bbf814bb",
+    "body-5.bin": "32a967198ffed45839968228898f3d246c67f86fb26892c3ae270be30e2f1149",
+    "body-6.bin": "1c98dae807210cc51a4abc806134727c9544155cad0cc328cf2e1ae1f954d3ff",
+    "body-7.bin": "06340f48478eb989cec117a558290c0cd54eeead9641b565cbb8aab255b4e56b",
+    "body-8.bin": "18beacfdeadc8ad483d692672aae165f4323704cd7a9bfcbebbd703f5e268e25",
+    "body-9.bin": "0aa8aa09a379a2d759872659a2ef68fc4510ee37e435c4ebc63ee679722a4547",
+    "body-10.bin": "4a959d998acd35cf88518a0f2f8ab99b42d9f69c7ce0d6a814df315eeac807ac",
+    "body-11.bin": "e8c1afe7f30fe710ad164ec9cd2287a32881606e7eb590af47d76b3f84405027",
+    "body-12.bin": "61a6c8da89bb20df50c575964ac81aa4090eabfc2cb27ad2155aea325f31c6c0",
+    "body-13.bin": "4c51b6be85d5b705d2b52b79b9ad1cdae0b65ad03c9402a2f2673c7633fd94f3",
+    "body-14.bin": "58604526a0cd9e7dca4d8587cd9a42f9dd03ec6c4ebbc22a9bf017b31246f7e7"
+  },
+  "female": {
+    "atlas-female.json": "c4995a544737932679534a2d19657eb1c5c069fca906d9df9e7504ce43b6c693",
+    "female-0.bin": "d4dc9a6daa7f720d581f914c10d2d1bba02b64eadd2a5de22b1588b81fd09a0d",
+    "female-1.bin": "c20a0c492992b44d5e03fe61c6363fa9341b00ec9a255659285ef98b98f3e337",
+    "female-2.bin": "7adeaf94028489b7192ade457f8217cc629c457263cd004e5ea84d248d9402e6",
+    "female-3.bin": "ad1e1f6a5d44d4de62d8cdaf7db8aeb0591d92ee9aff241d6278e7c3663ffc3c",
+    "female-4.bin": "770e35500d09b74941686c515524961c6540fa15db4192dee987fa5c49b19fbd",
+    "female-5.bin": "b2f5790193688d20ba240b10ccf5d89d56f46d034071170167afa369c327f7fb",
+    "female-6.bin": "8b9d1c038bf4b7951bc19a0e30dd3c7c65c29af3f2bd9f605b8048204c66ee40",
+    "female-7.bin": "36e45735f6ff00dc799109a7789acf7caa7d2d9bd7a4c20bdd0b6177cf14af17",
+    "female-8.bin": "9505b45b629f3fedd69b49b0cff6cef9d5c86431aa0903529c5cc09faa7200e4",
+    "female-9.bin": "b1988cec93d65044af32fd7da78852a4582fde6f4439470f430d0ef07936decb"
+  }
+}

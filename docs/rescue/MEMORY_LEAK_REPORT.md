@@ -1,0 +1,7 @@
+# Memory and teardown
+
+The renderer teardown stops scheduling frames, removes the visibility/blur handlers, terminates the geometry stream, disconnects observation and controls, frees geometry, textures, materials, and renderer resources, and removes the canvas. Geometry for hidden chunks is bounded by the existing eviction policy. Annotation cancellation removes the transient SVG points and any capture. These ownership paths were examined directly in `scene.tsx`, `geometry-stream.ts` and `workspace-panel.tsx`.
+
+The six-cycle model-switch test starts an orbit, stops it, then samples browser-process PSS, JavaScript heap and DOM nodes after an idle window. Its measurement includes Chrome helper processes and driver allocations represented in PSS. It does not isolate application-only objects or GPU allocations. A process may retain memory for reuse. Use the [actual soak trace](../evidence/rescue/final-soak.jsonl) for samples. The short run does not establish long-duration leak closure, browser eviction behavior, or allocations under repeated multi-viewport and education workflows.
+
+The six samples took 68.35 s. One canvas remained after every switch. Settled PSS ranged from 488,493 to 609,437 KiB, used JS heap from 13.84 to 20.59 MB, and DOM nodes from 465 to 499. The last sample was 549,723 KiB with one canvas. The trace logged zero browser exceptions and zero failed requests. Taken together, these samples do not show monotonic growth over this short workload.

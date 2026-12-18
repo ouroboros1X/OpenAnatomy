@@ -1,0 +1,349 @@
+[
+  {
+    "id": "R-01",
+    "severity": "P1",
+    "subsystem": "Education",
+    "feature": "Practice session",
+    "reproduction": "Answer a question, close Study, reopen Practice and recheck the answer.",
+    "expected": "The answer and results survive reopening and reload.",
+    "original": {
+      "status": "fail",
+      "error": "Answer lost on dialog reopen\n\nfalse !== true\n"
+    },
+    "rootCause": "Closing the dialog unmounted the only copy of the practice state.",
+    "files": [
+      "app/education.ts",
+      "app/education-panel.tsx"
+    ],
+    "implementedChange": "Persist the optional draft and result in the study record with the completed answer rows.",
+    "regression": "scripts/browser-rescue.mjs \u00b7 studyDraft",
+    "evidence": {
+      "status": "pass",
+      "storedAnswers": 2,
+      "marks": 1,
+      "maximum": 2,
+      "artifact": "../evidence/rescue/release-interactions.jsonl"
+    },
+    "status": "verified",
+    "remaining": "The supported set is formative multiple choice."
+  },
+  {
+    "id": "R-02",
+    "severity": "P1",
+    "subsystem": "Education storage",
+    "feature": "Recover unreadable study data",
+    "reproduction": "In a disposable profile, seed unreadable study JSON and import a known-good backup after confirmation.",
+    "expected": "A validated backup replaces the unreadable record.",
+    "original": {
+      "status": "fail",
+      "error": "Timed out waiting for document.querySelector('.education-message')?.textContent==='Learning backup imported.'"
+    },
+    "rootCause": "The write guard rejected the explicit confirmed import as if it were a normal edit.",
+    "files": [
+      "app/education-panel.tsx"
+    ],
+    "implementedChange": "Permit explicit replacement through normal validation and stale-record checking.",
+    "regression": "scripts/browser-rescue.mjs \u00b7 studyRecovery",
+    "evidence": {
+      "status": "pass",
+      "artifact": "../evidence/rescue/release-interactions.jsonl"
+    },
+    "status": "verified",
+    "remaining": "A readable external backup is required for recovery of prior records."
+  },
+  {
+    "id": "R-03",
+    "severity": "P2",
+    "subsystem": "Education storage",
+    "feature": "Score during a rejected write",
+    "reproduction": "In a disposable profile, fail writes for the study key, submit practice, restore writes and save the result again.",
+    "expected": "Answers and score stay visible with unsaved status; one retry stores one attempt.",
+    "original": {
+      "status": "fail",
+      "error": "Timed out waiting for document.querySelector('.education-panel [role=alert]')?.innerText.includes('session is unsaved')"
+    },
+    "rootCause": "The former submission path had no retry state and could not save the completed result later.",
+    "files": [
+      "app/education-panel.tsx"
+    ],
+    "implementedChange": "Keep an unsaved practice in memory and expose a retry for its result.",
+    "regression": "scripts/browser-rescue.mjs \u00b7 studyWriteFailure",
+    "evidence": {
+      "status": "pass",
+      "artifact": "../evidence/rescue/release-interactions.jsonl"
+    },
+    "status": "verified",
+    "remaining": "Reopening the dialog discards an unsaved fallback."
+  },
+  {
+    "id": "R-04",
+    "severity": "P1",
+    "subsystem": "Input",
+    "feature": "Stacked dialogs",
+    "reproduction": "Open Study and press Ctrl+K. Then press Escape and invoke Ctrl+K again.",
+    "expected": "Study remains the active modal; the palette works again after closing it.",
+    "original": {
+      "status": "fail",
+      "error": "Ctrl+K opened a second modal\n+ actual - expected\n\n  [\n+   'Command palette',\n    'Study and practice'\n  ]\n"
+    },
+    "rootCause": "Shortcut dispatch happened before the modal guard.",
+    "files": [
+      "app/page.tsx"
+    ],
+    "implementedChange": "Gate command palette activation on the currently active modal.",
+    "regression": "scripts/browser-rescue.mjs \u00b7 nestedShortcut",
+    "evidence": {
+      "status": "pass",
+      "artifact": "../evidence/rescue/release-interactions.jsonl"
+    },
+    "status": "verified",
+    "remaining": "Other modal permutations have limited coverage."
+  },
+  {
+    "id": "R-05",
+    "severity": "P1",
+    "subsystem": "Viewer tools",
+    "feature": "Measurement remains armed",
+    "reproduction": "Activate Measure, open Viewer tools and close the sheet.",
+    "expected": "Measurement cancels when viewer configuration opens and can be reactivated or canceled independently.",
+    "original": {
+      "status": "fail",
+      "error": "Measurement remains armed while changing viewer configuration\n\ntrue !== false\n"
+    },
+    "rootCause": "Viewer tool configuration opened alongside an incompatible pending sample.",
+    "files": [
+      "app/page.tsx"
+    ],
+    "implementedChange": "Cancel active pointer tools at incompatible workflow entry points.",
+    "regression": "scripts/browser-rescue.mjs \u00b7 measurementMode",
+    "evidence": {
+      "status": "pass",
+      "artifact": "../evidence/rescue/release-interactions.jsonl"
+    },
+    "status": "verified",
+    "remaining": "Concurrent touch combinations were not exhaustively tested."
+  },
+  {
+    "id": "R-06",
+    "severity": "P2",
+    "subsystem": "Education",
+    "feature": "Named lesson route",
+    "reproduction": "Open Study and select the Breathing mechanics lesson.",
+    "expected": "The selected lesson opens and its timeline plays.",
+    "original": {
+      "status": "fail",
+      "error": "Timed out waiting for !!document.querySelector('dialog[open][aria-label=\"Breathing mechanics\"]')"
+    },
+    "rootCause": "Every curriculum item used the same generic library route.",
+    "files": [
+      "app/page.tsx",
+      "app/medical-library.tsx",
+      "app/education-panel.tsx"
+    ],
+    "implementedChange": "Pass the lesson ID and resolve it against the validated catalogue.",
+    "regression": "scripts/browser-rescue.mjs \u00b7 openNamedLesson",
+    "evidence": {
+      "status": "pass",
+      "artifact": "../evidence/rescue/release-interactions.jsonl"
+    },
+    "status": "verified",
+    "remaining": "The interactive modules are draft schematics."
+  },
+  {
+    "id": "R-07",
+    "severity": "P1",
+    "subsystem": "Dissection",
+    "feature": "Peel remaining system",
+    "reproduction": "Show only Sensory organs, select Remove next display layer, then Undo.",
+    "expected": "The sensory system is removed and can be restored through history.",
+    "original": {
+      "status": "fail",
+      "error": "Timed out waiting for document.querySelector('.phase2-notice')?.textContent==='Removed sensory organs.'"
+    },
+    "rootCause": "The priority list excluded valid systems.",
+    "files": [
+      "app/page.tsx"
+    ],
+    "implementedChange": "Fall back to a visible system when priority layers are absent.",
+    "regression": "scripts/browser-rescue.mjs \u00b7 peelRemainingSystem",
+    "evidence": {
+      "status": "pass",
+      "artifact": "../evidence/rescue/release-interactions.jsonl"
+    },
+    "status": "verified",
+    "remaining": "The fallback order is based on visible model pieces. One extended run missed the Undo verification after Escape. See extended-acceptance.jsonl."
+  },
+  {
+    "id": "R-08",
+    "severity": "P1",
+    "subsystem": "Visibility",
+    "feature": "Recover blank viewport",
+    "reproduction": "Remove the skeleton layer, choose Show available systems, then show only Skeleton again.",
+    "expected": "Recovery makes the removed anatomy available again.",
+    "original": {
+      "status": "fail",
+      "error": "Timed out waiting for document.querySelector('.panel-foot').textContent.includes('296 pieces visible')"
+    },
+    "rootCause": "Recovery toggled systems but retained hidden IDs and the geometry band.",
+    "files": [
+      "app/page.tsx"
+    ],
+    "implementedChange": "Clear the band and restore through the history reducer.",
+    "regression": "scripts/browser-rescue.mjs \u00b7 restoreEmptyViewport",
+    "evidence": {
+      "status": "pass",
+      "artifact": "../evidence/rescue/release-interactions.jsonl"
+    },
+    "status": "verified",
+    "remaining": "The recovery operation changes dissection history and can be undone."
+  },
+  {
+    "id": "R-09",
+    "severity": "P2",
+    "subsystem": "Picking",
+    "feature": "Right-click selection conflict",
+    "reproduction": "Right-click a visible structure selected by mouse hover.",
+    "expected": "Context actions appear without changing the inspector selection.",
+    "original": {
+      "status": "fail",
+      "error": "Right click also selected anatomy\n\ntrue !== false\n"
+    },
+    "rootCause": "The tap detector accepted the right button as a selection gesture.",
+    "files": [
+      "app/scene.tsx",
+      "app/pointer-tap.ts"
+    ],
+    "implementedChange": "Track primary taps and clear interrupted gestures.",
+    "regression": "scripts/browser-rescue.mjs \u00b7 contextAndHover",
+    "evidence": {
+      "status": "pass",
+      "structure": "Left fifth costal cartilage",
+      "artifact": "../evidence/rescue/release-interactions.jsonl"
+    },
+    "status": "verified",
+    "remaining": "Touch and stylus sequences have separate unverified cases."
+  },
+  {
+    "id": "R-10",
+    "severity": "P1",
+    "subsystem": "Rendering",
+    "feature": "Distance measurement after workspace restore",
+    "reproduction": "Restore a workspace with explosion and section state, reset and use canvas points to complete a distance measurement with Chrome software graphics.",
+    "expected": "Two surface picks produce a distance entry.",
+    "original": {
+      "status": "fail",
+      "error": "The scripted probes left the first-point prompt active."
+    },
+    "rootCause": "The render path rejected measurement while the animated explosion amount remained above its near-zero limit. The original trace does not isolate this guard from hit-point timing.",
+    "files": [
+      "app/scene.tsx"
+    ],
+    "implementedChange": "Assemble immediately when measurement is active.",
+    "regression": "scripts/browser-phase3.mjs \u00b7 distance measurement",
+    "evidence": {
+      "status": "pass",
+      "artifact": "../evidence/rescue/software-viewer.jsonl",
+      "measurement": true
+    },
+    "status": "candidate behavior verified",
+    "remaining": "Use an explicit renderer settle probe to confirm the causal chain."
+  },
+  {
+    "id": "R-11",
+    "severity": "P2",
+    "subsystem": "Annotations",
+    "feature": "Cancel interrupted drawing",
+    "reproduction": "With a saved stroke visible, start a second stroke, press Escape before releasing, then inspect the retained SVG.",
+    "expected": "The completed stroke is preserved and the temporary stroke is cleared.",
+    "original": {
+      "status": "source-confirmed"
+    },
+    "rootCause": "Deactivation changed the mode but did not clear the active SVG preview and pointer capture.",
+    "files": [
+      "app/workspace-panel.tsx"
+    ],
+    "implementedChange": "Clear points, preview and capture on deactivation or cancellation.",
+    "regression": "scripts/browser-phase3.mjs \u00b7 canceledDrawingCleared",
+    "evidence": {
+      "status": "pass",
+      "artifact": "../evidence/rescue/extended-viewer.jsonl",
+      "canceledDrawingCleared": true
+    },
+    "status": "candidate behavior verified",
+    "remaining": "Physical touch cancellation is unverified."
+  },
+  {
+    "id": "R-12",
+    "severity": "P2",
+    "subsystem": "Rendering",
+    "feature": "Hover frame invalidation",
+    "reproduction": "Move over a visible structure after the camera becomes idle.",
+    "expected": "Renderer updates the hover highlight for the new target.",
+    "original": {
+      "status": "source-confirmed"
+    },
+    "rootCause": "Changing hover invalidated cached state without scheduling a render frame.",
+    "files": [
+      "app/scene.tsx"
+    ],
+    "implementedChange": "Schedule a frame on changed hover or pointer exit.",
+    "regression": "scripts/browser-rescue.mjs \u00b7 contextAndHover partially exercises hover",
+    "evidence": {
+      "status": "partial",
+      "artifact": "../evidence/rescue/final-interactions.jsonl"
+    },
+    "status": "fix implemented",
+    "remaining": "Target detection and context menu passed. Frame-level hover graphics assertion remains open."
+  },
+  {
+    "id": "R-13",
+    "severity": "P1",
+    "subsystem": "Rendering",
+    "feature": "Retry after WebGL initialization failure",
+    "reproduction": "In a disposable profile, make WebGL unavailable on startup, restore the capability, and press Retry.",
+    "expected": "The renderer starts and draws real geometry without requiring a browser reload.",
+    "original": {
+      "status": "fail",
+      "error": "Timed out waiting for !!document.querySelector('canvas')&&!document.querySelector('.loading')&&!!window.atlasProbe.lastGeometry"
+    },
+    "rootCause": "Retry only reached an already-initialized geometry stream. Renderer construction failure left no retry target.",
+    "files": [
+      "app/scene.tsx"
+    ],
+    "implementedChange": "Retry recreates an unavailable renderer, while ordinary chunk errors retain the lighter retry path.",
+    "regression": "scripts/browser-rescue.mjs \u00b7 webglRetry",
+    "evidence": {
+      "status": "pass",
+      "artifact": "../evidence/rescue/release-interactions.jsonl"
+    },
+    "status": "verified",
+    "remaining": "Permanent device incompatibility still requires a WebGL-capable browser."
+  },
+  {
+    "id": "R-14",
+    "severity": "P2",
+    "subsystem": "Accessibility",
+    "feature": "Practice results focus and essential label contrast",
+    "reproduction": "Submit a practice answer and create a visible distance measurement in the default theme.",
+    "expected": "Focus reaches the result score, and the active tab and distance label can be read.",
+    "original": {
+      "status": "observed",
+      "artifact": "../evidence/rescue/before-practice.jsonl",
+      "details": "Score followed all answer feedback; the ruler label and active tab had light text on light backgrounds."
+    },
+    "rootCause": "The score followed both question fieldsets. Legacy overlay and selected-tab colors inherited a foreground from the dark theme.",
+    "files": [
+      "app/education-panel.tsx",
+      "app/interface.css"
+    ],
+    "implementedChange": "Present and focus the score at the start of review. Use paired theme colors for the active tab and ruler label.",
+    "regression": "scripts/browser-rescue.mjs \u00b7 studyDraft and scripts/browser-phase3.mjs \u00b7 measurementContrast",
+    "evidence": {
+      "status": "pass",
+      "artifact": "../evidence/rescue/extended-viewer.jsonl",
+      "defaultRulerContrast": 14.97
+    },
+    "status": "verified",
+    "remaining": "Other themes, custom annotation colors and screen readers need independent coverage."
+  }
+]

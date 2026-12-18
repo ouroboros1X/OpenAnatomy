@@ -1,0 +1,182 @@
+{
+  "renderer": "ANGLE (Intel, Mesa Intel(R) Iris(R) Xe Graphics (ADL GT2), OpenGL ES 3.2)",
+  "url": "http://127.0.0.1:42006/",
+  "zoom": [
+    {
+      "label": "resized panels at DPR 2",
+      "part": "Frontal bone",
+      "anchor": [
+        -3.426698249213882e-17,
+        1.6441890327589148,
+        0.07716238479135384
+      ],
+      "projection": "perspective",
+      "viewport": {
+        "x": 0,
+        "y": 54,
+        "width": 1220,
+        "height": 806
+      },
+      "outcomes": [
+        {
+          "deltaY": -100,
+          "pixelDrift": 0,
+          "orientationDegrees": 0,
+          "matrixDelta": 0.4587,
+          "firstChangedRenderMs": 8.5,
+          "settledObservationMs": 540
+        },
+        {
+          "deltaY": 100,
+          "pixelDrift": 0,
+          "orientationDegrees": 0,
+          "matrixDelta": 0.4587,
+          "firstChangedRenderMs": 3.9,
+          "settledObservationMs": 526
+        }
+      ],
+      "pass": true,
+      "tolerance": {
+        "pixels": 1.5,
+        "orientationDegrees": 0.1
+      }
+    }
+  ],
+  "isolation": [
+    {
+      "names": [
+        "left first metatarsal bone"
+      ],
+      "startingViewDirection": [
+        0.4893366087717918,
+        -0.2838215523720645,
+        -0.8246180993192144
+      ],
+      "selectedCount": 1,
+      "renderedVisibleCount": 1,
+      "preIsolationVisibleCount": 296,
+      "cameraRotationDegrees": 0.0533,
+      "screenBounds": {
+        "center": {
+          "x": 548.450869359528,
+          "y": 360.6219452774635,
+          "z": 0.9922546381342048
+        },
+        "minX": 408.6990969146461,
+        "maxX": 710.3008640738113,
+        "minY": 219.31359654881905,
+        "maxY": 534.6864030250316,
+        "depthValid": true
+      },
+      "canvas": {
+        "x": 0,
+        "y": 54,
+        "width": 1220,
+        "height": 806
+      },
+      "overlappingPanels": [],
+      "projectedCenterToPrincipalPixels": 0,
+      "freeRectangle": {
+        "available": {
+          "x": 352,
+          "y": 64,
+          "width": 415,
+          "height": 626,
+          "center": {
+            "x": 559.5,
+            "y": 377
+          }
+        },
+        "projectedBoxCenterToFreeCenterPixels": 0,
+        "maximumOccupancy": 0.7268
+      },
+      "centerToForwardRayWorld": 0,
+      "geometryTranslationDelta": 0,
+      "insideCanvas": true,
+      "isolatedOnly": true,
+      "orbitAngleDegrees": 21.9704,
+      "orbitCenterDriftPixels": 0,
+      "pan": {
+        "pixels": 24.0795,
+        "orientationDegrees": 0.5796
+      },
+      "resizedWhileIsolated": {
+        "insideCanvas": true,
+        "viewport": {
+          "x": 0,
+          "y": 54,
+          "width": 1100,
+          "height": 716
+        }
+      },
+      "restoration": {
+        "viewMaxDelta": 0.0007,
+        "projectionMaxDelta": 0,
+        "visibilityRestored": true
+      },
+      "pass": false
+    }
+  ],
+  "regressions": [
+    {
+      "name": "idle render on demand",
+      "intervalMs": 240,
+      "draws": 0
+    },
+    {
+      "name": "resized panels and DPR",
+      "beforeWidth": 252,
+      "afterWidth": 330,
+      "devicePixelRatio": 2
+    }
+  ],
+  "initial": {
+    "canvas": {
+      "x": 0,
+      "y": 54,
+      "width": 1440,
+      "height": 846
+    },
+    "projection": [
+      1.9216259717941284,
+      0,
+      0,
+      0,
+      0,
+      3.270852565765381,
+      0,
+      0,
+      0,
+      0,
+      -1.0000200271606445,
+      -1,
+      0,
+      0,
+      -0.002000019885599613,
+      0
+    ],
+    "view": [
+      0.9438583850860596,
+      -0.018678313121199608,
+      0.32982194423675537,
+      0,
+      0,
+      0.9984002709388733,
+      0.05654090642929077,
+      0,
+      -0.33035042881965637,
+      -0.053366608917713165,
+      0.9423484802246094,
+      0,
+      -5.065392549852277e-16,
+      -0.6789122223854065,
+      -4.038447856903076,
+      1
+    ],
+    "draws": 76
+  },
+  "exceptions": [],
+  "failures": [
+    "Isolation or restoration: left first metatarsal bone"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "version": "0.1.0",
+  "channel": "limited-preview",
+  "date": "2026-12-11",
+  "sourceCommit": "0ffcb7784e476ee03d90cdbbe64e24eda151048e",
+  "publication": "local-review-only",
+  "signingStatus": "unsigned",
+  "artifacts": [
+    {
+      "filename": "human-atlas_0.1.0_all.deb",
+      "name": "Debian package",
+      "format": "DEB",
+      "bytes": 58147544,
+      "sha256": "f5a1e675893954d82f652c404b93506d18b3e0cc377eba9c1ba6057c42619889",
+      "platform": "Linux",
+      "architecture": "architecture-independent payload; tested on x86_64",
+      "signingStatus": "unsigned",
+      "systemRequirements": "Python 3, PyGObject, GTK 3 and WebKitGTK 4.1"
+    },
+    {
+      "filename": "human-atlas-0.1.0-linux-portable.tar.xz",
+      "name": "Portable Linux archive",
+      "format": "TAR.XZ",
+      "bytes": 58134564,
+      "sha256": "a304b811bffdbb802b5cdea814eb941c3b15be44477e63c083cecd2220b53ed8",
+      "platform": "Linux",
+      "architecture": "architecture-independent payload; tested on x86_64",
+      "signingStatus": "unsigned",
+      "systemRequirements": "Python 3, PyGObject, GTK 3 and WebKitGTK 4.1"
+    }
+  ],
+  "app": {
+    "files": 186,
+    "bytes": 159203093,
+    "largestFileBytes": 2997480,
+    "inventorySha256": "c5934eb19d8113f54342617351cb78d7afa8abab85fbd4a4c18e6eeb23379cd9"
+  }
+}

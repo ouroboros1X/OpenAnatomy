@@ -1,0 +1,10 @@
+{
+  "lockfileVersion": 3,
+  "count": 191,
+  "registries": {
+    "https://registry.npmjs.org": 191
+  },
+  "packagesWithInstallHooks": [
+    "node_modules/fsevents"
+  ]
+}

@@ -1,0 +1,39 @@
+
+> anatomy-studio@0.1.0 check
+> tsc --noEmit
+
+
+> anatomy-studio@0.1.0 test:phase2
+> node scripts/validate-phase2.mjs
+
+male: integrity, ID uniqueness, membership, local search, priority demand, regional filtering and visibility passed.
+female: integrity, ID uniqueness, membership, local search, priority demand, regional filtering and visibility passed.
+Dissection history, clip configuration and quality passed.
+
+> anatomy-studio@0.1.0 test:phase3
+> node scripts/validate-phase3.mjs
+
+male: source membership, missing groups, query-backed proximity, saved-scene validation and dissection isolation passed.
+female: source membership, missing groups, query-backed proximity, saved-scene validation and dissection isolation passed.
+Distance, angle, degenerate input, oblique normal and slab bounds passed.
+
+> anatomy-studio@0.1.0 test:medical
+> node scripts/validate-medical.mjs
+
+Medical module schema, safe geometry boundary, timeline seek/speed/step/end and malformed inputs passed.
+
+> anatomy-studio@0.1.0 test:education
+> node scripts/test-education.mjs
+
+Education tests passed: draft question validation, scoring, empty answers, review intervals, and bounded local data.
+
+> anatomy-studio@0.1.0 test:offline
+> node scripts/test-offline.mjs
+
+{"packageCount":3,"geometryFiles":79,"compressed":57397949,"raw":97893952,"dependencyChecks":true,"backupRoundTrip":true,"wrongPasswordAndTamperingRejected":true,"restoreRollback":true}
+
+> anatomy-studio@0.1.0 test:phase8
+> node scripts/test-phase8.mjs
+
+Initial gzip bytes: 295563
+Study retention and stale-write protection, flashcard cap, source and draft guards, metadata integrity and input limits passed.

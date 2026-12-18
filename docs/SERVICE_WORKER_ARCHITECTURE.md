@@ -1,0 +1,5 @@
+# Service worker architecture
+
+The Vite build hashes emitted app files and published metadata, fingerprints the shell and emits `sw.js`. On install, the worker verifies exact lengths and SHA-256 before caching each allowlisted response. Failed installation removes that release cache. The current release is cache-first for root navigation and its own shell inventory. Geometry uses a separate shared cache populated by explicit download operations. A fresh geometry request tries the origin first and uses a cached chunk if the network fails. Range requests, unrelated endpoints, non-GET requests and external URLs bypass the worker. Personal data never enters these caches.
+
+A new worker waits for all controlled windows to close before activation. This protects sessions in progress and avoids mixed manifests. Activation removes superseded shell caches. Geometry is retained for reuse and can be repaired through the catalogue. Deploy the complete build as one release. [MDN service worker lifecycle](https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps/Tutorials/CycleTracker/Service_workers)

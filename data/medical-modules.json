@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "modules": [
+    {
+      "id": "cardiac-cycle",
+      "version": 1,
+      "title": "Cardiac cycle",
+      "aliases": ["Ventricular systole and diastole"],
+      "specialty": "cardiology",
+      "system": "cardiac",
+      "region": "thorax",
+      "structureIds": [],
+      "objectives": ["Distinguish ventricular filling during diastole from contraction and ejection during systole.", "Follow the conceptual sequence of a heartbeat."],
+      "explanation": "A conceptual, two-phase overview of ventricular filling and ejection. The simplified cycle uses a normalized teaching timeline and includes no pressure or volume data.",
+      "geometry": [],
+      "animationId": "cardiac-cycle",
+      "conditions": ["atherosclerosis"],
+      "references": [{"id":"statpearls-cardiac-cycle","title":"Physiology, Cardiac Cycle","url":"https://www.ncbi.nlm.nih.gov/books/NBK459327/","publisher":"StatPearls, NCBI Bookshelf","published":"2022","accessed":"2026-12-10"},{"id":"statpearls-cardiac","title":"Physiology, Cardiac","url":"https://www.ncbi.nlm.nih.gov/books/NBK526089/","publisher":"StatPearls, NCBI Bookshelf","published":"2023","accessed":"2026-12-10"}],
+      "license": "Anatomy is linked only when source identifiers are verified. Explanatory prose is an original summary with cited sources.",
+      "review": "draft",
+      "limitations": "Educational sequence only. Not a pressure-volume model, ECG, clinical simulation or depiction of valve motion. Medical review pending.",
+      "audience": ["general","student","professional"],
+      "translations": [{"locale":"en","title":"Cardiac cycle","summary":"A conceptual overview of ventricular filling and ejection.","objectives":["Distinguish filling from ejection."],"status":"draft"}]
+    },
+    {
+      "id": "breathing-mechanics",
+      "version": 1,
+      "title": "Breathing mechanics",
+      "aliases": ["Diaphragmatic breathing"],
+      "specialty": "respiratory",
+      "system": "respiratory",
+      "region": "thorax",
+      "structureIds": [],
+      "objectives": ["Describe how diaphragm contraction increases space in the chest cavity during inspiration.", "Compare inspiration with passive expiration in a simplified cycle."],
+      "explanation": "An educational schematic links inspiration with diaphragm contraction and downward motion, chest expansion and inward airflow. Expiration shows relaxation and outward airflow.",
+      "geometry": [],
+      "animationId": "breathing-mechanics",
+      "conditions": ["asthma"],
+      "references": [{"id":"nhlbi-breathing","title":"How the Lungs Work: What Breathing Does for the Body","url":"https://www.nhlbi.nih.gov/health/lungs/breathing-benefits","publisher":"National Heart, Lung, and Blood Institute","accessed":"2026-12-10"},{"id":"nhlbi-controls","title":"How the Lungs Work: How Your Body Controls Breathing","url":"https://www.nhlbi.nih.gov/health/lungs/body-controls-breathing","publisher":"National Heart, Lung, and Blood Institute","accessed":"2026-12-10"}],
+      "license": "Anatomy is linked only when source identifiers are verified. Explanatory prose is an original summary with cited sources.",
+      "review": "draft",
+      "limitations": "Schematic motion does not deform the source anatomy or estimate lung volume, airflow, gas exchange or patient physiology. Medical review pending.",
+      "audience": ["general","student","professional"],
+      "translations": [{"locale":"en","title":"Breathing mechanics","summary":"A schematic inhalation and exhalation sequence.","objectives":["Describe diaphragm motion during breathing."],"status":"draft"}]
+    }
+  ]
+}

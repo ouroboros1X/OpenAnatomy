@@ -1,0 +1,24 @@
+Ready on loopback in 2002 ms
+Distance measurement diagnostic {
+  prompt: 'Pick the first point on a visible meshCancel',
+  targets: [
+    '', '', '', '', '', '', '', '', '', '', '',
+    '', '', '', '', '', '', '', '', '', '', '',
+    '', '', '', '', '', '', '', '', '', '', '',
+    '', '', '', '', '', '', '', '', '', '', '',
+    '', '', '', '', '', ''
+  ],
+  layers: '296 pieces visible\nHide all'
+}
+Browser diagnostic { title: 'Human Atlas', canvas: true, first: 1975.300000000745 } [] []
+file:///home/vinayak-top1/Desktop/anotomy/human-atlas/scripts/browser-benchmark.mjs:132
+  throw Error('Timed out waiting for ' + expression)
+        ^
+
+Error: Timed out waiting for !document.querySelector('.atlas-task-banner')
+    at waitFor (file:///home/vinayak-top1/Desktop/anotomy/human-atlas/scripts/browser-benchmark.mjs:132:9)
+    at async checkPhase3 (file:///home/vinayak-top1/Desktop/anotomy/human-atlas/scripts/browser-phase3.mjs:155:3)
+    at async run (file:///home/vinayak-top1/Desktop/anotomy/human-atlas/scripts/browser-benchmark.mjs:283:20)
+    at async file:///home/vinayak-top1/Desktop/anotomy/human-atlas/scripts/browser-benchmark.mjs:463:132
+
+Node.js v24.22.0

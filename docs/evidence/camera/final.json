@@ -1,0 +1,1851 @@
+{
+  "renderer": "ANGLE (Intel, Mesa Intel(R) Iris(R) Xe Graphics (ADL GT2), OpenGL ES 3.2)",
+  "url": "http://127.0.0.1:42007/",
+  "zoom": [
+    {
+      "label": "frontal bone",
+      "part": "Frontal bone",
+      "anchor": [
+        -3.4197504451409264e-17,
+        1.6466701294126866,
+        0.07700593415218382
+      ],
+      "projection": "perspective",
+      "viewport": {
+        "x": 0,
+        "y": 54,
+        "width": 1440,
+        "height": 846
+      },
+      "outcomes": [
+        {
+          "deltaY": -100,
+          "pixelDrift": 0,
+          "orientationDegrees": 0,
+          "matrixDelta": 0.8635,
+          "firstChangedRenderMs": 4.4,
+          "settledObservationMs": 527
+        },
+        {
+          "deltaY": 100,
+          "pixelDrift": 0,
+          "orientationDegrees": 0,
+          "matrixDelta": 0.8635,
+          "firstChangedRenderMs": 1.2,
+          "settledObservationMs": 510
+        }
+      ],
+      "pass": true,
+      "tolerance": {
+        "pixels": 1.5,
+        "orientationDegrees": 0.1
+      }
+    },
+    {
+      "label": "left third metacarpal bone",
+      "part": "Left third metacarpal bone",
+      "anchor": [
+        0.2609650542363348,
+        0.8297383031449699,
+        0.029279996761816474
+      ],
+      "projection": "perspective",
+      "viewport": {
+        "x": 0,
+        "y": 54,
+        "width": 1440,
+        "height": 846
+      },
+      "outcomes": [
+        {
+          "deltaY": -100,
+          "pixelDrift": 0,
+          "orientationDegrees": 0,
+          "matrixDelta": 0.8777,
+          "firstChangedRenderMs": 1.2,
+          "settledObservationMs": 527
+        },
+        {
+          "deltaY": 100,
+          "pixelDrift": 0,
+          "orientationDegrees": 0,
+          "matrixDelta": 0.8777,
+          "firstChangedRenderMs": 0.6,
+          "settledObservationMs": 517
+        }
+      ],
+      "pass": true,
+      "tolerance": {
+        "pixels": 1.5,
+        "orientationDegrees": 0.1
+      }
+    },
+    {
+      "label": "right third metacarpal bone",
+      "part": "Right third metacarpal bone",
+      "anchor": [
+        -0.26095464002523927,
+        0.8297355194921152,
+        0.029438422527487074
+      ],
+      "projection": "perspective",
+      "viewport": {
+        "x": 0,
+        "y": 54,
+        "width": 1440,
+        "height": 846
+      },
+      "outcomes": [
+        {
+          "deltaY": -100,
+          "pixelDrift": 0,
+          "orientationDegrees": 0,
+          "matrixDelta": 0.8776,
+          "firstChangedRenderMs": 0.8,
+          "settledObservationMs": 530
+        },
+        {
+          "deltaY": 100,
+          "pixelDrift": 0,
+          "orientationDegrees": 0,
+          "matrixDelta": 0.8776,
+          "firstChangedRenderMs": 1.5,
+          "settledObservationMs": 529
+        }
+      ],
+      "pass": true,
+      "tolerance": {
+        "pixels": 1.5,
+        "orientationDegrees": 0.1
+      }
+    },
+    {
+      "label": "left first metatarsal bone",
+      "part": "Left first metatarsal bone",
+      "anchor": [
+        0.08833942920486729,
+        0.03725148854371274,
+        0.07016192831528167
+      ],
+      "projection": "perspective",
+      "viewport": {
+        "x": 0,
+        "y": 54,
+        "width": 1440,
+        "height": 846
+      },
+      "outcomes": [
+        {
+          "deltaY": -100,
+          "pixelDrift": 0,
+          "orientationDegrees": 0,
+          "matrixDelta": 0.8721,
+          "firstChangedRenderMs": 1.3,
+          "settledObservationMs": 527
+        },
+        {
+          "deltaY": 100,
+          "pixelDrift": 0,
+          "orientationDegrees": 0,
+          "matrixDelta": 0.8721,
+          "firstChangedRenderMs": 2.5,
+          "settledObservationMs": 538
+        }
+      ],
+      "pass": true,
+      "tolerance": {
+        "pixels": 1.5,
+        "orientationDegrees": 0.1
+      }
+    },
+    {
+      "label": "right first metatarsal bone",
+      "part": "Right first metatarsal bone",
+      "anchor": [
+        -0.088338447264494,
+        0.03725952210506511,
+        0.07020560169513779
+      ],
+      "projection": "perspective",
+      "viewport": {
+        "x": 0,
+        "y": 54,
+        "width": 1440,
+        "height": 846
+      },
+      "outcomes": [
+        {
+          "deltaY": -100,
+          "pixelDrift": 0,
+          "orientationDegrees": 0,
+          "matrixDelta": 0.8721,
+          "firstChangedRenderMs": 1.4,
+          "settledObservationMs": 520
+        },
+        {
+          "deltaY": 100,
+          "pixelDrift": 0,
+          "orientationDegrees": 0,
+          "matrixDelta": 0.8721,
+          "firstChangedRenderMs": 1.1,
+          "settledObservationMs": 533
+        }
+      ],
+      "pass": true,
+      "tolerance": {
+        "pixels": 1.5,
+        "orientationDegrees": 0.1
+      }
+    },
+    {
+      "label": "heart",
+      "part": "Wall of left atrium",
+      "anchor": [
+        0.05671926474281819,
+        1.335940256038552,
+        0.01620634702926322
+      ],
+      "projection": "perspective",
+      "viewport": {
+        "x": 0,
+        "y": 54,
+        "width": 1440,
+        "height": 846
+      },
+      "outcomes": [
+        {
+          "deltaY": -100,
+          "pixelDrift": 0.1517,
+          "orientationDegrees": 0.0458,
+          "matrixDelta": 0.0971,
+          "firstChangedRenderMs": 1.6,
+          "settledObservationMs": 521
+        },
+        {
+          "deltaY": 100,
+          "pixelDrift": 0.1181,
+          "orientationDegrees": 0,
+          "matrixDelta": 0.0975,
+          "firstChangedRenderMs": 5.6,
+          "settledObservationMs": 543
+        }
+      ],
+      "pass": true,
+      "tolerance": {
+        "pixels": 1.5,
+        "orientationDegrees": 0.1
+      }
+    },
+    {
+      "label": "brain",
+      "part": "Left superior frontal gyrus",
+      "anchor": [
+        0.018813216270329752,
+        1.7020070230617965,
+        0.00044657349645102484
+      ],
+      "projection": "perspective",
+      "viewport": {
+        "x": 0,
+        "y": 54,
+        "width": 1440,
+        "height": 846
+      },
+      "outcomes": [
+        {
+          "deltaY": -100,
+          "pixelDrift": 0.122,
+          "orientationDegrees": 0.0306,
+          "matrixDelta": 0.14,
+          "firstChangedRenderMs": 3,
+          "settledObservationMs": 525
+        },
+        {
+          "deltaY": 100,
+          "pixelDrift": 0.095,
+          "orientationDegrees": 0,
+          "matrixDelta": 0.1403,
+          "firstChangedRenderMs": 5.6,
+          "settledObservationMs": 538
+        }
+      ],
+      "pass": true,
+      "tolerance": {
+        "pixels": 1.5,
+        "orientationDegrees": 0.1
+      }
+    },
+    {
+      "label": "vertebral column",
+      "part": "Intervertebral disk of seventh thoracic vertebra",
+      "anchor": [
+        0.004770863946096646,
+        1.2887533683405836,
+        -0.03216450315172764
+      ],
+      "projection": "perspective",
+      "viewport": {
+        "x": 0,
+        "y": 54,
+        "width": 1440,
+        "height": 846
+      },
+      "outcomes": [
+        {
+          "deltaY": -100,
+          "pixelDrift": 0.0517,
+          "orientationDegrees": 0.0266,
+          "matrixDelta": 0.2842,
+          "firstChangedRenderMs": 2,
+          "settledObservationMs": 534
+        },
+        {
+          "deltaY": 100,
+          "pixelDrift": 0.0403,
+          "orientationDegrees": 0,
+          "matrixDelta": 0.2843,
+          "firstChangedRenderMs": 1.7,
+          "settledObservationMs": 534
+        }
+      ],
+      "pass": true,
+      "tolerance": {
+        "pixels": 1.5,
+        "orientationDegrees": 0.1
+      }
+    },
+    {
+      "label": "left optic nerve",
+      "part": "Left optic nerve",
+      "anchor": [
+        0.016031700150723253,
+        1.6051845490010215,
+        0.026928487700256867
+      ],
+      "projection": "perspective",
+      "viewport": {
+        "x": 0,
+        "y": 54,
+        "width": 1440,
+        "height": 846
+      },
+      "outcomes": [
+        {
+          "deltaY": -100,
+          "pixelDrift": 0.0002,
+          "orientationDegrees": 0,
+          "matrixDelta": 0.0382,
+          "firstChangedRenderMs": 0.7,
+          "settledObservationMs": 515
+        },
+        {
+          "deltaY": 100,
+          "pixelDrift": 0.0002,
+          "orientationDegrees": 0,
+          "matrixDelta": 0.0382,
+          "firstChangedRenderMs": 0.3,
+          "settledObservationMs": 520
+        }
+      ],
+      "pass": true,
+      "tolerance": {
+        "pixels": 1.5,
+        "orientationDegrees": 0.1
+      }
+    },
+    {
+      "label": "dorsal carpal branch of left radial artery",
+      "part": "Dorsal carpal branch of left radial artery",
+      "anchor": [
+        0.2618100598652195,
+        0.8650642110151928,
+        0.011156435676392521
+      ],
+      "projection": "perspective",
+      "viewport": {
+        "x": 0,
+        "y": 54,
+        "width": 1440,
+        "height": 846
+      },
+      "outcomes": [
+        {
+          "deltaY": -100,
+          "pixelDrift": 0.2754,
+          "orientationDegrees": 0,
+          "matrixDelta": 0.0114,
+          "firstChangedRenderMs": 0.5,
+          "settledObservationMs": 535
+        },
+        {
+          "deltaY": 100,
+          "pixelDrift": 0.2145,
+          "orientationDegrees": 0,
+          "matrixDelta": 0.0114,
+          "firstChangedRenderMs": 0.8,
+          "settledObservationMs": 533
+        }
+      ],
+      "pass": true,
+      "tolerance": {
+        "pixels": 1.5,
+        "orientationDegrees": 0.1
+      }
+    },
+    {
+      "label": "orthographic left hand",
+      "part": "Left third metacarpal bone",
+      "anchor": [
+        0.2630873869192885,
+        0.8309485660180124,
+        0.029142936104506578
+      ],
+      "projection": "orthographic",
+      "viewport": {
+        "x": 0,
+        "y": 54,
+        "width": 1440,
+        "height": 846
+      },
+      "outcomes": [
+        {
+          "deltaY": -100,
+          "pixelDrift": 0,
+          "orientationDegrees": 0,
+          "matrixDelta": 0.2323,
+          "firstChangedRenderMs": 3.1,
+          "settledObservationMs": 546
+        },
+        {
+          "deltaY": 100,
+          "pixelDrift": 0,
+          "orientationDegrees": 0,
+          "matrixDelta": 0.2323,
+          "firstChangedRenderMs": 1.4,
+          "settledObservationMs": 550
+        }
+      ],
+      "pass": true,
+      "tolerance": {
+        "pixels": 1.5,
+        "orientationDegrees": 0.1
+      }
+    },
+    {
+      "label": "background target plane",
+      "part": "target-depth plane",
+      "anchor": [
+        -0.32568755316433506,
+        1.3150180459737801,
+        0.07588955421566768
+      ],
+      "projection": "perspective",
+      "viewport": {
+        "x": 0,
+        "y": 54,
+        "width": 1440,
+        "height": 846
+      },
+      "outcomes": [
+        {
+          "deltaY": -100,
+          "pixelDrift": 0,
+          "orientationDegrees": 0,
+          "matrixDelta": 0.8848,
+          "firstChangedRenderMs": 0.7,
+          "settledObservationMs": 533
+        },
+        {
+          "deltaY": 100,
+          "pixelDrift": 0,
+          "orientationDegrees": 0,
+          "matrixDelta": 0.8848,
+          "firstChangedRenderMs": 1,
+          "settledObservationMs": 537
+        }
+      ],
+      "pass": true,
+      "tolerance": {
+        "pixels": 1.5,
+        "orientationDegrees": 0.1
+      }
+    },
+    {
+      "label": "resized panels at DPR 2",
+      "part": "Frontal bone",
+      "anchor": [
+        0.011234620863340705,
+        1.6457798645508013,
+        0.07653050575196119
+      ],
+      "projection": "perspective",
+      "viewport": {
+        "x": 0,
+        "y": 54,
+        "width": 1220,
+        "height": 806
+      },
+      "outcomes": [
+        {
+          "deltaY": -100,
+          "pixelDrift": 0.2167,
+          "orientationDegrees": 0.4204,
+          "matrixDelta": 0.4553,
+          "firstChangedRenderMs": 3.8,
+          "settledObservationMs": 552
+        },
+        {
+          "deltaY": 100,
+          "pixelDrift": 0.1913,
+          "orientationDegrees": 0,
+          "matrixDelta": 0.4548,
+          "firstChangedRenderMs": 2.1,
+          "settledObservationMs": 527
+        }
+      ],
+      "pass": false,
+      "tolerance": {
+        "pixels": 1.5,
+        "orientationDegrees": 0.1
+      }
+    },
+    {
+      "label": "reference viewport",
+      "part": "Left femur",
+      "anchor": [
+        0.12498314588569093,
+        0.6239468784891168,
+        -0.04498665191195794
+      ],
+      "projection": "perspective",
+      "viewport": {
+        "x": 721,
+        "y": 54,
+        "width": 719,
+        "height": 846
+      },
+      "outcomes": [
+        {
+          "deltaY": -100,
+          "pixelDrift": 0,
+          "orientationDegrees": 0,
+          "matrixDelta": 1.1137,
+          "firstChangedRenderMs": 1.9,
+          "settledObservationMs": 517
+        },
+        {
+          "deltaY": 100,
+          "pixelDrift": 0,
+          "orientationDegrees": 0,
+          "matrixDelta": 1.1137,
+          "firstChangedRenderMs": 0.9,
+          "settledObservationMs": 512
+        }
+      ],
+      "pass": true,
+      "tolerance": {
+        "pixels": 1.5,
+        "orientationDegrees": 0.1
+      }
+    },
+    {
+      "label": "fullscreen hand",
+      "part": "Left third metacarpal bone",
+      "anchor": [
+        0.26136503394967714,
+        0.831577270091427,
+        0.02897418156371101
+      ],
+      "projection": "perspective",
+      "viewport": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 900
+      },
+      "outcomes": [
+        {
+          "deltaY": -100,
+          "pixelDrift": 0,
+          "orientationDegrees": 0,
+          "matrixDelta": 0.8578,
+          "firstChangedRenderMs": 1.5,
+          "settledObservationMs": 521
+        },
+        {
+          "deltaY": 100,
+          "pixelDrift": 0,
+          "orientationDegrees": 0,
+          "matrixDelta": 0.8578,
+          "firstChangedRenderMs": 1.4,
+          "settledObservationMs": 523
+        }
+      ],
+      "pass": true,
+      "tolerance": {
+        "pixels": 1.5,
+        "orientationDegrees": 0.1
+      }
+    },
+    {
+      "label": "hand after returning from fullscreen",
+      "part": "Left third metacarpal bone",
+      "anchor": [
+        0.26271926847528726,
+        0.829637211392443,
+        0.029626676015856113
+      ],
+      "projection": "perspective",
+      "viewport": {
+        "x": 0,
+        "y": 54,
+        "width": 1440,
+        "height": 846
+      },
+      "outcomes": [
+        {
+          "deltaY": -100,
+          "pixelDrift": 0,
+          "orientationDegrees": 0,
+          "matrixDelta": 0.8576,
+          "firstChangedRenderMs": 1.3,
+          "settledObservationMs": 522
+        },
+        {
+          "deltaY": 100,
+          "pixelDrift": 0,
+          "orientationDegrees": 0,
+          "matrixDelta": 0.8576,
+          "firstChangedRenderMs": 1.2,
+          "settledObservationMs": 522
+        }
+      ],
+      "pass": true,
+      "tolerance": {
+        "pixels": 1.5,
+        "orientationDegrees": 0.1
+      }
+    }
+  ],
+  "isolation": [
+    {
+      "names": [
+        "left first metatarsal bone"
+      ],
+      "startingViewDirection": [
+        -0.47001842065898014,
+        -0.2716588103139881,
+        0.8398119878996885
+      ],
+      "selectedCount": 1,
+      "renderedVisibleCount": 1,
+      "preIsolationVisibleCount": 296,
+      "cameraRotationDegrees": 0.051,
+      "screenBounds": {
+        "center": {
+          "x": 653.2134148862973,
+          "y": 364.14188017047934,
+          "z": 0.9893722742964283
+        },
+        "minX": 459.8400023375305,
+        "maxX": 892.1600287722187,
+        "minY": 170.11812314773306,
+        "maxY": 623.8818737748453,
+        "depthValid": true
+      },
+      "canvas": {
+        "x": 0,
+        "y": 54,
+        "width": 1440,
+        "height": 846
+      },
+      "overlappingPanels": [],
+      "projectedCenterToPrincipalPixels": 0,
+      "freeRectangle": {
+        "available": {
+          "x": 274,
+          "y": 64,
+          "width": 804,
+          "height": 666,
+          "center": {
+            "x": 676,
+            "y": 397
+          }
+        },
+        "projectedBoxCenterToFreeCenterPixels": 0,
+        "maximumOccupancy": 0.6813
+      },
+      "centerToForwardRayWorld": 0,
+      "geometryTranslationDelta": 0,
+      "insideCanvas": true,
+      "isolatedOnly": true,
+      "orbitAngleDegrees": 20.9937,
+      "orbitCenterDriftPixels": 0,
+      "pan": {
+        "pixels": 24.0828,
+        "orientationDegrees": 0.0518
+      },
+      "restoration": {
+        "viewMaxDelta": 0.2682,
+        "projectionMaxDelta": 0.0626,
+        "restoredVisibleCount": 296,
+        "visibilityRestored": true
+      },
+      "pass": false
+    },
+    {
+      "names": [
+        "left femur"
+      ],
+      "startingViewDirection": [
+        -0.4706523995890653,
+        -0.2720533896672265,
+        0.8393290605785236
+      ],
+      "selectedCount": 1,
+      "renderedVisibleCount": 1,
+      "preIsolationVisibleCount": 296,
+      "cameraRotationDegrees": 0,
+      "screenBounds": {
+        "center": {
+          "x": 676.0872850049911,
+          "y": 398.8560946785903,
+          "z": 0.9984629654299919
+        },
+        "minX": 600.3101423472832,
+        "maxX": 751.6898498455226,
+        "minY": 139.11608303972062,
+        "maxY": 654.8838733739044,
+        "depthValid": true
+      },
+      "canvas": {
+        "x": 0,
+        "y": 54,
+        "width": 1440,
+        "height": 846
+      },
+      "overlappingPanels": [],
+      "projectedCenterToPrincipalPixels": 0,
+      "freeRectangle": {
+        "available": {
+          "x": 274,
+          "y": 64,
+          "width": 804,
+          "height": 666,
+          "center": {
+            "x": 676,
+            "y": 397
+          }
+        },
+        "projectedBoxCenterToFreeCenterPixels": 0,
+        "maximumOccupancy": 0.7744
+      },
+      "centerToForwardRayWorld": 0,
+      "geometryTranslationDelta": 0,
+      "insideCanvas": true,
+      "isolatedOnly": true,
+      "orbitAngleDegrees": 21.0924,
+      "orbitCenterDriftPixels": 0,
+      "restoration": {
+        "viewMaxDelta": 0.0082,
+        "projectionMaxDelta": 0.0002,
+        "restoredVisibleCount": 296,
+        "visibilityRestored": true
+      },
+      "pass": false
+    },
+    {
+      "names": [
+        "left third metacarpal bone"
+      ],
+      "startingViewDirection": [
+        -0.4706523995890653,
+        -0.2720533896672265,
+        0.8393290605785236
+      ],
+      "selectedCount": 1,
+      "renderedVisibleCount": 1,
+      "preIsolationVisibleCount": 296,
+      "cameraRotationDegrees": 0,
+      "screenBounds": {
+        "center": {
+          "x": 671.0644775167359,
+          "y": 386.1919164678395,
+          "z": 0.9900164749407738
+        },
+        "minX": 559.2358392710868,
+        "maxX": 792.7641711358817,
+        "minY": 148.067899119383,
+        "maxY": 645.9319140624032,
+        "depthValid": true
+      },
+      "canvas": {
+        "x": 0,
+        "y": 54,
+        "width": 1440,
+        "height": 846
+      },
+      "overlappingPanels": [],
+      "projectedCenterToPrincipalPixels": 0.0001,
+      "freeRectangle": {
+        "available": {
+          "x": 274,
+          "y": 64,
+          "width": 804,
+          "height": 666,
+          "center": {
+            "x": 676,
+            "y": 397
+          }
+        },
+        "projectedBoxCenterToFreeCenterPixels": 0.0001,
+        "maximumOccupancy": 0.7475
+      },
+      "centerToForwardRayWorld": 0,
+      "geometryTranslationDelta": 0,
+      "insideCanvas": true,
+      "isolatedOnly": true,
+      "orbitAngleDegrees": 20.9937,
+      "orbitCenterDriftPixels": 0.0001,
+      "restoration": {
+        "viewMaxDelta": 0,
+        "projectionMaxDelta": 0,
+        "restoredVisibleCount": 296,
+        "visibilityRestored": true
+      },
+      "pass": true
+    },
+    {
+      "names": [
+        "middle phalanx of left index finger"
+      ],
+      "startingViewDirection": [
+        -0.4706523995890653,
+        -0.2720533896672265,
+        0.8393290605785236
+      ],
+      "selectedCount": 1,
+      "renderedVisibleCount": 1,
+      "preIsolationVisibleCount": 296,
+      "cameraRotationDegrees": 0,
+      "screenBounds": {
+        "center": {
+          "x": 661.9336092007163,
+          "y": 369.7926689327468,
+          "z": 0.9750791875654795
+        },
+        "minX": 470.2086762042173,
+        "maxX": 881.791429790842,
+        "minY": 164.46650066797943,
+        "maxY": 629.532580154995,
+        "depthValid": true
+      },
+      "canvas": {
+        "x": 0,
+        "y": 54,
+        "width": 1440,
+        "height": 846
+      },
+      "overlappingPanels": [],
+      "projectedCenterToPrincipalPixels": 0.0005,
+      "freeRectangle": {
+        "available": {
+          "x": 274,
+          "y": 64,
+          "width": 804,
+          "height": 666,
+          "center": {
+            "x": 676,
+            "y": 397
+          }
+        },
+        "projectedBoxCenterToFreeCenterPixels": 0.0005,
+        "maximumOccupancy": 0.6983
+      },
+      "centerToForwardRayWorld": 0,
+      "geometryTranslationDelta": 0,
+      "insideCanvas": true,
+      "isolatedOnly": true,
+      "orbitAngleDegrees": 20.9937,
+      "orbitCenterDriftPixels": 0.0007,
+      "restoration": {
+        "viewMaxDelta": 0,
+        "projectionMaxDelta": 0,
+        "restoredVisibleCount": 296,
+        "visibilityRestored": true
+      },
+      "pass": true
+    },
+    {
+      "names": [
+        "skull"
+      ],
+      "startingViewDirection": [
+        -0.7355109908569673,
+        -0.5060899160862239,
+        0.45044042798625566
+      ],
+      "selectedCount": 43,
+      "renderedVisibleCount": 43,
+      "preIsolationVisibleCount": 319,
+      "cameraRotationDegrees": 0.0468,
+      "screenBounds": {
+        "center": {
+          "x": 678.3453807721381,
+          "y": 383.2459631283238,
+          "z": 0.9976990541464156
+        },
+        "minX": 455.8087543247911,
+        "maxX": 896.1912511035197,
+        "minY": 151.01418648276658,
+        "maxY": 642.9859594527101,
+        "depthValid": true
+      },
+      "canvas": {
+        "x": 0,
+        "y": 54,
+        "width": 1440,
+        "height": 846
+      },
+      "overlappingPanels": [],
+      "projectedCenterToPrincipalPixels": 0,
+      "freeRectangle": {
+        "available": {
+          "x": 274,
+          "y": 64,
+          "width": 804,
+          "height": 666,
+          "center": {
+            "x": 676,
+            "y": 397
+          }
+        },
+        "projectedBoxCenterToFreeCenterPixels": 0.0001,
+        "maximumOccupancy": 0.7387
+      },
+      "centerToForwardRayWorld": 0,
+      "geometryTranslationDelta": 0,
+      "insideCanvas": true,
+      "isolatedOnly": true,
+      "orbitAngleDegrees": 18.9027,
+      "orbitCenterDriftPixels": 0.0001,
+      "restoration": {
+        "viewMaxDelta": 0.0007,
+        "projectionMaxDelta": 0,
+        "restoredVisibleCount": 319,
+        "visibilityRestored": true
+      },
+      "pass": true
+    },
+    {
+      "names": [
+        "heart"
+      ],
+      "startingViewDirection": [
+        -0.7357030013720828,
+        -0.5064435073244625,
+        0.44972888239583425
+      ],
+      "selectedCount": 83,
+      "renderedVisibleCount": 83,
+      "preIsolationVisibleCount": 379,
+      "cameraRotationDegrees": 0,
+      "screenBounds": {
+        "center": {
+          "x": 685.1576850162751,
+          "y": 377.33920789615865,
+          "z": 0.9959214930957516
+        },
+        "minX": 449.27656261439,
+        "maxX": 902.7234289437332,
+        "minY": 156.92106700593357,
+        "maxY": 637.0792107349081,
+        "depthValid": true
+      },
+      "canvas": {
+        "x": 0,
+        "y": 54,
+        "width": 1440,
+        "height": 846
+      },
+      "overlappingPanels": [],
+      "projectedCenterToPrincipalPixels": 0.0001,
+      "freeRectangle": {
+        "available": {
+          "x": 274,
+          "y": 64,
+          "width": 804,
+          "height": 666,
+          "center": {
+            "x": 676,
+            "y": 397
+          }
+        },
+        "projectedBoxCenterToFreeCenterPixels": 0.0001,
+        "maximumOccupancy": 0.721
+      },
+      "centerToForwardRayWorld": 0,
+      "geometryTranslationDelta": 0,
+      "insideCanvas": true,
+      "isolatedOnly": true,
+      "orbitAngleDegrees": 18.9027,
+      "orbitCenterDriftPixels": 0.0001,
+      "restoration": {
+        "viewMaxDelta": 0.3213,
+        "projectionMaxDelta": 0,
+        "restoredVisibleCount": 379,
+        "visibilityRestored": true
+      },
+      "pass": false
+    },
+    {
+      "names": [
+        "left kidney"
+      ],
+      "startingViewDirection": [
+        -0.7357030013720828,
+        -0.5064435073244625,
+        0.44972888239583425
+      ],
+      "selectedCount": 1,
+      "renderedVisibleCount": 1,
+      "preIsolationVisibleCount": 297,
+      "cameraRotationDegrees": 0,
+      "screenBounds": {
+        "center": {
+          "x": 681.4466157339095,
+          "y": 394.39749803774725,
+          "z": 0.9941626631053707
+        },
+        "minX": 533.7680777524597,
+        "maxX": 818.2319194341278,
+        "minY": 139.86263897306225,
+        "maxY": 654.1374838014433,
+        "depthValid": true
+      },
+      "canvas": {
+        "x": 0,
+        "y": 54,
+        "width": 1440,
+        "height": 846
+      },
+      "overlappingPanels": [],
+      "projectedCenterToPrincipalPixels": 0,
+      "freeRectangle": {
+        "available": {
+          "x": 274,
+          "y": 64,
+          "width": 804,
+          "height": 666,
+          "center": {
+            "x": 676,
+            "y": 397
+          }
+        },
+        "projectedBoxCenterToFreeCenterPixels": 0.0001,
+        "maximumOccupancy": 0.7722
+      },
+      "centerToForwardRayWorld": 0,
+      "geometryTranslationDelta": 0,
+      "insideCanvas": true,
+      "isolatedOnly": true,
+      "orbitAngleDegrees": 18.9027,
+      "orbitCenterDriftPixels": 0.0001,
+      "restoration": {
+        "viewMaxDelta": 0,
+        "projectionMaxDelta": 0,
+        "restoredVisibleCount": 297,
+        "visibilityRestored": true
+      },
+      "pass": true
+    },
+    {
+      "names": [
+        "left lung"
+      ],
+      "startingViewDirection": [
+        -0.7060358548981107,
+        -0.7076552534976691,
+        0.027155364027093173
+      ],
+      "selectedCount": 124,
+      "renderedVisibleCount": 124,
+      "preIsolationVisibleCount": 420,
+      "cameraRotationDegrees": 0.0407,
+      "screenBounds": {
+        "center": {
+          "x": 680.1173787822366,
+          "y": 412.2049411599094,
+          "z": 0.9971275171753977
+        },
+        "minX": 485.51303407226595,
+        "maxX": 866.4869661493179,
+        "minY": 152.46493064342906,
+        "maxY": 641.5349124686751,
+        "depthValid": true
+      },
+      "canvas": {
+        "x": 0,
+        "y": 54,
+        "width": 1440,
+        "height": 846
+      },
+      "overlappingPanels": [],
+      "projectedCenterToPrincipalPixels": 0.0001,
+      "freeRectangle": {
+        "available": {
+          "x": 274,
+          "y": 64,
+          "width": 804,
+          "height": 666,
+          "center": {
+            "x": 676,
+            "y": 397
+          }
+        },
+        "projectedBoxCenterToFreeCenterPixels": 0.0001,
+        "maximumOccupancy": 0.7343
+      },
+      "centerToForwardRayWorld": 0,
+      "geometryTranslationDelta": 0,
+      "insideCanvas": true,
+      "isolatedOnly": true,
+      "orbitAngleDegrees": 16.0509,
+      "orbitCenterDriftPixels": 0.0001,
+      "restoration": {
+        "viewMaxDelta": 0.0008,
+        "projectionMaxDelta": 0,
+        "restoredVisibleCount": 420,
+        "visibilityRestored": true
+      },
+      "pass": true
+    },
+    {
+      "names": [
+        "brain"
+      ],
+      "startingViewDirection": [
+        -0.4494204799710647,
+        -0.8632650933972065,
+        -0.22977077861314338
+      ],
+      "selectedCount": 59,
+      "renderedVisibleCount": 59,
+      "preIsolationVisibleCount": 355,
+      "cameraRotationDegrees": 0.0334,
+      "screenBounds": {
+        "center": {
+          "x": 672.0973304547992,
+          "y": 403.9840629637998,
+          "z": 0.9972250690737586
+        },
+        "minX": 435.8249515629243,
+        "maxX": 916.175053919306,
+        "minY": 144.2440420462285,
+        "maxY": 649.7560906852209,
+        "depthValid": true
+      },
+      "canvas": {
+        "x": 0,
+        "y": 54,
+        "width": 1440,
+        "height": 846
+      },
+      "overlappingPanels": [],
+      "projectedCenterToPrincipalPixels": 0.0001,
+      "freeRectangle": {
+        "available": {
+          "x": 274,
+          "y": 64,
+          "width": 804,
+          "height": 666,
+          "center": {
+            "x": 676,
+            "y": 397
+          }
+        },
+        "projectedBoxCenterToFreeCenterPixels": 0.0001,
+        "maximumOccupancy": 0.759
+      },
+      "centerToForwardRayWorld": 0,
+      "geometryTranslationDelta": 0,
+      "insideCanvas": true,
+      "isolatedOnly": true,
+      "orbitAngleDegrees": 12.9311,
+      "orbitCenterDriftPixels": 0.0001,
+      "restoration": {
+        "viewMaxDelta": 0.2929,
+        "projectionMaxDelta": 0.014,
+        "restoredVisibleCount": 355,
+        "visibilityRestored": true
+      },
+      "pass": false
+    },
+    {
+      "names": [
+        "vertebral column"
+      ],
+      "startingViewDirection": [
+        -0.23294208552534407,
+        -0.9388512811303422,
+        -0.2535670655093411
+      ],
+      "selectedCount": 48,
+      "renderedVisibleCount": 48,
+      "preIsolationVisibleCount": 296,
+      "cameraRotationDegrees": 0,
+      "screenBounds": {
+        "center": {
+          "x": 676.2101886775637,
+          "y": 443.61503465510657,
+          "z": 0.998555018736953
+        },
+        "minX": 562.6103514874018,
+        "maxX": 789.3896473843191,
+        "minY": 183.87501721227824,
+        "maxY": 610.124990766112,
+        "depthValid": true
+      },
+      "canvas": {
+        "x": 0,
+        "y": 54,
+        "width": 1440,
+        "height": 846
+      },
+      "overlappingPanels": [],
+      "projectedCenterToPrincipalPixels": 0,
+      "freeRectangle": {
+        "available": {
+          "x": 274,
+          "y": 64,
+          "width": 804,
+          "height": 666,
+          "center": {
+            "x": 676,
+            "y": 397
+          }
+        },
+        "projectedBoxCenterToFreeCenterPixels": 0,
+        "maximumOccupancy": 0.64
+      },
+      "centerToForwardRayWorld": 0,
+      "geometryTranslationDelta": 0,
+      "insideCanvas": true,
+      "isolatedOnly": true,
+      "orbitAngleDegrees": 11.0584,
+      "orbitCenterDriftPixels": 0,
+      "restoration": {
+        "viewMaxDelta": 0.2908,
+        "projectionMaxDelta": 0,
+        "restoredVisibleCount": 296,
+        "visibilityRestored": true
+      },
+      "pass": false
+    },
+    {
+      "names": [
+        "left optic nerve"
+      ],
+      "startingViewDirection": [
+        -0.060939673241791,
+        -0.9860353454870471,
+        -0.1549859789639813
+      ],
+      "selectedCount": 2,
+      "renderedVisibleCount": 2,
+      "preIsolationVisibleCount": 298,
+      "cameraRotationDegrees": 0,
+      "screenBounds": {
+        "center": {
+          "x": 679.8201926830143,
+          "y": 406.91460083200496,
+          "z": 0.9882216611479383
+        },
+        "minX": 465.81048787245055,
+        "maxX": 886.1895094811931,
+        "minY": 147.17468924550028,
+        "maxY": 646.8252228639666,
+        "depthValid": true
+      },
+      "canvas": {
+        "x": 0,
+        "y": 54,
+        "width": 1440,
+        "height": 846
+      },
+      "overlappingPanels": [],
+      "projectedCenterToPrincipalPixels": 0,
+      "freeRectangle": {
+        "available": {
+          "x": 274,
+          "y": 64,
+          "width": 804,
+          "height": 666,
+          "center": {
+            "x": 676,
+            "y": 397
+          }
+        },
+        "projectedBoxCenterToFreeCenterPixels": 0,
+        "maximumOccupancy": 0.7502
+      },
+      "centerToForwardRayWorld": 0,
+      "geometryTranslationDelta": 0,
+      "insideCanvas": true,
+      "isolatedOnly": true,
+      "orbitAngleDegrees": 9.5864,
+      "orbitCenterDriftPixels": 0,
+      "restoration": {
+        "viewMaxDelta": 0.3375,
+        "projectionMaxDelta": 0,
+        "restoredVisibleCount": 298,
+        "visibilityRestored": true
+      },
+      "pass": false
+    },
+    {
+      "names": [
+        "dorsal carpal branch of left radial artery"
+      ],
+      "startingViewDirection": [
+        1.3333776394113255e-7,
+        -0.9999999999995,
+        -9.910706921795783e-7
+      ],
+      "selectedCount": 1,
+      "renderedVisibleCount": 1,
+      "preIsolationVisibleCount": 297,
+      "cameraRotationDegrees": 0,
+      "screenBounds": {
+        "center": {
+          "x": 675.9998284288346,
+          "y": 397.0000933197215,
+          "z": 0.959608975261087
+        },
+        "minX": 362.4396767724741,
+        "maxX": 989.5600009926434,
+        "minY": 217.29350401231184,
+        "maxY": 576.7065059020142,
+        "depthValid": true
+      },
+      "canvas": {
+        "x": 0,
+        "y": 54,
+        "width": 1440,
+        "height": 846
+      },
+      "overlappingPanels": [],
+      "projectedCenterToPrincipalPixels": 0.0002,
+      "freeRectangle": {
+        "available": {
+          "x": 274,
+          "y": 64,
+          "width": 804,
+          "height": 666,
+          "center": {
+            "x": 676,
+            "y": 397
+          }
+        },
+        "projectedBoxCenterToFreeCenterPixels": 0.0002,
+        "maximumOccupancy": 0.78
+      },
+      "centerToForwardRayWorld": 0,
+      "geometryTranslationDelta": 0,
+      "insideCanvas": true,
+      "isolatedOnly": true,
+      "orbitAngleDegrees": 0,
+      "orbitCenterDriftPixels": 0.0003,
+      "restoration": {
+        "viewMaxDelta": 0.3292,
+        "projectionMaxDelta": 0.0242,
+        "restoredVisibleCount": 297,
+        "visibilityRestored": true
+      },
+      "pass": false
+    },
+    {
+      "names": [
+        "abductor digiti minimi of left hand"
+      ],
+      "startingViewDirection": [
+        5.996611776023841e-7,
+        -0.9999999999995002,
+        -8.00253985743948e-7
+      ],
+      "selectedCount": 1,
+      "renderedVisibleCount": 1,
+      "preIsolationVisibleCount": 297,
+      "cameraRotationDegrees": 0,
+      "screenBounds": {
+        "center": {
+          "x": 676.0000120103474,
+          "y": 397.0006245015595,
+          "z": 0.9798644396812456
+        },
+        "minX": 418.1572461271442,
+        "maxX": 933.8428137184222,
+        "minY": 137.26057812238156,
+        "maxY": 656.7394152184294,
+        "depthValid": true
+      },
+      "canvas": {
+        "x": 0,
+        "y": 54,
+        "width": 1440,
+        "height": 846
+      },
+      "overlappingPanels": [],
+      "projectedCenterToPrincipalPixels": 0,
+      "freeRectangle": {
+        "available": {
+          "x": 274,
+          "y": 64,
+          "width": 804,
+          "height": 666,
+          "center": {
+            "x": 676,
+            "y": 397
+          }
+        },
+        "projectedBoxCenterToFreeCenterPixels": 0,
+        "maximumOccupancy": 0.78
+      },
+      "centerToForwardRayWorld": 0,
+      "geometryTranslationDelta": 0,
+      "insideCanvas": true,
+      "isolatedOnly": true,
+      "orbitAngleDegrees": 0,
+      "orbitCenterDriftPixels": 0.0001,
+      "restoration": {
+        "viewMaxDelta": 0.0008,
+        "projectionMaxDelta": 0,
+        "restoredVisibleCount": 297,
+        "visibilityRestored": true
+      },
+      "pass": true
+    },
+    {
+      "names": [
+        "skeletal system"
+      ],
+      "startingViewDirection": [
+        9.137494885176218e-7,
+        -0.9999999999995002,
+        -4.0627801922689897e-7
+      ],
+      "selectedCount": 138,
+      "renderedVisibleCount": 138,
+      "preIsolationVisibleCount": 319,
+      "cameraRotationDegrees": 0,
+      "screenBounds": {
+        "center": {
+          "x": 676.0000213549865,
+          "y": 397.0005277763544,
+          "z": 0.9986893440972395
+        },
+        "minX": 449.7968507883032,
+        "maxX": 902.2031470329412,
+        "minY": 137.26053189817875,
+        "maxY": 656.7394679238572,
+        "depthValid": true
+      },
+      "canvas": {
+        "x": 0,
+        "y": 54,
+        "width": 1440,
+        "height": 846
+      },
+      "overlappingPanels": [],
+      "projectedCenterToPrincipalPixels": 0,
+      "freeRectangle": {
+        "available": {
+          "x": 274,
+          "y": 64,
+          "width": 804,
+          "height": 666,
+          "center": {
+            "x": 676,
+            "y": 397
+          }
+        },
+        "projectedBoxCenterToFreeCenterPixels": 0,
+        "maximumOccupancy": 0.78
+      },
+      "centerToForwardRayWorld": 0,
+      "geometryTranslationDelta": 0,
+      "insideCanvas": true,
+      "isolatedOnly": true,
+      "orbitAngleDegrees": 0,
+      "orbitCenterDriftPixels": 0,
+      "restoration": {
+        "viewMaxDelta": 0.0009,
+        "projectionMaxDelta": 0,
+        "restoredVisibleCount": 319,
+        "visibilityRestored": true
+      },
+      "pass": true
+    },
+    {
+      "names": [
+        "left femur",
+        "right femur"
+      ],
+      "startingViewDirection": [
+        0.47549092198664283,
+        -0.2750746574750127,
+        -0.8356089491641988
+      ],
+      "selectedCount": 2,
+      "renderedVisibleCount": 2,
+      "preIsolationVisibleCount": 296,
+      "cameraRotationDegrees": 0.0134,
+      "screenBounds": {
+        "center": {
+          "x": 681.3140590328233,
+          "y": 390.8148773694124,
+          "z": 0.9985655051784362
+        },
+        "minX": 521.7547010593995,
+        "maxX": 830.2452960305484,
+        "minY": 143.44510114126524,
+        "maxY": 650.5548695019119,
+        "depthValid": true
+      },
+      "canvas": {
+        "x": 0,
+        "y": 54,
+        "width": 1440,
+        "height": 846
+      },
+      "overlappingPanels": [],
+      "projectedCenterToPrincipalPixels": 0,
+      "freeRectangle": {
+        "available": {
+          "x": 274,
+          "y": 64,
+          "width": 804,
+          "height": 666,
+          "center": {
+            "x": 676,
+            "y": 397
+          }
+        },
+        "projectedBoxCenterToFreeCenterPixels": 0,
+        "maximumOccupancy": 0.7614
+      },
+      "centerToForwardRayWorld": 0,
+      "geometryTranslationDelta": 0,
+      "insideCanvas": true,
+      "isolatedOnly": true,
+      "orbitAngleDegrees": 21.1149,
+      "orbitCenterDriftPixels": 0,
+      "restoration": {
+        "viewMaxDelta": 0.0002,
+        "projectionMaxDelta": 0,
+        "restoredVisibleCount": 296,
+        "visibilityRestored": true
+      },
+      "pass": true
+    },
+    {
+      "names": [
+        "left first metatarsal bone"
+      ],
+      "startingViewDirection": [
+        0.21221185640283963,
+        -0.12746178755265844,
+        -0.9688754412802203
+      ],
+      "selectedCount": 1,
+      "renderedVisibleCount": 1,
+      "preIsolationVisibleCount": 296,
+      "cameraRotationDegrees": 0,
+      "screenBounds": {
+        "center": {
+          "x": 675.999963379821,
+          "y": 397.0000138003503,
+          "z": -0.9972798476988908
+        },
+        "minX": 463.0225628598436,
+        "maxX": 888.9773638997984,
+        "minY": 137.26002178862043,
+        "maxY": 656.7400058120802,
+        "depthValid": true
+      },
+      "canvas": {
+        "x": 0,
+        "y": 54,
+        "width": 1440,
+        "height": 846
+      },
+      "overlappingPanels": [],
+      "projectedCenterToPrincipalPixels": 0.0001,
+      "freeRectangle": {
+        "available": {
+          "x": 274,
+          "y": 64,
+          "width": 804,
+          "height": 666,
+          "center": {
+            "x": 676,
+            "y": 397
+          }
+        },
+        "projectedBoxCenterToFreeCenterPixels": 0,
+        "maximumOccupancy": 0.78
+      },
+      "centerToForwardRayWorld": 0,
+      "geometryTranslationDelta": 0,
+      "insideCanvas": true,
+      "isolatedOnly": true,
+      "orbitAngleDegrees": 22.3778,
+      "orbitCenterDriftPixels": 0.0001,
+      "pan": {
+        "pixels": 24.0828,
+        "orientationDegrees": 0
+      },
+      "restoration": {
+        "viewMaxDelta": 0,
+        "projectionMaxDelta": 0,
+        "restoredVisibleCount": 296,
+        "visibilityRestored": true
+      },
+      "pass": true
+    },
+    {
+      "names": [
+        "left first metatarsal bone"
+      ],
+      "startingViewDirection": [
+        -0.1971512834377981,
+        -0.1202105402552387,
+        -0.9729752296180887
+      ],
+      "selectedCount": 1,
+      "renderedVisibleCount": 1,
+      "preIsolationVisibleCount": 296,
+      "cameraRotationDegrees": 0,
+      "screenBounds": {
+        "center": {
+          "x": 579.3713944675939,
+          "y": 350.20075300385827,
+          "z": 0.9899309824719471
+        },
+        "minX": 417.52139412286954,
+        "maxX": 701.4786686486709,
+        "minY": 203.42515598881462,
+        "maxY": 550.5748380323475,
+        "depthValid": true
+      },
+      "canvas": {
+        "x": 0,
+        "y": 54,
+        "width": 1220,
+        "height": 806
+      },
+      "overlappingPanels": [],
+      "projectedCenterToPrincipalPixels": 0,
+      "freeRectangle": {
+        "available": {
+          "x": 352,
+          "y": 64,
+          "width": 415,
+          "height": 626,
+          "center": {
+            "x": 559.5,
+            "y": 377
+          }
+        },
+        "projectedBoxCenterToFreeCenterPixels": 0,
+        "maximumOccupancy": 0.6842
+      },
+      "centerToForwardRayWorld": 0,
+      "geometryTranslationDelta": 0,
+      "insideCanvas": true,
+      "isolatedOnly": true,
+      "orbitAngleDegrees": 22.8867,
+      "orbitCenterDriftPixels": 0,
+      "pan": {
+        "pixels": 24.0831,
+        "orientationDegrees": 0.052
+      },
+      "resizedWhileIsolated": {
+        "insideCanvas": true,
+        "viewport": {
+          "x": 0,
+          "y": 54,
+          "width": 1220,
+          "height": 806
+        }
+      },
+      "restoration": {
+        "viewMaxDelta": 0.363,
+        "projectionMaxDelta": 0.066,
+        "restoredVisibleCount": 296,
+        "visibilityRestored": true
+      },
+      "pass": false
+    },
+    {
+      "names": [
+        "Left femur"
+      ],
+      "startingViewDirection": [
+        0.16511890231006518,
+        -0.3070578563760649,
+        -0.937257286414811
+      ],
+      "selectedCount": 16,
+      "renderedVisibleCount": 16,
+      "preIsolationVisibleCount": 91,
+      "cameraRotationDegrees": 0.0462,
+      "screenBounds": {
+        "center": {
+          "x": 668.0354224483569,
+          "y": 402.4705915730822,
+          "z": 0.9983118060744395
+        },
+        "minX": 601.5910129088832,
+        "maxX": 737.4089911852419,
+        "minY": 142.73060221955546,
+        "maxY": 651.2694293783118,
+        "depthValid": true
+      },
+      "canvas": {
+        "x": 0,
+        "y": 54,
+        "width": 1440,
+        "height": 846
+      },
+      "overlappingPanels": [],
+      "projectedCenterToPrincipalPixels": 0,
+      "freeRectangle": {
+        "available": {
+          "x": 352,
+          "y": 64,
+          "width": 635,
+          "height": 666,
+          "center": {
+            "x": 669.5,
+            "y": 397
+          }
+        },
+        "projectedBoxCenterToFreeCenterPixels": 0,
+        "maximumOccupancy": 0.7636
+      },
+      "centerToForwardRayWorld": 0,
+      "geometryTranslationDelta": 0,
+      "insideCanvas": true,
+      "isolatedOnly": true,
+      "orbitAngleDegrees": 20.8014,
+      "orbitCenterDriftPixels": 0.0001,
+      "restoration": {
+        "viewMaxDelta": 0.0007,
+        "projectionMaxDelta": 0,
+        "restoredVisibleCount": 91,
+        "visibilityRestored": true
+      },
+      "pass": true
+    }
+  ],
+  "regressions": [
+    {
+      "name": "idle render on demand",
+      "intervalMs": 240,
+      "draws": 0
+    },
+    {
+      "name": "resized panels and DPR",
+      "beforeWidth": 252,
+      "afterWidth": 330,
+      "devicePixelRatio": 2
+    },
+    {
+      "name": "compare",
+      "independent": true,
+      "anchorPassed": true,
+      "restoreViewMaxDelta": 0,
+      "linkedViewMaxDelta": 0,
+      "unlinkViewMaxDelta": 0
+    },
+    {
+      "name": "touch pinch",
+      "midpoint": {
+        "x": 811,
+        "y": 425
+      },
+      "mesh": "Left third metacarpal bone",
+      "driftPixels": 0,
+      "orientationDegrees": 0
+    },
+    {
+      "name": "camera actions and panel scroll",
+      "fitVisible": true,
+      "resetCamera": true,
+      "panelScrollDetached": true,
+      "noSelectionFocusDisabled": true
+    },
+    {
+      "name": "model switch",
+      "roundTrip": true
+    }
+  ],
+  "initial": {
+    "canvas": {
+      "x": 0,
+      "y": 54,
+      "width": 1440,
+      "height": 846
+    },
+    "projection": [
+      1.9216259717941284,
+      0,
+      0,
+      0,
+      0,
+      3.270852565765381,
+      0,
+      0,
+      0,
+      0,
+      -1.0000200271606445,
+      -1,
+      0,
+      0,
+      -0.002000019885599613,
+      0
+    ],
+    "view": [
+      0.9438583850860596,
+      -0.018678313121199608,
+      0.32982194423675537,
+      0,
+      0,
+      0.9984002709388733,
+      0.05654090642929077,
+      0,
+      -0.33035042881965637,
+      -0.053366608917713165,
+      0.9423484802246094,
+      0,
+      -5.065392549852277e-16,
+      -0.6789122223854065,
+      -4.038447856903076,
+      1
+    ],
+    "draws": 77
+  },
+  "exceptions": [],
+  "failures": [
+    "Isolation or restoration: left first metatarsal bone",
+    "Isolation or restoration: left femur",
+    "Isolation or restoration: heart",
+    "Isolation or restoration: brain",
+    "Isolation or restoration: vertebral column",
+    "Isolation or restoration: left optic nerve",
+    "Isolation or restoration: dorsal carpal branch of left radial artery",
+    "Cursor anchor: resized panels at DPR 2",
+    "Isolation or restoration: left first metatarsal bone"
+  ]
+}

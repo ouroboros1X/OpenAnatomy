@@ -1,0 +1,6 @@
+
+> anatomy-studio@0.1.0 test:phase8
+> node scripts/test-phase8.mjs
+
+Initial gzip bytes: 295563
+Study retention and stale-write protection, flashcard cap, source and draft guards, metadata integrity and input limits passed.

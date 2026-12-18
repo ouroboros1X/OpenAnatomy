@@ -1,0 +1,49 @@
+{
+  "pairedBaseline": {
+    "readyMs": 3007,
+    "firstGeometryMs": 2403.400000002235,
+    "startupTransferBytes": 2930123,
+    "idleCpuPercentOfOneCore": 1.9769067602208934,
+    "idleFrames": 0,
+    "fullOrbitFps": 24.923577631952735,
+    "fullOrbitP95Ms": 66.70000000000073,
+    "skeletonOrbitFps": 57.81515088889012,
+    "skeletonOrbitP95Ms": 16.799999999999272,
+    "fullOrbitPssKiB": 737915,
+    "fullOrbitDraws": 54,
+    "fullOrbitTriangles": 2350150,
+    "searchInteractionMs": 89.09613199999876,
+    "selectionInteractionMs": 39.57395999999426,
+    "cameraDrawObservedMs": 9.081890000001295,
+    "initialJsBytes": 1029084,
+    "initialJsGzipPythonLevel9Bytes": 293526,
+    "treeFileBytes": 159203093
+  },
+  "pairedCandidate": {
+    "readyMs": 2739.300000000745,
+    "firstGeometryMs": 2292.699999999255,
+    "startupTransferBytes": 2931330,
+    "idleCpuPercentOfOneCore": 2.4689901052293317,
+    "idleFrames": 0,
+    "fullOrbitFps": 36.66053786067947,
+    "fullOrbitP95Ms": 83.39999999999964,
+    "skeletonOrbitFps": 60.0574485157265,
+    "skeletonOrbitP95Ms": 16.700000000000728,
+    "fullOrbitPssKiB": 743008,
+    "fullOrbitDraws": 54,
+    "fullOrbitTriangles": 2350150,
+    "searchInteractionMs": 21.32422299999962,
+    "selectionInteractionMs": 18.04468900000211,
+    "cameraDrawObservedMs": 261.47903499999666,
+    "initialJsBytes": 1030072,
+    "initialJsGzipPythonLevel9Bytes": 294002,
+    "treeFileBytes": 159207055
+  },
+  "renderer": "ANGLE (Intel, Mesa Intel(R) Iris(R) Xe Graphics (ADL GT2), OpenGL ES 3.2)",
+  "runs": {
+    "fullOrbitFps": {
+      "originalEarlier": 51.31730751167561,
+      "candidateEarlier": 30.305817269739098
+    }
+  }
+}

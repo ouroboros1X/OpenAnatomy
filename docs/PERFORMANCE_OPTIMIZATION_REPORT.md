@@ -1,0 +1,7 @@
+# Performance optimization report
+
+A demand scheduler stops the viewport's animation callback when the scene settles. Rotation, damping, explosion and camera transitions request further frames. Geometry completion, resize, linked camera changes, visibility and context recovery invalidate the scene. Retired viewports now explicitly release their WebGL contexts. Compare, lessons and Study load on demand, with their exact chunks cached for offline launch.
+
+The measured idle callback count fell from 245 to 0 in a four-second window, and browser CPU fell from 8.14% to 2.47% of one logical CPU. Readiness went from 1.536 s to 1.261 s in those samples. Full-model orbit retained approximately 60 FPS. Idle PSS fell by about 32 MiB, while full-orbit end PSS was about 32 MiB higher. The two point samples cannot establish a sustained memory regression. The shipped geometry and textures were unchanged. [Before](evidence/phase8/before-rtx.jsonl) · [After](evidence/phase8/after-rtx.jsonl)
+
+The final release candidate repeated the idle measurement with zero callbacks and 2.47% CPU, and reached viewer ready in 1.195 s on RTX. Its full-model orbit submitted 60.06 FPS at 16.7 ms p95. The final production entry was 297.63 kB gzip, down from 304.93 kB in the baseline. These file sizes exclude separately lazy-loaded chunks. The PWA still precaches those chunks to keep the offline features available. [Final candidate run](evidence/phase8/final-rtx.jsonl) · [Integrated GPU](LOW_END_HARDWARE_REPORT.md)

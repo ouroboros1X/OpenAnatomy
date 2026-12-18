@@ -1,0 +1,16 @@
+{
+  "sourceCommit": "0ffcb7784e476ee03d90cdbbe64e24eda151048e",
+  "phase": "local staging",
+  "routes": 17,
+  "verifiedApplicationFiles": 185,
+  "linuxDownloads": 2,
+  "integrity": true,
+  "testSignatureVerified": true,
+  "signatureRejectedForChangedManifest": true,
+  "productionPreviewSigned": false,
+  "publicDeployment": false,
+  "installability": true,
+  "webglCanvas": true,
+  "onboarding": true,
+  "noExceptions": true
+}

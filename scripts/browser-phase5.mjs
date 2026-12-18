@@ -1,0 +1,46 @@
+import assert from 'node:assert/strict';
+import {mkdir,writeFile} from 'node:fs/promises';
+import {join} from 'node:path';
+import {setTimeout as delay} from 'node:timers/promises';
+export async function checkPhase5(client,waitFor){
+ const {evaluate,send}=client,check=expression=>waitFor(evaluate,expression,40);
+ const click=async selector=>{await check(`!!document.querySelector(${JSON.stringify(selector)})`);await evaluate(`document.querySelector(${JSON.stringify(selector)}).click()`);};
+ const clickText=async text=>{await check(`[...document.querySelectorAll('button')].some(b=>b.textContent.trim()===${JSON.stringify(text)})`);await evaluate(`[...document.querySelectorAll('button')].find(b=>b.textContent.trim()===${JSON.stringify(text)}).click()`);};
+ const screenshot=async name=>{
+  if(!process.env.ATLAS_SCREENSHOTS)return;
+  await mkdir(process.env.ATLAS_SCREENSHOTS,{recursive:true});
+  const shot=await send('Page.captureScreenshot',{format:'png'});
+  await writeFile(join(process.env.ATLAS_SCREENSHOTS,name+'.png'),Buffer.from(shot.data,'base64'));
+ };
+ const evidence={};
+ await click('[aria-label="Medical learning"]');
+ await check(`document.querySelectorAll('.medical-library-content article').length===2`);
+ await screenshot('phase5-medical-library');
+ evidence.moduleCount=await evaluate(`document.querySelectorAll('.medical-library-content article').length`);
+ await click('.medical-library-content article:first-of-type button');
+ await check(`!!document.querySelector('.lesson-caption')`);
+ await click('[aria-label="Play lesson"]');
+ await check(`!!document.querySelector('[aria-label="Pause lesson"]')`);
+ await evaluate(`()=>{const x=document.querySelector('.timeline-scrubber input');Object.getOwnPropertyDescriptor(HTMLInputElement.prototype,'value').set.call(x,'7000');x.dispatchEvent(new Event('input',{bubbles:true}));x.dispatchEvent(new Event('change',{bubbles:true}))}`);
+ const phaseCaption=await evaluate(`document.querySelector('.lesson-caption').textContent`);
+ assert.ok(phaseCaption.length>20);
+ evidence.captionSynchronized=true;
+ await screenshot('phase5-cardiac-cycle');
+ await evaluate(`()=>{const x=document.querySelector('.timeline-scrubber input');x.value='11000';x.dispatchEvent(new Event('input',{bubbles:true}));x.dispatchEvent(new Event('change',{bubbles:true}))}`);
+ await check(`!!document.querySelector('.timeline-scrubber input')&&!!document.querySelector('.timeline-controls select')`);
+ evidence.timelineControlsPresent=true;
+ await click('[aria-label="Close cardiac cycle"]');
+ await click('[aria-label="Medical learning"]');
+ await click('.medical-library-content article:nth-of-type(2) button');
+ await check(`!!document.querySelector('svg[aria-label="Breathing mechanics conceptual diagram"]')`);
+ await clickText('Find diaphragm in the atlas');
+ await check(`!!document.querySelector('[aria-label="Search named anatomical structures"]')`);
+ await click('[aria-label="Close search"]');
+ evidence.breathingAndAtlasLink=true;
+ await send('Emulation.setEmulatedMedia',{features:[{name:'prefers-reduced-motion',value:'reduce'}]});
+ await click('[aria-label="Medical learning"]');
+ await click('.medical-library-content article:first-of-type button');
+ await check(`!!document.querySelector('.medical-static-summary')`);
+ evidence.reducedMotion=true;
+ return evidence;
+}

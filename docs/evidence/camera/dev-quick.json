@@ -1,0 +1,152 @@
+{
+  "renderer": "ANGLE (Intel, Mesa Intel(R) Iris(R) Xe Graphics (ADL GT2), OpenGL ES 3.2)",
+  "url": "http://127.0.0.1:3016/",
+  "zoom": [
+    {
+      "label": "left third metacarpal bone",
+      "part": "Left third metacarpal bone",
+      "anchor": [
+        0.2609650542363348,
+        0.8297383031449699,
+        0.029279996761816474
+      ],
+      "projection": "perspective",
+      "viewport": {
+        "x": 0,
+        "y": 54,
+        "width": 1440,
+        "height": 846
+      },
+      "outcomes": [
+        {
+          "deltaY": -100,
+          "pixelDrift": 0,
+          "orientationDegrees": 0,
+          "matrixDelta": 0.8777,
+          "firstChangedRenderMs": 3,
+          "settledObservationMs": 529
+        },
+        {
+          "deltaY": 100,
+          "pixelDrift": 0,
+          "orientationDegrees": 0,
+          "matrixDelta": 0.8777,
+          "firstChangedRenderMs": 1.1,
+          "settledObservationMs": 524
+        }
+      ],
+      "pass": true
+    }
+  ],
+  "isolation": [
+    {
+      "names": [
+        "left first metatarsal bone"
+      ],
+      "selectedCount": 1,
+      "renderedVisibleCount": 1,
+      "preIsolationVisibleCount": 296,
+      "cameraRotationDegrees": 0.051,
+      "screenBounds": {
+        "center": {
+          "x": 653.2134148862973,
+          "y": 364.14188017047934,
+          "z": 0.9893722742964283
+        },
+        "minX": 459.8400023375305,
+        "maxX": 892.1600287722187,
+        "minY": 170.11812314773306,
+        "maxY": 623.8818737748453,
+        "depthValid": true
+      },
+      "canvas": {
+        "x": 0,
+        "y": 54,
+        "width": 1440,
+        "height": 846
+      },
+      "overlappingPanels": [],
+      "projectedCenterToPrincipalPixels": 0,
+      "freeRectangle": {
+        "available": {
+          "x": 274,
+          "y": 64,
+          "width": 804,
+          "height": 666,
+          "center": {
+            "x": 676,
+            "y": 397
+          }
+        },
+        "projectedBoxCenterToFreeCenterPixels": 0,
+        "maximumOccupancy": 0.6813
+      },
+      "centerToForwardRayWorld": 0,
+      "geometryTranslationDelta": 0,
+      "insideCanvas": true,
+      "isolatedOnly": true,
+      "orbitAngleDegrees": 20.9937,
+      "orbitCenterDriftPixels": 0,
+      "restoration": {
+        "viewMaxDelta": 0.0007,
+        "projectionMaxDelta": 0,
+        "visibilityRestored": true
+      },
+      "pass": true
+    }
+  ],
+  "regressions": [
+    {
+      "name": "idle render on demand",
+      "intervalMs": 240,
+      "draws": 0
+    }
+  ],
+  "initial": {
+    "canvas": {
+      "x": 0,
+      "y": 54,
+      "width": 1440,
+      "height": 846
+    },
+    "projection": [
+      1.9216259717941284,
+      0,
+      0,
+      0,
+      0,
+      3.270852565765381,
+      0,
+      0,
+      0,
+      0,
+      -1.0000200271606445,
+      -1,
+      0,
+      0,
+      -0.002000019885599613,
+      0
+    ],
+    "view": [
+      0.9438583850860596,
+      -0.018678313121199608,
+      0.32982194423675537,
+      0,
+      0,
+      0.9984002709388733,
+      0.05654090642929077,
+      0,
+      -0.33035042881965637,
+      -0.053366608917713165,
+      0.9423484802246094,
+      0,
+      -5.065392549852277e-16,
+      -0.6789122223854065,
+      -4.038447856903076,
+      1
+    ],
+    "draws": 77
+  },
+  "exceptions": [],
+  "failures": []
+}

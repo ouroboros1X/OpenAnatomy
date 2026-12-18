@@ -1,0 +1,145 @@
+{
+  "renderer": "ANGLE (Intel, Mesa Intel(R) Iris(R) Xe Graphics (ADL GT2), OpenGL ES 3.2)",
+  "url": "http://127.0.0.1:41997/",
+  "zoom": [
+    {
+      "label": "left third metacarpal bone",
+      "part": "Left third metacarpal bone",
+      "anchor": [
+        0.2610141074157888,
+        0.8297674046692346,
+        0.02933327326088797
+      ],
+      "projection": "perspective",
+      "viewport": {
+        "x": 0,
+        "y": 54,
+        "width": 1440,
+        "height": 846
+      },
+      "outcomes": [
+        {
+          "deltaY": -100,
+          "pixelDrift": 5.5636,
+          "orientationDegrees": 0,
+          "matrixDelta": 0.2,
+          "settledObservationMs": 276
+        },
+        {
+          "deltaY": 100,
+          "pixelDrift": 0,
+          "orientationDegrees": 0,
+          "matrixDelta": 0.2,
+          "settledObservationMs": 288
+        }
+      ],
+      "pass": false
+    }
+  ],
+  "isolation": [
+    {
+      "names": [
+        "left first metatarsal bone"
+      ],
+      "selectedCount": 1,
+      "renderedVisibleCount": 1,
+      "preIsolationVisibleCount": 296,
+      "cameraRotationDegrees": 31.8001,
+      "screenBounds": {
+        "center": {
+          "x": 677.5000040761993,
+          "y": 447.00000746356864,
+          "z": 0.9300083223375173
+        },
+        "minX": 426.1083004656014,
+        "maxX": 846.5100842106307,
+        "minY": 212.09449584236896,
+        "maxY": 754.6501735903298,
+        "depthValid": true
+      },
+      "canvas": {
+        "x": 0,
+        "y": 54,
+        "width": 1440,
+        "height": 846
+      },
+      "occlusion": {
+        "sheet": {
+          "x": 1084,
+          "y": 116,
+          "width": 340,
+          "height": 714
+        },
+        "rail": {
+          "x": 16,
+          "y": 158,
+          "width": 252,
+          "height": 673
+        }
+      },
+      "centerToForwardRayWorld": 0,
+      "geometryTranslationDelta": 0,
+      "insideCanvas": true,
+      "isolatedOnly": true,
+      "orbitAngleDegrees": 22.2576,
+      "orbitCenterDriftPixels": 0,
+      "restoration": {
+        "viewMaxDelta": 3.8336,
+        "projectionMaxDelta": 0.0709,
+        "visibilityRestored": true
+      },
+      "pass": false
+    }
+  ],
+  "regressions": [],
+  "initial": {
+    "canvas": {
+      "x": 0,
+      "y": 54,
+      "width": 1440,
+      "height": 846
+    },
+    "projection": [
+      1.9216259717941284,
+      0,
+      0,
+      0,
+      0,
+      3.270852565765381,
+      0,
+      0,
+      0,
+      0,
+      -1.000100016593933,
+      -1,
+      0,
+      0,
+      -0.01000049989670515,
+      0
+    ],
+    "view": [
+      0.9438583850860596,
+      -0.018678313121199608,
+      0.32982194423675537,
+      0,
+      0,
+      0.9984002709388733,
+      0.05654090642929077,
+      0,
+      -0.33035042881965637,
+      -0.053366608917713165,
+      0.9423484802246094,
+      0,
+      -5.065392549852277e-16,
+      -0.6789122223854065,
+      -4.038447856903076,
+      1
+    ],
+    "draws": 77
+  },
+  "exceptions": [],
+  "failures": [
+    "Cursor anchor: left third metacarpal bone",
+    "Isolation or restoration: left first metatarsal bone"
+  ]
+}

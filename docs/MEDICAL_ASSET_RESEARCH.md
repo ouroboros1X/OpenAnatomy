@@ -1,0 +1,9 @@
+# Medical asset research
+
+The male BodyParts3D set and female Human Reference Atlas set remain the only runtime 3D anatomy assets. Their source licenses and adaptations are recorded in [Asset License Manifest](ASSET_LICENSE_MANIFEST.md). These are reference anatomy datasets and do not supply condition-specific pathology meshes or a valved dynamic heart model in the indexed catalog.
+
+NHLBI's asthma education describes airway inflammation, bronchial smooth muscle tightening and mucus. Its publication includes an airway comparison illustration. The asset's copyright is not reused here. Asthma text in the library is a linked educational reference only. NHLBI describes inhalation with downward diaphragm motion and increased chest space. NCBI Bookshelf explains systolic contraction/ejection and diastolic relaxation/filling. These official and reference publications support the original captions. [NHLBI asthma education](https://www.nhlbi.nih.gov/sites/default/files/publications/WhatisAsthmaFINAL.pdf) · [NHLBI breathing](https://www.nhlbi.nih.gov/health/lungs/breathing-benefits) · [NCBI cardiac cycle](https://www.ncbi.nlm.nih.gov/books/NBK459327/)
+
+NHLBI also describes plaque narrowing arteries. NIAMS describes osteoarthritis across multiple joint tissues. NIDDK describes kidney stone formation from urine minerals. These sources establish educational reference leads. No corresponding asset license was verified. [NHLBI atherosclerosis](https://www.nhlbi.nih.gov/health/atherosclerosis) · [NIAMS osteoarthritis](https://www.niams.nih.gov/health-topics/osteoarthritis) · [NIDDK kidney stones](https://www.niddk.nih.gov/health-information/urologic-diseases/kidney-stones/definition-facts)
+
+AnatomyTOOL, Z-Anatomy and public university repositories were not approved as asset sources in this change. Any candidate asset needs an asset-level license review.

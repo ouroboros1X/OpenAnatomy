@@ -1,0 +1,5 @@
+# Anatomical relationship schema
+
+Each edge records source ID, target ID, relation type, reference, evidence and medical review status. Catalog concept-to-mesh membership uses the model dataset reference. The BodyParts3D supplement independently adds 2,904 IS-A and 1,367 PART-OF source-tree rows, stored child to parent. The builder pins both original hashes, keeps IDs resolving in the male viewer catalog, and generates a local content-addressed supplement. The browser fetches it when showing anatomy information or navigation. [IS-A source](https://doi.org/10.18908/lsdba.nbdc00837-003) · [PART-OF source](https://doi.org/10.18908/lsdba.nbdc00837-004)
+
+Source-declared relationships and concept membership are labeled separately. Nearby modeled nerves and vessels are ranked by bounding-box distance and do not enter the relationship graph. No medically reviewed innervation, supply or drainage edges were inferred from proximity. The female HRA package exposes source mesh membership while its ontology crosswalk remains pending.

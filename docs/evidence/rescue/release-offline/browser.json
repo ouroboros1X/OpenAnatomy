@@ -1,0 +1,24 @@
+{
+  "coldMs": 2055.756324,
+  "offlineMs": 832.2153109999999,
+  "packageMs": 1089.1513349999996,
+  "fullDownloadMs": 522.8200230000002,
+  "checkpoint": 1,
+  "installProbe": "Installability passed; OS integration was not invoked ('PWA.install' wasn't found)",
+  "originStopped": true,
+  "offlineSearchAndPicking": true,
+  "offlineFemaleLoad": true,
+  "contextRecovery": true,
+  "offlineLessons": true,
+  "notesAfterRestart": true,
+  "packageRoundTripAndRemoval": true,
+  "personalBackupRoundTrip": true,
+  "offlinePractice": true,
+  "feedbackExport": true,
+  "workerUpdateWaited": true,
+  "networkOrigins": [
+    "http://127.0.0.1:41974"
+  ],
+  "policyViolations": [],
+  "exceptions": []
+}

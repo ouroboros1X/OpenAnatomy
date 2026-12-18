@@ -1,0 +1,139 @@
+{
+  "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 2050/PCIe/SSE2, OpenGL ES 3.2)",
+  "url": "http://127.0.0.1:42008/",
+  "zoom": [
+    {
+      "label": "fullscreen hand",
+      "part": "Left third metacarpal bone",
+      "anchor": [
+        0.2613650339496769,
+        0.8315772700914269,
+        0.028974181563710566
+      ],
+      "projection": "perspective",
+      "viewport": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 900
+      },
+      "outcomes": [
+        {
+          "deltaY": -100,
+          "pixelDrift": 0,
+          "orientationDegrees": 0,
+          "matrixDelta": 0.8578,
+          "firstChangedRenderMs": 5,
+          "settledObservationMs": 516
+        },
+        {
+          "deltaY": 100,
+          "pixelDrift": 0,
+          "orientationDegrees": 0,
+          "matrixDelta": 0.8578,
+          "firstChangedRenderMs": 2.7,
+          "settledObservationMs": 519
+        }
+      ],
+      "pass": true,
+      "tolerance": {
+        "pixels": 1.5,
+        "orientationDegrees": 0.1
+      }
+    },
+    {
+      "label": "hand after returning from fullscreen",
+      "part": "Left third metacarpal bone",
+      "anchor": [
+        0.2627192684752875,
+        0.829637211392443,
+        0.02962667601585567
+      ],
+      "projection": "perspective",
+      "viewport": {
+        "x": 0,
+        "y": 54,
+        "width": 1440,
+        "height": 846
+      },
+      "outcomes": [
+        {
+          "deltaY": -100,
+          "pixelDrift": 0,
+          "orientationDegrees": 0,
+          "matrixDelta": 0.8576,
+          "firstChangedRenderMs": 1.3,
+          "settledObservationMs": 521
+        },
+        {
+          "deltaY": 100,
+          "pixelDrift": 0,
+          "orientationDegrees": 0,
+          "matrixDelta": 0.8576,
+          "firstChangedRenderMs": 1.1,
+          "settledObservationMs": 521
+        }
+      ],
+      "pass": true,
+      "tolerance": {
+        "pixels": 1.5,
+        "orientationDegrees": 0.1
+      }
+    }
+  ],
+  "isolation": [],
+  "regressions": [
+    {
+      "name": "idle render on demand",
+      "intervalMs": 240,
+      "draws": 0
+    }
+  ],
+  "initial": {
+    "canvas": {
+      "x": 0,
+      "y": 54,
+      "width": 1440,
+      "height": 846
+    },
+    "projection": [
+      1.9216259717941284,
+      0,
+      0,
+      0,
+      0,
+      3.270852565765381,
+      0,
+      0,
+      0,
+      0,
+      -1.0000200271606445,
+      -1,
+      0,
+      0,
+      -0.002000019885599613,
+      0
+    ],
+    "view": [
+      0.9438583850860596,
+      -0.018678313121199608,
+      0.32982194423675537,
+      0,
+      0,
+      0.9984002709388733,
+      0.05654090642929077,
+      0,
+      -0.33035042881965637,
+      -0.053366608917713165,
+      0.9423484802246094,
+      0,
+      -5.065392549852277e-16,
+      -0.6789122223854065,
+      -4.038447856903076,
+      1
+    ],
+    "draws": 77
+  },
+  "exceptions": [],
+  "failures": []
+}

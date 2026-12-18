@@ -1,0 +1,3 @@
+# Curriculum coverage
+
+The shipped course is explicitly marked exploratory. It contains two introductory lessons sourced from Phase 5: cardiac cycle and breathing mechanics. Two matching draft questions exist. Course records support objectives, difficulty, reference IDs, module ID, and review state. No mapping to a national or institutional curriculum, semester, competency framework, accreditation standard, or complete MBBS syllabus was verified. Histology, embryology, pathology, pharmacology, clinical cases and the remaining anatomy systems have no learning course coverage. Do not infer coverage from atlas mesh presence. Medical educator review and a cited framework mapping are prerequisites to any alignment claim.

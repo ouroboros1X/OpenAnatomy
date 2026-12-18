@@ -1,0 +1,34 @@
+Camera test: frontal bone
+Camera test: left third metacarpal bone
+Camera test: right third metacarpal bone
+Camera test: left first metatarsal bone
+Camera test: right first metatarsal bone
+Camera test: posterior foot
+Camera test: isolate left femur
+Camera test: isolate left third metacarpal bone
+Camera test: isolate middle phalanx of left index finger
+Camera test: isolate skull
+Camera test: isolate heart
+Camera test: isolated zoom heart
+Camera test: isolate left kidney
+Camera test: isolate left lung
+Camera test: isolate brain
+Camera test: isolated zoom brain
+Camera test: isolate vertebral column
+Camera test: isolated zoom vertebral column
+Camera test: isolate left optic nerve
+Camera test: isolated zoom left optic nerve
+Camera test: isolate dorsal carpal branch of left radial artery
+Camera test: isolated zoom dorsal carpal branch of left radial artery
+Camera test: isolate abductor digiti minimi of left hand
+Camera test: isolate skeletal system
+Camera test: multi-selection
+Camera test: orthographic zoom
+Camera test: background plane
+Camera test: resized panels and DPR
+Camera test: compare
+Camera test: touch pinch
+Camera test: camera actions and panel scroll
+Camera test: model switch
+Camera test: fullscreen
+{"renderer":"ANGLE (Intel, Mesa Intel(R) Iris(R) Xe Graphics (ADL GT2), OpenGL ES 3.2)","zoom":16,"isolation":18,"failures":["Cursor anchor: hand after returning from fullscreen"]}

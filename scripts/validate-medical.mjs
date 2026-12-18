@@ -1,0 +1,16 @@
+import assert from 'node:assert/strict';
+import {readFile} from 'node:fs/promises';
+import {AnimationTimeline,validateAnimation,validateMedicalModule} from '../app/medical-content.ts';
+const content=JSON.parse(await readFile(new URL('../data/medical-modules.json',import.meta.url),'utf8'));
+const modules=content.modules.map(module=>validateMedicalModule({schema:1,module}));
+assert.equal(modules.length,2);
+assert.equal(modules.every(module=>module.review==='draft'&&module.geometry.length===0),true);
+for(const raw of ['{"schema":1,"module":{"id":"x"}}','{"schema":1,"module":null}'])assert.throws(()=>validateMedicalModule(JSON.parse(raw)));
+const definition=validateAnimation({schema:1,id:'test-cycle',title:'Test',duration:8,loop:false,chapters:[0,4],cues:[{time:0,text:'Fill',targets:[{kind:'phase',target:'fill'}]},{time:4,text:'Eject',targets:[{kind:'flow',target:'outflow'}]}],reducedMotionSummary:'Fill then eject.'});
+const timeline=new AnimationTimeline(definition);
+timeline.setSpeed(2);timeline.play();timeline.advance(2);assert.equal(timeline.time,4);assert.equal(timeline.snapshot().cue.text,'Eject');
+timeline.step(-1);assert.equal(timeline.time,4-1/30);
+timeline.seek(0);timeline.play();timeline.advance(8);assert.equal(timeline.time,8);assert.equal(timeline.playing,false);
+assert.throws(()=>validateAnimation({...definition,duration:1000}));
+assert.throws(()=>timeline.setSpeed(9));
+console.log('Medical module schema, safe geometry boundary, timeline seek/speed/step/end and malformed inputs passed.');

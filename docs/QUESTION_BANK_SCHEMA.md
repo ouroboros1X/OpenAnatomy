@@ -1,0 +1,3 @@
+# Question bank schema
+
+The versioned `Question` type in `app/education.ts` currently supports single-choice questions only. Fields include ID/version/type, stem/options, answer, explanation, topic, difficulty, objective, structure IDs, reference IDs, review state and estimated seconds. Runtime validation bounds lengths and choice count and checks the answer key is present. The starter bank has two Draft items. Structure IDs are empty; therefore these items are not 3D identification questions. No authoring/review workflow, image question, multi-select, rationale per distractor, exam blueprint, or validated item statistics exist.
