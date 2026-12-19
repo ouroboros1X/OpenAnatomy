@@ -1,6 +1,6 @@
 import {useState} from 'react';
 import type {ModelRecord} from './anatomy';
-import {downloadLocal} from './workspace-panel';
+import {downloadLocal} from './drawing-layer';
 
 export function ReviewExport({model,ids,label}:{model:ModelRecord;ids:string[];label:string}){
  const [kind,setKind]=useState('label'),[note,setNote]=useState('');

@@ -1,9 +1,12 @@
-import {useLayoutEffect,useRef,useState,type ReactNode} from 'react';
-import {ArrowRight,BookOpen,Box,Command,FolderOpen,Grid2X2,List,ListTree,Search,Settings2,X} from 'lucide-react';
-import type {Concept,ModelRecord,Region,SystemId} from './anatomy';
+import {lazy,Suspense,useLayoutEffect,useRef,useState,type ReactNode} from 'react';
+import {ArrowRight,BookOpen,Box,Command,FolderOpen,Grid2X2,List,ListTree,Search,Settings2,Stethoscope,X} from 'lucide-react';
+import type {Atlas,Concept,ModelRecord,Region,SystemId} from './anatomy';
 import {REGIONS,SYSTEMS} from './anatomy';
+import type {ResolvedClinicalModule} from './clinical-modules';
+import type {WorkspaceRole} from './clinical-inspector-card';
 import type {Guide} from './guided';
 import type {SavedWorkspace} from './workspace-data';
+const ModuleBrowser=lazy(()=>import('./module-browser').then(module=>({default:module.ModuleBrowser})));
 
 export type StudioScreen='home'|'library'|'viewer';
 export interface StructureLink {model:string;id:string;name:string}
@@ -17,15 +20,20 @@ export function AtlasMark() {
  </svg>;
 }
 
-export function StudioHeader({screen,navigate,openCommands,settings,study}:{screen:StudioScreen;navigate:(screen:StudioScreen)=>void;openCommands:()=>void;settings:()=>void;study:()=>void}) {
+export function StudioHeader({screen,role,setRole,navigate,openCommands,settings,study,openClinical}:{screen:StudioScreen;role:WorkspaceRole;setRole:(role:WorkspaceRole)=>void;navigate:(screen:StudioScreen)=>void;openCommands:()=>void;settings:()=>void;study:()=>void;openClinical:()=>void}) {
  return <header className="studio-header">
   <button type="button" className="atlas-brand" aria-label="Human Atlas home" onClick={()=>navigate('home')}><AtlasMark/><span>Human Atlas</span></button>
   <nav aria-label="Main navigation" className="studio-tabs">
    {([['viewer','Explore',Box],['library','Library',Grid2X2],['home','Home',BookOpen]] as const).map(([id,label,Icon])=>
     <button type="button" key={id} aria-current={screen===id?'page':undefined} onClick={()=>navigate(id)}><Icon size={15}/>{label}</button>)}
   </nav>
+  <div className="role-switcher" role="group" aria-label="Hospital and learning mode">
+   {([['clinical','Clinician'],['consult','Consult'],['student','Student']] as const).map(([id,label])=>
+    <button key={id} type="button" aria-pressed={role===id} onClick={()=>setRole(id)}>{label}</button>)}
+  </div>
   <div className="studio-header-actions">
-   <button type="button" aria-label="Study and practice" title="Study and practice" onClick={study}><BookOpen size={18}/><span className="study-header-label">Study</span></button>
+   <button type="button" aria-label="Clinical workbench and practicals" title="Clinical cases, 3D practical & patient consult" onClick={openClinical}><Stethoscope size={17}/><span className="study-header-label">Clinical</span></button>
+   <button type="button" aria-label="Study and practice" title="Study and practice" onClick={study}><BookOpen size={17}/><span className="study-header-label">Study</span></button>
    <button type="button" className="command-trigger" aria-label="Open command palette" aria-keyshortcuts="Control+k Meta+k" onClick={event=>{event.currentTarget.focus();openCommands();}}><Search size={16}/><span>Search or run a command</span><kbd><Command size={11}/> K</kbd></button>
    <button type="button" aria-label="Settings" title="Settings" onClick={event=>{event.currentTarget.focus();settings();}}><Settings2 size={18}/></button>
   </div>
@@ -86,14 +94,15 @@ export function AtlasCommands({search,commands,onSelect,onClose}:{search:SearchS
 }
 
 interface CatalogProps {
- screen:'home'|'library';modelId:string;models:ModelRecord[];counts:Partial<Record<SystemId,number>>;
+ screen:'home'|'library';modelId:string;atlas:Atlas|null;activeModuleId?:string;models:ModelRecord[];counts:Partial<Record<SystemId,number>>;
  search:SearchStructures|null;bookmarks:StructureLink[];recent:StructureLink[];sessions:SavedWorkspace[];
  navigate:(screen:StudioScreen)=>void;openModel:(id:string)=>void;openSystem:(id:SystemId)=>void;
  openStructure:(link:StructureLink)=>void;openSession:(session:SavedWorkspace)=>void;
+ openModule:(mod:ResolvedClinicalModule)=>void;openClinical:()=>void;
  guides:Guide[];openGuide:(guide:Guide)=>void;
 }
 
-export function CatalogScreen({screen,modelId,models,counts,search,bookmarks,recent,sessions,navigate,openModel,openSystem,openStructure,openSession,guides,openGuide}:CatalogProps) {
+export function CatalogScreen({screen,modelId,atlas,activeModuleId,models,counts,search,bookmarks,recent,sessions,navigate,openModel,openSystem,openStructure,openSession,openModule,openClinical,guides,openGuide}:CatalogProps) {
  const [query,setQuery]=useState(''),[system,setSystem]=useState<SystemId|''>('');
  const [region,setRegion]=useState<Region|''>(''),[side,setSide]=useState<'left'|'right'|''>('');
  const [sort,setSort]=useState('relevance');
@@ -108,9 +117,12 @@ export function CatalogScreen({screen,modelId,models,counts,search,bookmarks,rec
   <div className="catalog-container">
    {screen==='home'?<>
     <section className="catalog-hero">
-     <div><h1>Human anatomy in 3D</h1><p>Explore source-linked anatomical structures, build a study scene, or work through a virtual dissection.</p>
-      <div className="catalog-actions"><button type="button" onClick={()=>navigate('viewer')}>Continue exploring <ArrowRight size={17}/></button>
-      <button type="button" onClick={()=>navigate('library')}>Browse the library</button></div>
+     <div><span className="hero-clinical-kicker">US Hospital Clinical &amp; Medical School Platform · Local-only · Zero PHI</span>
+      <h1>Clinical anatomy in 3D</h1>
+      <p>High-detail regional osteology, bedside patient counseling visuals, surgical neurovascular landmarks, and USMLE-correlated 3D practicals.</p>
+      <div className="catalog-actions"><button type="button" onClick={()=>navigate('viewer')}>Open 3D Explorer <ArrowRight size={17}/></button>
+      <button type="button" onClick={()=>navigate('library')}>Regional 3D Modules</button>
+      <button type="button" onClick={openClinical}>Clinical Cases &amp; Consult</button></div>
      </div>
      <img src="/atlas-skeleton.webp" alt="Three-quarter view of the upper BodyParts3D skeleton rendered in Human Atlas" width="480" height="480"/>
     </section>
@@ -126,11 +138,14 @@ export function CatalogScreen({screen,modelId,models,counts,search,bookmarks,rec
       <li key={guide.title}><button type="button" onClick={()=>openGuide(guide)}>{guide.title}<ArrowRight size={15}/></button></li>)}</ul></section>}
     </div>
    </>:<>
-    <div className="catalog-heading"><h1>Anatomical library</h1><p>Browse available datasets and structures in the current model.</p></div>
+    <div className="catalog-heading"><h1>Anatomical &amp; clinical library</h1><p>Launch regional 3D hospital views (Skull, Cranial Base, Spine, Pelvis, Limbs) or filter structures in the active model.</p></div>
     <div className="catalog-models">{models.map(model=><article key={model.id}>
      <span className="catalog-source">{model.source}</span><h2>{model.title}</h2><p>{model.limitations}</p>
      <button type="button" onClick={()=>openModel(model.id)}>Open model <ArrowRight size={15}/></button>
     </article>)}</div>
+    <Suspense fallback={<p className="studio-empty" role="status">Loading regional clinical modules…</p>}>
+     <ModuleBrowser atlas={atlas} modelId={modelId} activeModuleId={activeModuleId} onOpenModule={openModule}/>
+    </Suspense>
     <div className="catalog-filters">
      <label className="command-input"><Search size={16}/><input type="search" value={query} maxLength={120} onChange={e=>setQuery(e.target.value)} placeholder="Search structures in current model" aria-label="Search library structures"/></label>
      <select aria-label="Filter library by system" value={system} onChange={e=>setSystem(e.target.value as SystemId|'')}>

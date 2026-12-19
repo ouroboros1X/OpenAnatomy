@@ -1,10 +1,10 @@
 import {useState} from 'react';
 import {Download,RotateCcw,Upload} from 'lucide-react';
 import {StudioDialog} from './studio-shell';
-import {appearanceNumbers,backgrounds,defaults,extraThemes,importTheme,layouts,lighting,saveCustomLayout,themeExport,themes,toolIds,type InterfaceSettings,type ToolId} from './interface-settings';
-import {downloadLocal} from './workspace-panel';
+import {appearanceNumbers,backgrounds,defaults,extraThemes,importTheme,layouts,lighting,saveCustomLayout,themeExport,themes,toolIds,toolLabels,type InterfaceSettings,type ToolId} from './interface-settings';
+import {downloadLocal} from './drawing-layer';
 
-export const toolLabels:Record<ToolId,string> = {dissect:'Dissection',section:'Cross-section',measure:'Measure',annotate:'Annotate',compare:'Compare',undo:'Undo dissection',redo:'Redo dissection'};
+export {toolLabels};
 const sections=['Appearance','Graphics','Controls','Anatomy','Workspace','Storage','Accessibility','About'] as const;
 type Section=typeof sections[number];
 const numbers={radius:'Corner radius',text:'Interface text size',density:'Interface density',glass:'Surface opacity',blur:'Backdrop blur',shadow:'Shadow intensity',motion:'Interface animation',width:'Navigation panel width',rightWidth:'Information panel width'} as const;

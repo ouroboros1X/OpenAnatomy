@@ -2,7 +2,7 @@ import {useEffect,useMemo,useRef,useState} from 'react';
 import {Download,Upload} from 'lucide-react';
 import {curriculum,emptyStudy,educationStorageKey,readStudySnapshot,makeFlashcard,newStudyId,questionBank,reviewFlashcard,saveStudy,scoreExam,validateQuestionBank,type Question,type PracticeSession,type StudyState} from './education';
 import {StudioDialog} from './studio-shell';
-import {downloadLocal} from './workspace-panel';
+import {downloadLocal} from './drawing-layer';
 import {ContentReview} from './content-review';
 
 type Tab='learn'|'practice'|'cards'|'notes'|'progress';

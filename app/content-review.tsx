@@ -1,5 +1,5 @@
 import {useState} from 'react';
-import {downloadLocal} from './workspace-panel';
+import {downloadLocal} from './drawing-layer';
 
 const decisions=[
  'Changes required','Incorrect','Insufficient evidence','Missing reference','Missing geometry',

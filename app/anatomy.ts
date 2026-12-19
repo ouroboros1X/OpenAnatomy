@@ -43,7 +43,7 @@ export type Axis = 'sagittal'|'coronal'|'transverse'|'oblique';
 export type Vector3=[number,number,number];
 export interface ExplosionOptions {mode:'all'|'selected'|'system'|'group';strength:number;direction:Vector3;system?:SystemId}
 export interface Clip {axis:Axis;position:number;inverted:boolean;yaw?:number;pitch?:number;thickness?:number}
-export interface Appearance {hidden:string[];opacity:number;color:string;clips:Clip[];labels:boolean;ghost?:boolean;colors?:Record<string,string>;partOpacity?:Record<string,number>;systemOpacity?:Partial<Record<SystemId,number>>;groupOpacity?:{ids:string[];alpha:number};opaqueSelection?:boolean;planeGuides?:boolean}
+export interface Appearance {hidden:string[];opacity:number;color:string;clips:Clip[];labels:boolean;ghost?:boolean;colorCoded?:boolean;colors?:Record<string,string>;partOpacity?:Record<string,number>;systemOpacity?:Partial<Record<SystemId,number>>;groupOpacity?:{ids:string[];alpha:number};opaqueSelection?:boolean;planeGuides?:boolean}
 export const DEFAULT_VISIBLE:SystemId[] = ['cardiac','sensory','skeletal','muscular','arterial','venous','nervous','respiratory','digestive','urinary','lymphatic','endocrine','reproductive','connective'];
 export const EXPLANATIONS:Record<string,string> = {
  'heart':'A muscular pump in the chest. Its right side sends blood to the lungs; its left side sends blood through the systemic circulation.',

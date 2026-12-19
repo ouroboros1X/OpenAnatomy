@@ -1,7 +1,7 @@
 import {useEffect,useRef,useState} from 'react';
 import {StudioDialog} from './studio-shell';
 import {fetchJson} from './atlas-catalog';
-import {downloadLocal} from './workspace-panel';
+import {downloadLocal} from './drawing-layer';
 import {checkAtlasUpdate,installAtlasApp,offlinePlatformStatus} from './offline-platform';
 import {clearUnusedAssets,exportPackage,importPackage,installPackage,offlineStatus,packageFiles,removePackage,validateOfflinePlan,verifyPackage,type OfflinePlan} from './offline-packages';
 import {backupLabel,decodePersonalBackup,encodePersonalBackup,readPersonalBackup,restorePersonalBackup} from './personal-backup';

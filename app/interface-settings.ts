@@ -11,11 +11,12 @@ export const themes = {
 } as const;
 export type Theme = keyof typeof themes | 'System' | 'Custom';
 export const backgrounds = {
- Adaptive:'#eaf0f6', Neutral:'#e2e5e9', Graphite:'#303746', Indigo:'#29314e', Ivory:'#e6ddd0', White:'#f3f4f4',
+ Adaptive:'#070a10', 'PACS Dark':'#04060a', Neutral:'#e2e5e9', Graphite:'#303746', Indigo:'#29314e', Ivory:'#e6ddd0', White:'#f3f4f4',
 } as const;
-export const lighting = {Studio:[1.05,2.3,1.8], Clinical:[1.55,1.9,.95], Soft:[1.4,1.25,1.05]} as const;
+export const lighting = {Surgical:[.74,2.75,2.25], Studio:[1.05,2.3,1.8], Clinical:[1.55,1.9,.95], Soft:[1.4,1.25,1.05]} as const;
 export const toolIds = ['dissect','section','measure','annotate','compare','undo','redo'] as const;
 export type ToolId = typeof toolIds[number];
+export const toolLabels:Record<ToolId,string> = {dissect:'Dissection',section:'Cross-section',measure:'Measure',annotate:'Annotate',compare:'Compare',undo:'Undo dissection',redo:'Redo dissection'};
 export const layouts = ['Standard','Professional','Dissection','Study','Presentation','Comparison','Minimal','Touch','Custom'] as const;
 export interface InterfaceSettings {
  theme:Theme; name:string; accent:string; secondary:string; surface:string; background:string;
@@ -25,9 +26,9 @@ export interface InterfaceSettings {
  tools:ToolId[]; layout:typeof layouts[number];
 }
 export const defaults:InterfaceSettings = {
- theme:'System',name:'My theme',accent:'#b6b2ff',secondary:'#8dd4d6',surface:'#161b26',background:'#0f131b',
+ theme:'Obsidian',name:'My theme',accent:'#b6b2ff',secondary:'#8dd4d6',surface:'#161b26',background:'#0f131b',
  radius:8,text:100,density:100,glass:96,blur:10,shadow:35,motion:100,width:248,rightWidth:256,
- effects:'Automatic',stage:'Adaptive',light:'Studio',shortcuts:true,browserTools:false,left:true,right:true,dock:true,dockPosition:'bottom',
+ effects:'Automatic',stage:'Adaptive',light:'Surgical',shortcuts:true,browserTools:false,left:true,right:true,dock:true,dockPosition:'bottom',
  vertical:false,tools:['dissect','section','measure','annotate','compare','undo','redo'],layout:'Standard',
 };
 export const extraThemes = ['System','Custom'] as const;
@@ -114,7 +115,7 @@ export function resolveStage(settings:InterfaceSettings,dark:boolean) {
  if(settings.stage!=='Adaptive')return backgrounds[settings.stage];
  const name=settings.theme==='System'?(dark?'Obsidian':'Arctic Light'):settings.theme;
  const surface=name==='Custom'?settings.surface:themes[name][1];
- return ink(surface)==='#ffffff'?'#131823':'#eaf0f6';
+ return ink(surface)==='#ffffff'?'#070a10':'#e8eef5';
 }
 export function applyInterface(settings:InterfaceSettings,dark:boolean,reduced:boolean) {
  const name=settings.theme==='System'?(dark?'Obsidian':'Arctic Light'):settings.theme;

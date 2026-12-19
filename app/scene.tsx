@@ -12,6 +12,7 @@ import {PointerTap} from './pointer-tap';
 import {fitCameraBounds,pointerNdc,zoomAnchorOnTargetPlane,zoomAtAnchor} from './camera-math';
 import {clearFramingViewport,framingPanels} from './camera-viewport';
 import {SYSTEMS,type Atlas,type SceneState,type CameraBookmark,type Vector3} from './anatomy';
+import {classifyTissue,clinicalColorForPart,computeVertexCavity,formatClinicalLength,TISSUE_SRGB} from './tissue-material';
 import type {Annotation,Measurement} from './workspace-data';
 import {measurementValue} from './workspace-data';
 import {imageFromViewport,type ImageRequest} from './image-export';
@@ -61,7 +62,7 @@ export default function AnatomyScene({atlas,state,onSelect,onProgress,onError,ca
    return;
   }
   if(rendererGeneration>0){onProgress(0);onError('');}
-  renderer.setPixelRatio(Math.min(devicePixelRatio,innerWidth<768?1.5:2));renderer.setClearColor('#f2f3f3');renderer.outputColorSpace=T.SRGBColorSpace;renderer.toneMapping=T.ACESFilmicToneMapping;renderer.toneMappingExposure=1.12;el.appendChild(renderer.domElement);
+  renderer.setPixelRatio(Math.min(devicePixelRatio,innerWidth<768?1.5:2));renderer.setClearColor('#070a10');renderer.outputColorSpace=T.SRGBColorSpace;renderer.toneMapping=T.ACESFilmicToneMapping;renderer.toneMappingExposure=1.12;el.appendChild(renderer.domElement);
   renderer.domElement.setAttribute('aria-label','Interactive human anatomy. Drag to orbit, pinch or scroll to zoom, and tap a structure to inspect it.');
   const scene=new T.Scene(), perspective=new T.PerspectiveCamera(34,1,.001,100);
   const orthographic=new T.OrthographicCamera(-1,1,1,-1,.001,100);
@@ -97,9 +98,9 @@ export default function AnatomyScene({atlas,state,onSelect,onProgress,onError,ca
    invalidate();
   });
   const pmrem=new T.PMREMGenerator(renderer),room=new RoomEnvironment(),env=pmrem.fromScene(room,.04);scene.environment=env.texture;room.dispose();pmrem.dispose();
-  const ambient=new T.HemisphereLight(0xffffff,0xa7acb2,1.05);scene.add(ambient);
-  const key=new T.DirectionalLight(0xfffaf4,2.3);key.position.set(-2,4,3);scene.add(key);
-  const rim=new T.DirectionalLight(0xe9f0ff,1.8);rim.position.set(2,2,-3);scene.add(rim);
+  const ambient=new T.HemisphereLight(0xf6f9ff,0x3a4354,.74);scene.add(ambient);
+  const key=new T.DirectionalLight(0xfffaf2,2.75);key.position.set(-2.2,4.2,3.1);scene.add(key);
+  const rim=new T.DirectionalLight(0xd9e8ff,2.25);rim.position.set(2.4,2.1,-3.2);scene.add(rim);
   const shadowSize=64,shadowBytes=new Uint8Array(shadowSize*shadowSize*4);
   for(let y=0;y<shadowSize;y++)for(let x=0;x<shadowSize;x++){
    const dx=(x+.5)/shadowSize*2-1,dy=(y+.5)/shadowSize*2-1,r=Math.hypot(dx,dy);
@@ -147,15 +148,25 @@ export default function AnatomyScene({atlas,state,onSelect,onProgress,onError,ca
   labelLayer.setAttribute('aria-hidden','true');
   el.appendChild(labelLayer);
   let hoverIndex=-1;
+  const partTissues=atlas.parts.map(p=>classifyTissue(p));
+  const partSeeds=atlas.parts.map(p=>{
+   let h=2166136261;
+   for(let i=0;i<p.id.length;i++){h^=p.id.charCodeAt(i);h=Math.imul(h,16777619);}
+   return (h>>>0)%256;
+  });
+  const partColorMap=atlas.parts.map(p=>clinicalColorForPart(p));
+  const linearTissuePalette=TISSUE_SRGB.map(hex=>{const c=new T.Color(hex);return new T.Vector3(c.r,c.g,c.b);});
   const materialFor=(system:string,blend:boolean)=>{
-   const m=new T.MeshStandardMaterial({color:SYSTEMS.find(s=>s.id===system)?.color??'#aebbb8',metalness:.08,roughness:.53,side:T.DoubleSide,transparent:blend,depthWrite:!blend});
+   const m=new T.MeshStandardMaterial({color:SYSTEMS.find(s=>s.id===system)?.color??'#aebbb8',metalness:.06,roughness:.50,side:T.DoubleSide,transparent:blend,depthWrite:!blend});
    m.onBeforeCompile=shader=>{
-    shader.uniforms.partState={value:partTexture};shader.uniforms.selectionState={value:selectionTexture};shader.uniforms.stateWidth={value:width};shader.uniforms.atlasPlanes={value:shaderPlanes};shader.uniforms.atlasTint=tint;shader.uniforms.atlasGhost=ghost;shader.uniforms.partOpacity={value:opacityTexture};shader.uniforms.passBlend={value:blend?1:0};
-    shader.vertexShader='attribute float partIndex; uniform sampler2D partState; uniform sampler2D selectionState; uniform sampler2D partOpacity; varying float pieceOpacity; uniform float stateWidth; varying float partVisible; varying vec4 partStyle; varying vec3 anatomyPosition;\n'+shader.vertexShader;
-    shader.vertexShader=shader.vertexShader.replace('#include <begin_vertex>','#include <begin_vertex>\nvec2 stateUv = vec2((partIndex + 0.5) / stateWidth, 0.5); vec4 state = texture2D(partState, stateUv); transformed += state.xyz; anatomyPosition = (modelMatrix * vec4(transformed,1.0)).xyz; partVisible = state.w; partStyle = texture2D(selectionState, stateUv); pieceOpacity = texture2D(partOpacity, stateUv).r;');
-    shader.fragmentShader='uniform vec4 atlasPlanes[8]; uniform float passBlend; varying float pieceOpacity; uniform vec3 atlasTint; uniform float atlasGhost; varying float partVisible; varying vec4 partStyle; varying vec3 anatomyPosition;\n'+shader.fragmentShader;
+    shader.uniforms.partState={value:partTexture};shader.uniforms.selectionState={value:selectionTexture};shader.uniforms.stateWidth={value:width};shader.uniforms.atlasPlanes={value:shaderPlanes};shader.uniforms.atlasTint=tint;shader.uniforms.atlasGhost=ghost;shader.uniforms.partOpacity={value:opacityTexture};shader.uniforms.passBlend={value:blend?1:0};shader.uniforms.haTissueLinear={value:linearTissuePalette};
+    shader.vertexShader='attribute float partIndex; attribute float partCavity; uniform sampler2D partState; uniform sampler2D selectionState; uniform sampler2D partOpacity; varying float pieceOpacity; uniform float stateWidth; varying float partVisible; varying vec4 partStyle; varying vec3 anatomyPosition; varying float vCavity; varying float vTissue; varying float vTissueSeed;\n'+shader.vertexShader;
+    shader.vertexShader=shader.vertexShader.replace('#include <begin_vertex>','#include <begin_vertex>\nvec2 stateUv = vec2((partIndex + 0.5) / stateWidth, 0.5); vec4 state = texture2D(partState, stateUv); transformed += state.xyz; anatomyPosition = (modelMatrix * vec4(transformed,1.0)).xyz; partVisible = state.w; partStyle = texture2D(selectionState, stateUv); vec4 opSample = texture2D(partOpacity, stateUv); pieceOpacity = opSample.r; vTissue = floor(opSample.g * 255.0 + 0.5); vTissueSeed = opSample.b; vCavity = partCavity;');
+    shader.fragmentShader='uniform vec4 atlasPlanes[8]; uniform vec3 haTissueLinear[19]; uniform float passBlend; varying float pieceOpacity; uniform vec3 atlasTint; uniform float atlasGhost; varying float partVisible; varying vec4 partStyle; varying vec3 anatomyPosition; varying float vCavity; varying float vTissue; varying float vTissueSeed;\nfloat haHash3(vec3 p){p=fract(p*0.3183099+0.1);p*=17.0;return fract(p.x*p.y*p.z*(p.x+p.y+p.z));}\nfloat haNoise3(vec3 p){vec3 i=floor(p);vec3 f=fract(p);f=f*f*(3.0-2.0*f);return mix(mix(mix(haHash3(i),haHash3(i+vec3(1,0,0)),f.x),mix(haHash3(i+vec3(0,1,0)),haHash3(i+vec3(1,1,0)),f.x),f.y),mix(mix(haHash3(i+vec3(0,0,1)),haHash3(i+vec3(1,0,1)),f.x),mix(haHash3(i+vec3(0,1,1)),haHash3(i+vec3(1,1,1)),f.x),f.y),f.z);}\n'+shader.fragmentShader;
     shader.fragmentShader=shader.fragmentShader.replace('#include <clipping_planes_fragment>','#include <clipping_planes_fragment>\nif (partVisible < 0.5 || (passBlend > 0.5 ? pieceOpacity > 0.996 : pieceOpacity < 0.996)) discard; for (int i=0; i<8; i++) if (dot(atlasPlanes[i],vec4(anatomyPosition,1.0)) < 0.0) discard;');
-    shader.fragmentShader=shader.fragmentShader.replace('#include <color_fragment>','#include <color_fragment>\nfloat highlight = partStyle.a > 0.80 ? 0.70 : (partStyle.a > 0.45 ? 0.38 : 0.0); if (partStyle.a > 0.1 && partStyle.a < 0.45 || partStyle.a > 0.97) diffuseColor.rgb = partStyle.rgb; diffuseColor.rgb = mix(diffuseColor.rgb, atlasTint, partStyle.a > 0.97 ? 0.20 : highlight); diffuseColor.a *= pieceOpacity;');
+    shader.fragmentShader=shader.fragmentShader.replace('#include <color_fragment>','#include <color_fragment>\nvec3 baseTissue = diffuseColor.rgb;\nfor (int ti = 0; ti < 19; ti++) {\n if (abs(vTissue - float(ti)) < 0.5) baseTissue = haTissueLinear[ti];\n}\ndiffuseColor.rgb = baseTissue;\nbool hasOverride = (partStyle.a > 0.1 && partStyle.a < 0.45) || partStyle.a > 0.97;\nif (hasOverride) diffuseColor.rgb = partStyle.rgb;\nfloat microGrain = haNoise3(anatomyPosition * (vTissue < 1.5 ? 210.0 : 95.0));\nif (vTissue < 0.5) diffuseColor.rgb *= mix(0.86, 1.07, microGrain) * (0.96 + 0.08 * vTissueSeed);\nelse if (vTissue > 3.5 && vTissue < 4.5) {\n float fiber = 0.5 + 0.5 * sin(anatomyPosition.y * 260.0 + anatomyPosition.x * 90.0 + microGrain * 5.0);\n diffuseColor.rgb *= mix(0.76, 1.14, fiber);\n}\nfloat cavFloor = vTissue < 1.5 ? 0.28 : (vTissue > 7.5 && vTissue < 17.5 ? 0.40 : 0.46);\ndiffuseColor.rgb *= mix(cavFloor, 1.12, clamp(vCavity, 0.0, 1.0));\nif (!gl_FrontFacing) diffuseColor.rgb *= 0.48;\ndiffuseColor.a *= pieceOpacity;');
+    shader.fragmentShader=shader.fragmentShader.replace('#include <roughnessmap_fragment>','#include <roughnessmap_fragment>\nif (vTissue > 0.5 && vTissue < 1.5) roughnessFactor = 0.18;\nelse if (vTissue > 1.5 && vTissue < 2.5) roughnessFactor = 0.34;\nelse if (vTissue > 4.5 && vTissue < 17.5) roughnessFactor = 0.26;\nelse if (vTissue > 3.5 && vTissue < 4.5) roughnessFactor = 0.42;\nelse if (vTissue < 0.5) roughnessFactor = clamp(0.46 + (1.0 - vCavity) * 0.24, 0.40, 0.78);');
+    shader.fragmentShader=shader.fragmentShader.replace('#include <emissivemap_fragment>','#include <emissivemap_fragment>\nfloat haNdotV = clamp(abs(dot(normalize(vNormal), normalize(vViewPosition))), 0.0, 1.0);\nfloat haRim = pow(1.0 - haNdotV, 3.0);\nbool isSel = partStyle.a > 0.72 && partStyle.a <= 0.96;\nbool isHover = partStyle.a >= 0.45 && partStyle.a <= 0.72;\nvec3 rimColor = vTissue > 17.5 ? vec3(0.68, 0.74, 0.80) * 0.22 : (vTissue > 4.5 && vTissue < 5.5 ? vec3(0.55, 0.14, 0.12) * 0.12 : vec3(0.76, 0.72, 0.65) * 0.07);\ntotalEmissiveRadiance += rimColor * haRim;\nif (isSel || isHover) {\n float activeRim = pow(1.0 - haNdotV, 1.9);\n totalEmissiveRadiance += vec3(0.98, 0.94, 0.84) * activeRim * (isSel ? 0.38 : 0.22);\n if (isSel) totalEmissiveRadiance += diffuseColor.rgb * 0.08;\n}');
    };materials.push(m);return m;
   };
   const mats=new Map(SYSTEMS.map(s=>[s.id,[materialFor(s.id,false),materialFor(s.id,true)] as const]));
@@ -165,17 +176,21 @@ export default function AnatomyScene({atlas,state,onSelect,onProgress,onError,ca
    const indices=entries[ci], sourceGeometries:T.BufferGeometry[]=[];
    for (const i of indices) {
     const p=atlas.parts[i],g=new T.BufferGeometry();
-    g.setAttribute('position',new T.BufferAttribute(new Float32Array(buffer,p.positions,p.vertexCount*3),3));
-    g.setAttribute('normal',new T.BufferAttribute(new Int16Array(buffer,p.normals,p.vertexCount*3),3,true));
-    g.setIndex(new T.BufferAttribute(new Uint32Array(buffer,p.indices,p.indexCount),1));
+    const posArr=new Float32Array(buffer,p.positions,p.vertexCount*3);
+    const normArr=new Int16Array(buffer,p.normals,p.vertexCount*3);
+    const idxArr=new Uint32Array(buffer,p.indices,p.indexCount);
+    g.setAttribute('position',new T.BufferAttribute(posArr,3));
+    g.setAttribute('normal',new T.BufferAttribute(normArr,3,true));
+    g.setIndex(new T.BufferAttribute(idxArr,1));
     g.boundingBox=bounds[i].clone();g.computeBoundingSphere();
     const pick=new T.Mesh(g,pickMaterial);pick.matrixAutoUpdate=false;pickers[i]=pick;
     g.setAttribute('partIndex',new T.BufferAttribute(new Float32Array(p.vertexCount).fill(i),1));
+    g.setAttribute('partCavity',new T.BufferAttribute(computeVertexCavity(posArr,normArr,idxArr,p.vertexCount),1));
     sourceGeometries.push(g);
    }
    const geometry=mergeGeometries(sourceGeometries,false);
    if(!geometry) throw new Error('Unable to assemble anatomy geometry.');
-   for(const g of sourceGeometries) g.deleteAttribute('partIndex');
+   for(const g of sourceGeometries){g.deleteAttribute('partIndex');g.deleteAttribute('partCavity');}
    const [opaqueMaterial,blendMaterial]=mats.get(atlas.parts[indices[0]].system)!;
    const mesh=new T.Mesh(geometry,opaqueMaterial),blend=new T.Mesh(geometry,blendMaterial);
    geometry.computeBoundingBox();
@@ -519,7 +534,7 @@ export default function AnatomyScene({atlas,state,onSelect,onProgress,onError,ca
      const points=item.points.map(p=>project(new T.Vector3().fromArray(p)));
      const anchor=points[item.kind==='angle'?1:0];
      if(anchor&&value!==undefined)showOverlay('measure-'+item.id,'note',
-      item.kind==='angle'?value.toFixed(1)+'°':value.toFixed(3)+' scene units',anchor.x,anchor.y);
+      item.kind==='angle'?value.toFixed(1)+'°':formatClinicalLength(value),anchor.x,anchor.y);
      for(let i=1;i<points.length;i++){
       const start=points[i-1],end=points[i];
       if(!start||!end)continue;
@@ -586,19 +601,21 @@ export default function AnatomyScene({atlas,state,onSelect,onProgress,onError,ca
    if(lastTools!==options){lastTools=options;updateTools();dirty=true;}
    if(lastStage!==options?.stage){
     lastStage=options?.stage;
-    const stageColor=new T.Color(lastStage??'#eaf0f6');
+    const stageColor=new T.Color(lastStage??'#070a10');
     const lum=stageColor.r*.2126+stageColor.g*.7152+stageColor.b*.0722;
     const darkStage=lum<.35;
     renderer.setClearColor(stageColor);
     ground.material.opacity=darkStage?.55:.4;
-    platform.material.color.copy(stageColor).lerp(new T.Color(darkStage?'#252d3d':'#ffffff'),darkStage?.55:.72);
-    ring.material.color.set(darkStage?'#64748b':'#8c969f');
-    innerRing.material.color.set(darkStage?'#475569':'#a4aeb8');
+    platform.material.color.copy(stageColor).lerp(new T.Color(darkStage?'#101520':'#ffffff'),darkStage?.42:.72);
+    ring.material.color.set(darkStage?'#2d384b':'#8c969f');
+    ring.material.opacity=darkStage?.24:.4;
+    innerRing.material.color.set(darkStage?'#222c3c':'#a4aeb8');
+    innerRing.material.opacity=darkStage?.12:.16;
     dirty=true;
    }
    if(lastLights!==options?.lights){
     lastLights=options?.lights;
-    [ambient.intensity,key.intensity,rim.intensity]=lastLights??[1.05,2.3,1.8];
+    [ambient.intensity,key.intensity,rim.intensity]=lastLights??[.74,2.75,2.25];
     dirty=true;
    }
    controls.enabled=!options?.linkedCamera;
@@ -634,9 +651,11 @@ export default function AnatomyScene({atlas,state,onSelect,onProgress,onError,ca
       (appearance?.partOpacity?.[p.id]??1)*(groupOpacityIds.has(p.id)?appearance?.groupOpacity?.alpha??1:1)*
       (ghost.value&&!selected?.24:1);
      opacityData[i*4]=Math.round(alpha*255);
-     data.set([dx,dy,dz,visible(p)&&opacityData[i*4]>0?1:0],i*4);const color=s.appearance?.colors?.[p.id];
+     opacityData[i*4+1]=partTissues[i];
+     opacityData[i*4+2]=partSeeds[i];
+     data.set([dx,dy,dz,visible(p)&&opacityData[i*4]>0?1:0],i*4);const color=s.appearance?.colors?.[p.id]??(s.appearance?.colorCoded?partColorMap[i]:undefined);
      if(color){overrideColor.set(color);selectedData.set([overrideColor.r*255,overrideColor.g*255,overrideColor.b*255],i*4);}
-     selectedData[i*4+3]=isolated?(i===hoverIndex?(color?255:140):color?80:0):selected?(color?255:223):i===hoverIndex?140:color?80:0;
+     selectedData[i*4+3]=isolated?(color?80:0):selected?(color?255:223):i===hoverIndex?140:color?80:0;
      markerPositions.set(data[i*4+3]>.5&&pickers[i]&&shaderPlanes.every(v=>v.x*(c.x+dx)+v.y*(c.y+dy)+v.z*(c.z+dz)+v.w>=0)?[c.x+dx,c.y+dy,c.z+dz]:[10000,10000,10000],i*3);const mesh=pickers[i];if(mesh){mesh.position.set(dx,dy,dz);mesh.updateMatrix();mesh.updateMatrixWorld(true);}
     });for(const {mesh,blend,indices} of batches.values()){
      mesh.visible=indices.some(i=>data[i*4+3]>.5&&opacityData[i*4]===255);
@@ -683,13 +702,14 @@ export default function AnatomyScene({atlas,state,onSelect,onProgress,onError,ca
     framed=isolated?'selected':undefined;
     if(isolated)fitAnatomy(s,false,s.view);
     else fitBody(s.view,Math.max(0,(amount-.3)/.7),true);
-   }else if(leaving){
+   }else if(leaving&&!(fitVisible||focusSelected)){
     packingFitInterrupted=true;
     framed=undefined;
     if(preIsolation)moveCamera(preIsolation,true);
     else fitBody(s.view,Math.max(0,(amount-.3)/.7),true);
     preIsolation=undefined;
    }else{
+    if(leaving)preIsolation=undefined;
     if(projectionChanged)moveCamera({...bookmark(),orthographic:!!s.orthographic,zoom:1});
     if(isolated&&(entering||selectedChanged||presetChanged||layoutChanged||projectionChanged||focusSelected||fitVisible)){
      framed='selected';
@@ -698,7 +718,7 @@ export default function AnatomyScene({atlas,state,onSelect,onProgress,onError,ca
      fitAnatomy(s,false,preset,!!previous,onlyLayout);
     }else if(fitVisible||focusSelected){
      framed=fitVisible?'visible':'selected';
-     fitAnatomy(s,fitVisible,undefined,!!previous);
+     fitAnatomy(s,fitVisible,presetChanged?s.view:undefined,!!previous&&!leaving);
     }else if(presetChanged||(moving&&!s.isolate&&!packingFitInterrupted)){
      framed=undefined;
      fitBody(amount>.5?'front':s.view,Math.max(0,(amount-.3)/.7),!!previous&&!moving);

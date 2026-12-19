@@ -84,9 +84,10 @@ export function ViewerControls({initialSection,state,appearance,systemOptions,hi
     <div className="phase2-buttons">
      <button type="button" onClick={()=>setAppearance({opacity:.28,ghost:false})}>X-ray opacity</button>
      <button type="button" aria-pressed={!!appearance.ghost} onClick={()=>setAppearance({ghost:!appearance.ghost,opacity:1})}>Ghost surroundings</button>
+     <button type="button" aria-pressed={!!appearance.colorCoded} onClick={()=>setAppearance({colorCoded:!appearance.colorCoded})}>Color-coded bones &amp; regions</button>
      <button type="button" disabled={!state.selected.length}
       onClick={()=>setAppearance({colors:{...appearance.colors,...Object.fromEntries(state.selected.map(id=>[id,appearance.color]))}})}>Color selected structures</button>
-     <button type="button" onClick={()=>setAppearance({opacity:1,color:initialAppearance.color,colors:{},ghost:false,groupOpacity:undefined,partOpacity:{},systemOpacity:{},opaqueSelection:false})}>Reset materials</button>
+     <button type="button" onClick={()=>setAppearance({opacity:1,color:initialAppearance.color,colors:{},colorCoded:false,ghost:false,groupOpacity:undefined,partOpacity:{},systemOpacity:{},opaqueSelection:false})}>Reset materials</button>
     </div>
    </fieldset>
    <fieldset><legend>Exploded views</legend>
