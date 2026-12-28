@@ -294,6 +294,7 @@ export default function Home(){
  const cameraPreset=(view:View)=>setState(s=>({...s,view,reset:s.reset+1,rotate:false}));
  const toggleIsolation=()=>{
   cancelPointerTool();
+  if(!state.isolate&&canFocus)setDetails(true);
   if(state.isolate&&state.isolationReturn?.selected.length===0)setDetails(false);
   setState(s=>s.isolate?endIsolation(s):canFocus?beginIsolation(s):s);
  };

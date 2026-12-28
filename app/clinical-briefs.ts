@@ -2,6 +2,7 @@ import type {SystemId} from './anatomy.ts';
 import {classifyTissue,TISSUE_LABELS} from './tissue-material.ts';
 
 export interface ClinicalBrief {
+ hasEntry?:boolean;
  tissueLabel:string;
  plainSummary:string;
  landmarks:string;
@@ -208,6 +209,7 @@ export function clinicalBriefFor(name:string,system:SystemId):ClinicalBrief {
  for(const entry of ENTRIES){
   if(entry.match.test(lower)){
    return {
+    hasEntry:!(/cervical/.test(lower)&&!lower.includes('vertebra'))&&!(system==='nervous'&&/ventricle/.test(lower))&&!/ligament|tendon/.test(lower),
     tissueLabel,
     plainSummary:entry.plainSummary,
     landmarks:entry.landmarks,

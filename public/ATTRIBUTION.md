@@ -47,3 +47,16 @@ The vascular layers restore published mesh detail without the additional viewer 
 This additional hybrid view uses the HRA female reference above, with the outer skin and musculoskeletal layers replaced or omitted. Selected BodyParts3D meshes (© The Database Center for Life Science, CC BY 4.0) were adapted for female proportions by Mahendra Beniwal in [Female Atlas](https://github.com/HiMahendraBeniwal/female-atlas/blob/b0a20fa3a009ca5f6bfa07b7479312e04c862af2/public/ATTRIBUTION.md). OpenAnatomy selected, relabeled, regrouped and repacked these meshes under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Reproduce the supplement with `node scripts/import-female-study.mjs /path/to/female-atlas/public/models` from that revision after preparing the male catalog, then rerun `npm run prepare:atlas`.
 
 This is a composite of different bodies. The adapted skeleton, muscles, nerves and vessels are illustrative. Organ boundaries may intersect other layers, vessels may be disconnected and coverage is incomplete. The separate HRA organ reference retains its original frame. Neither view has undergone clinical validation.
+
+## Inspector learning resources
+
+The Inspector includes selected terminology and definitions adapted from the [Uberon anatomy ontology](https://obofoundry.org/ontology/uberon.html), Uberon contributors, release 2026-11-05, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). Each displayed ontology definition links to its term. Adaptations include selection by label, filtering comparative material, removing inline citation markers and shortening long entries. Uberon spans multiple species. Label matches and the additional educational notes have not been individually reviewed by clinicians.
+
+Further reading includes [OpenStax Anatomy and Physiology 2e](https://openstax.org/details/books/anatomy-and-physiology-2e), Douglas College Human Anatomy and Physiology I, University of Hawaiʻi Anatomy and Physiology and the following topic references. Chapter links give wider background. They do not constitute independent verification of an individual mesh, vessel route or lesson.
+
+- [Cerebral circulation](https://www.ncbi.nlm.nih.gov/books/NBK532297/) and [thalamic nuclei](https://www.ncbi.nlm.nih.gov/books/NBK549908/)
+- [Orbit](https://www.ncbi.nlm.nih.gov/books/NBK531490/) and [lung anatomy](https://www.ncbi.nlm.nih.gov/books/NBK470197/)
+- [Female pelvis](https://www.ncbi.nlm.nih.gov/books/NBK538435/) and [breast ducts](https://pmc.ncbi.nlm.nih.gov/articles/PMC4716863/)
+- [Foot joints](https://www.ncbi.nlm.nih.gov/books/NBK536941/) and [anterior leg](https://www.ncbi.nlm.nih.gov/books/NBK539725/)
+
+B.D. Chaurasia references use PDF page numbers from the supplied copies of Upper Limb and Thorax and Handbook of General Anatomy (4th ed.). The index includes automated term occurrences, which can be captions or passing mentions. It contains no textbook excerpts. To reproduce the optional index after atlas preparation, run `python3 scripts/index-study.py uberon-basic.obo upper-limb.txt handbook.txt` with the pinned ontology and local page-separated text extracts, then `node scripts/test-study-guide.mjs`. The application uses the checked-in index offline.
