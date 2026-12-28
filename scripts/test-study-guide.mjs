@@ -3,11 +3,30 @@ import {readFileSync} from 'node:fs';
 import {studyGuide} from '../app/study-guide.ts';
 
 const read=file=>JSON.parse(readFileSync(file,'utf8'));
+const lessons=read('app/individual-lessons.json');
+const descriptions=new Map();
+for(const [key,[text]] of Object.entries(lessons)){
+ const [system,name]=key.split('|');
+ const guide=studyGuide(name,system);
+ assert.equal(guide.definition,text,key);
+ assert.ok(text.length>=95,key);
+ assert.equal(new URL(guide.reference.url).protocol,'https:');
+ // The reference packs use both digits and English ordinals for the same vertebra.
+ if(!/vertebra [0-9]+$/.test(name)){
+  assert.ok(!descriptions.has(text),key+' repeats '+descriptions.get(text));
+  descriptions.set(text,key);
+ }
+}
+assert.match(studyGuide('Left superior lingular bronchus','respiratory').definition,/S4/);
+assert.match(studyGuide('Right superior segmental bronchus','respiratory').definition,/S6/);
+assert.match(studyGuide('Right main bronchus','respiratory').definition,/wider/);
+assert.match(studyGuide('Anterior papillary muscle of left ventricle','cardiac').definition,/mitral/);
+assert.match(studyGuide('Anterior papillary muscle of right ventricle','cardiac').definition,/tricuspid/);
 const models=read('public/atlas-assets/catalog.json').models;
 for(const id of ['male','female-study','female']){
  const model=models.find(m=>m.id===id);
  const atlas=read('public'+model.manifest);
- const stats={direct:0,group:0,textbook:0};
+ const stats={total:0,individual:0,textbook:0};
  const parts=new Map(atlas.parts.map(p=>[p.id,p]));
  for(const p of atlas.parts){
   const g=studyGuide(p.name,p.system);
@@ -16,7 +35,8 @@ for(const id of ['male','female-study','female']){
   assert.ok(g.context.length>80,p.name);
   assert.match(g.url,/^https:\/\/openstax\.org\//);
   if(g.reference)assert.equal(new URL(g.reference.url).protocol,'https:');
-  stats[g.shared?'group':'direct']++;
+  stats.total++;
+  if(g.reference?.title.startsWith('Further reading · '))stats.individual++;
   if(g.readings.length)stats.textbook++;
  }
  for(const c of atlas.concepts){
@@ -24,6 +44,7 @@ for(const id of ['male','female-study','female']){
   const g=studyGuide(c.name,parts.get(c.elements[0]).system);
   assert.ok(g.title&&g.context,c.name);
  }
+ assert.equal(stats.individual,{'male':1218,'female-study':790,'female':298}[id]);
  console.log(id,stats);
 }
 assert.match(studyGuide('Right ovary','reproductive').definition,/follicles/);

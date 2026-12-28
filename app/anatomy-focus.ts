@@ -1,6 +1,6 @@
 import type {SystemId} from './anatomy.ts';
 
-// Editorial notes use a shared description only for homologous sides or named subdivisions.
+// Exact labels for the original notes. Additional lessons are indexed in study-guide.ts.
 type Notes=Record<string,string>;
 const bone:Notes={
  'hip bone':'The ilium, ischium and pubis fuse around the acetabulum. The iliac crest forms the upper rim and the ischial tuberosity bears weight when sitting.',
@@ -157,79 +157,6 @@ const viscera:Notes={
  'hyo-epiglottic ligament':'Connects the anterior epiglottis with the hyoid and helps suspend it during laryngeal movement.',
  'thyro-epiglottic ligament':'Attaches the narrow inferior stalk of the epiglottis to the internal angle of the thyroid cartilage.',
 };
-type Rule=[RegExp,string];
-const series:Partial<Record<SystemId,Rule[]>>={
- skeletal:[
- [/perichondular surface/,'A source label for a region around the femoral condyle at the knee. Medial faces toward the body midline and lateral faces away. This surface label does not identify a separate bone.'],
- [/molar tooth/,'The broad cusped crown crushes food. Premolars lie behind the canines and in front of the molars. The upper dental arch is anchored in the maxilla, the lower in the mandible.'],
- [/incisor tooth/,'A permanent anterior tooth with a cutting edge. Central incisors flank the midline and lateral incisors lie between them and the canines.'],
- [/intervertebral disk/,'A fibrocartilaginous joint between neighboring vertebral bodies. A laminated annulus restrains a hydrated nucleus as load changes. The disc permits small movements at each level.'],
- [/thoracic vertebra/,'A vertebra of the rib-bearing region. Costal facets accommodate rib heads and most thoracic transverse processes articulate with rib tubercles.'],
- [/lumbar vertebra/,'The lower back carries substantial compressive loads through large vertebral bodies. Lumbar facet orientation favors flexion and extension over axial rotation.'],
- [/cervical vertebra/,'A neck vertebra distinguished by transverse foramina. The vertebral arteries typically enter at C6 and ascend toward C1. C7 often has a prominent spinous process.'],
- [/costal cartilage/,'A flexible hyaline extension of a rib. The first seven pairs connect their ribs directly to the sternum and permit movement with breathing.'],
- [/rib$/,'A curved thoracic bone with a posterior vertebral attachment. Ribs 1–7 connect directly to the sternum by cartilage, 8–10 indirectly and 11–12 end freely anteriorly.'],
- [/metacarpal/,'A long bone of the palm. Its base faces the carpus and its head forms a knuckle with the proximal phalanx. Numbering starts on the thumb side.'],
- [/metatarsal/,'A forefoot bone between the tarsus and the proximal toe phalanx. The head contributes to the ball of the foot. Numbering begins at the great toe.'],
- [/distal phalanx/,'The terminal bone of the digit supports its nail and pulp. Its base meets the preceding phalanx at a hinge joint.'],
- [/middle phalanx/,'The intervening bone between the two interphalangeal joints of a three-bone digit. The thumb and great toe lack this level.'],
- [/proximal phalanx/,'The first bone of the digit. Its base meets a metacarpal or metatarsal head, and its distal end forms a hinge with the next phalanx.'],
- [/cuneiform/,'One of three wedge-shaped midfoot bones between the navicular and the first three metatarsals. Medial, intermediate and lateral correspond primarily to rays one, two and three.'],
- [/condyle of .*femur|condyle of femur|articular cartilage of distal/,'The rounded distal femoral surface bears load against the tibial plateau through cartilage and the menisci. Its curvature permits both rolling and sliding in knee motion.'],
- ],
- sensory:[[/tarsal plate/,'Dense connective tissue gives the lid shape and houses tarsal glands whose lipid secretion slows tear evaporation.'],[/palpebral conjunctiva/,'The mucous membrane lining the inner eyelid reflects at the fornix onto the front of the globe. It helps maintain a moist sliding surface.']],
- cardiac:[
- [/papillary/,'A muscular projection of the ventricular wall. Its chordae attach to atrioventricular valve leaflets. Contraction prevents excessive leaflet movement toward the atrium during systole.'],
- [/tricuspid/,'One of three major leaflets between the right atrium and ventricle. Chordae help stabilize the free edge when right ventricular pressure rises.'],
- [/pulmonary valve/,'A pocket-like leaflet at the right ventricular outlet. Reverse pressure in the pulmonary trunk fills the cusps and closes the valve in diastole.'],
- [/aortic valve/,'A semilunar leaflet at the left ventricular outlet. During diastole the aortic pressure brings the cusps together to prevent return to the ventricle.'],
- [/atrium/,'The thin atrial wall accommodates venous return and contracts late in ventricular filling. The right atrium receives systemic venous blood and the left receives pulmonary venous blood.'],
- [/ventricle/,'The ventricular myocardium generates ejection pressure. The left ventricular wall is thicker because the systemic circuit has higher resistance than the pulmonary circuit.'],
- ],
- digestive:[
- [/taenia/,'One of three longitudinal smooth muscle bands of the colon. Their relative shortening contributes to haustra. The free, mesocolic and omental bands are distinguished by peritoneal attachments.'],
- [/biliary tree|duct of caudate/,'Collects bile from the named liver territory toward larger hepatic ducts. Bile flows away from the hepatocytes toward the portal tracts, opposite to sinusoidal blood flow.'],
- [/ileum/,'The distal small bowel extends to the ileocecal junction. Its mucosa contains lymphoid aggregates, and its terminal region absorbs bile salts and vitamin B12 bound to intrinsic factor.'],
- [/jejunum/,'This middle division of the small bowel lies between duodenum and ileum. Prominent circular folds and villi increase surface area for absorption.'],
- [/duodenum$/,'The first small bowel division turns around the pancreatic head. Its descending part receives bile and pancreatic secretions before the horizontal and ascending parts lead toward the jejunum.'],
- [/impression of liver/,'A contour of the visceral liver surface shaped by the neighboring organ named in the label. Such impressions show contact and vary with organ filling and body position.'],
- [/segment1?$/,'A modeled liver territory. Functional segments have portal inflow, arterial inflow and biliary drainage. Major hepatic veins run between territories. Model names do not establish a surgical boundary.'],
- ],
- respiratory:[
- [/cartilage of/,'Hyaline cartilage supports this airway against collapse. Within the lung, irregular plates replace the larger proximal rings and cartilage disappears at the bronchioles.'],
- [/main bronchus/,'One of the two large airways formed at the carina. The right main bronchus is generally shorter, wider and more vertical than the left. Each divides into lobar bronchi.'],
- [/lobar bronchus/,'A secondary bronchus supplying one lung lobe. The right lung has superior, middle and inferior lobes. The left has superior and inferior lobes, with the lingula in the superior lobe.'],
- [/lingular/,'The lingula belongs to the left upper lobe. Its superior and inferior divisions lie beside the cardiac notch and receive separate segmental airways.'],
- [/basal/,'This label identifies a basal subdivision of the lower lobe near the diaphragm. Basal bronchi arise beyond the superior segmental branch and divide toward the named surface.'],
- [/bronchopulmonary segment|bronchial tree|segmental bronchus/,'A segmental airway ventilates a subdivision of a lung lobe. Apical, posterior and anterior segments are typical of the right upper lobe, lateral and medial of the middle lobe, and superior and basal segments of the lower lobe. Left-sided branches often combine.'],
- ],
- connective:[[/check ligament/,'A fascial expansion of the rectus muscle sheath attaching toward the orbital wall. It helps suspend the globe and constrain excessive rotation.'],[/enthesis/,'An attachment zone where tensile loads from a ligament or tendon pass into bone. The local change in tissue stiffness helps distribute stress.']],
- lymphatic:[[/surface of spleen/,'A contour of the left upper abdominal spleen named for the adjacent organ. The diaphragmatic face is convex, while the visceral face bears gastric, renal and colic impressions.']],
-};
-series.muscular=[
- [/lumbrical of foot/,'Arises from a long toe flexor tendon and reaches the medial extensor expansion of a lesser toe. It flexes the toe base while assisting extension farther along the digit.'],
- [/plantar interosseous/,'Draws one of toes three through five toward the axis of the second toe. It also helps flex the toe at its base.'],
- [/flexor digiti minimi brevis/,'This short muscle acts on the fifth digit at the base of its proximal phalanx, flexing it toward the palm or sole.'],
- [/flexor hallucis brevis/,'One of two heads attaching through sesamoids to the proximal phalanx of the great toe. It flexes the first metatarsophalangeal joint.'],
- [/gastrocnemius/,'The two heads arise above the knee from the femur and join soleus in the calcaneal tendon. Gastrocnemius plantarflexes the ankle and assists knee flexion.'],
- [/long head of biceps femoris/,'Arises from the ischial tuberosity and reaches the fibular head. It extends the hip, flexes the knee and laterally rotates the flexed leg.'],
- [/short head of biceps femoris/,'Arises on the femur and joins the tendon to the fibular head. It flexes the knee and laterally rotates the flexed leg without crossing the hip.'],
- [/adductor hallucis/,'The oblique and transverse heads approach the lateral side of the proximal great toe. They draw the toe toward the second ray and support the forefoot.'],
- [/opponens digiti minimi of foot/,'A variable slip in the lateral sole associated with the short flexor of the fifth toe. Its attachment to the fifth metatarsal distinguishes it from a slip to the phalanx.'],
- [/gemellus/,'One of two short rotators flanking the obturator internus tendon. They laterally rotate the extended thigh and help steady the femoral head.'],
- [/pectoralis major/,'Broad chest fibers converge on the humerus to adduct and medially rotate the arm. The clavicular fibers help flex the shoulder, and sternocostal fibers help extend a flexed arm.'],
- [/levatores costarum/,'Small posterior muscles run from transverse processes to ribs below. Short slips span one rib interval, long slips pass over an intervening rib.'],
- [/flexor carpi ulnaris/,'The humeral and ulnar heads converge toward the pisiform. The muscle flexes and adducts the wrist and receives ulnar nerve fibers.'],
- [/pronator teres/,'The humeral and ulnar heads converge on the lateral radius to pronate the forearm. The median nerve usually passes between them.'],
- [/triceps brachii/,'This head joins the common tendon to the olecranon for elbow extension. Only the long head also crosses the shoulder, where it assists extension and adduction.'],
- [/adductor pollicis/,'The transverse and oblique heads converge on the ulnar side of the proximal thumb phalanx. They draw the thumb toward the palm during forceful pinch.'],
- [/rhomboid/,'Connects vertebral spinous processes to the medial scapular border. The rhomboids retract and downwardly rotate the scapula and are supplied by the dorsal scapular nerve.'],
- [/rotator$/,'A short deep back muscle running upward and medially from a transverse process toward a higher vertebral arch. It contributes to segmental control and proprioception.'],
- [/intertransvers/,'Short muscles between neighboring transverse processes help stabilize the spine and assist bending toward the contracting side.'],
- [/interspinal/,'Short paired fibers linking adjacent spinous processes assist local extension and stabilization of the vertebral column.'],
- [/longus colli/,'A deep anterior neck flexor along the front of the spinal column. Its vertical and oblique fibers help control cervical position.'],
- [/cricothyroid/,'Straight and oblique fibers tilt the thyroid cartilage relative to the cricoid, lengthening and tightening the vocal folds. The external superior laryngeal nerve supplies this muscle.'],
-];
 const brain:Notes={
  'stria terminalis':'A curved white matter tract following the caudate along the margin of the thalamus. It connects the amygdala with the bed nucleus of the stria terminalis and hypothalamic regions.',
  'lateral ventricle':'One of two C-shaped cavities in the hemispheres. The body and frontal, occipital and temporal horns contain cerebrospinal fluid, which exits toward the third ventricle through the interventricular foramen.',
@@ -274,31 +201,6 @@ const brain:Notes={
  'central canal of medulla oblongata':'A narrow continuation of the spinal central canal that opens into the fourth ventricle near the obex.',
  'posteroventral putamen':'A subdivision of the putamen, the lateral portion of the lentiform nucleus receiving cortical input in striatal circuits.',
 };
-series.nervous=[
- [/ethmoidal nerve/,'A branch of the nasociliary nerve passing through an ethmoidal foramen to supply sensation to adjacent air cells. The anterior branch also reaches the nasal cavity and external nose.'],
- [/supra-orbital nerve|supratrochlear nerve/,'A sensory branch of the frontal nerve (V1) passing over the upper orbital margin toward the forehead. The supratrochlear branch lies medial to the supraorbital branch.'],
- [/cervical spinal cord|spinal cord segment/,'A cord segment gives rise to one pair of spinal nerves. Sensory fibers enter through dorsal roots and motor fibers leave through ventral roots. Cord segments and same-numbered vertebrae can be at different heights.'],
- [/caudate/,'The caudate follows the lateral ventricle. Its head borders the frontal horn, its body follows the ventricular body and its tail curves into the temporal lobe toward the amygdala.'],
- [/globus pallidus/,'The external segment helps regulate activity in the indirect basal ganglia pathway. The internal segment is a major inhibitory output to the thalamus.'],
- [/fornix/,'The fornix arches beneath the corpus callosum and carries hippocampal outputs toward septal and mammillary regions. Commissural fibers link the two sides.'],
- [/hippocamp/,'The hippocampal formation curves along the medial temporal lobe. Its head lies anteriorly, its body follows the temporal horn and its tail continues toward the fornix. It supports formation of episodic memories.'],
- [/amygdal|basomedial|basolateral|cortical nucleus|^lateral nucleus$|^medial nucleus$|central nuclear group/,'In this amygdala atlas subdivision, lateral and basal groups integrate sensory and contextual input. The central group projects toward hypothalamic and brainstem circuits that organize autonomic responses.'],
- [/septal/,'The septal region lies near the midline below the front of the corpus callosum. Septal nuclei connect with the hippocampal formation through the fornix.'],
- [/thalamic|of thalamus|^thalamus$/,'The thalamus borders the third ventricle. Anterior nuclei participate in memory circuits, mediodorsal nuclei connect to prefrontal cortex and the pulvinar communicates with association cortex.'],
- [/hypothalam/,'The hypothalamus forms the floor and part of the wall of the third ventricle. Its anterior regions regulate temperature and water balance, tuberal nuclei influence feeding and pituitary function, and mammillary nuclei participate in memory.'],
- [/cerebell/,'The vermis occupies the midline and the hemispheres lie laterally. Deep nuclei carry much of the output, with the superior peduncle conveying major projections toward the midbrain and thalamus.'],
- [/medulla oblongata/,'Descending motor tracts occupy the ventral pyramids. The tegmentum lies behind them and includes sensory pathways, cranial nerve nuclei and autonomic networks.'],
- [/midbrain/,'The midbrain lies between pons and diencephalon. Descending fibers occupy the cerebral peduncles, while the colliculi form the roof behind the aqueduct.'],
- [/pontine nuclear/,'The basal pontine nuclei receive cortical projections. Their crossing fibers enter the opposite cerebellum through the middle cerebellar peduncle.'],
- [/paracentral/,'This medial continuation of the precentral and postcentral gyri includes motor representation of the opposite lower limb anteriorly and sensory representation posteriorly.'],
- [/parietal|supraparietal/,'Parietal cortex behind the central sulcus integrates somatic sensation with spatial information. The superior lobule helps guide reaching and the operculum contains secondary somatosensory regions.'],
- [/insul/,'The insula is buried in the lateral sulcus. Its central sulcus separates short anterior from long posterior gyri. Insular networks process taste, internal body signals and salience.'],
- [/fusiform|occipital/,'The occipital cortex processes visual information. Ventral occipitotemporal areas including the fusiform gyrus contribute to recognition of objects and faces.'],
- [/temporal gyrus/,'The transverse temporal gyri contain primary auditory cortex. Surrounding superior temporal areas contribute to analysis of speech and complex sounds.'],
- [/orbital gyrus|rostral gyrus|frontomarginal/,'A fold on the inferior or anterior frontal surface. Orbitofrontal and adjacent prefrontal networks integrate sensory evidence with reward value and behavioral choice.'],
- [/cingulate/,'The cingulate region curves above the corpus callosum. Anterior networks contribute to attention and action monitoring. A parallel paracingulate gyrus varies between individuals.'],
- [/olfactory|piriform|gyrus ambiens/,'Part of the olfactory region of the forebrain. Primary olfactory projections reach piriform and neighboring medial temporal cortex without an obligatory initial thalamic relay.'],
-];
 const vascular:Notes={
  'internal carotid artery':'Ascends in the carotid sheath and enters the carotid canal in the temporal bone. It gives rise to the ophthalmic artery and ultimately divides into the anterior and middle cerebral arteries.',
  'bronchial branch of arch of aorta':'This model shows a bronchial branch from the aortic arch. Bronchial arteries deliver systemic blood to airway walls and supporting tissues. Their origins vary.',
@@ -334,44 +236,10 @@ const vascular:Notes={
  'middle rectal vein':'Drains the middle rectal region toward the internal iliac circulation, communicating with the superior rectal portal pathway.',
  'sigmoid vein':'Collects blood from the sigmoid colon into the inferior mesenteric system en route to the liver.',
 };
-const vesselRules:Rule[]=[
- [/branch of renal artery|division of renal artery|of renal artery/,'The renal artery typically divides near the hilum into anterior and posterior divisions. Segmental branches supply relatively independent kidney territories and have limited collateral connections.'],
- [/portal vein/,'The portal trunk carries venous blood toward the liver. Its right and left divisions distribute flow to segmental branches within portal tracts alongside hepatic arterial branches and bile ducts.'],
- [/hepatic vein|hepatovenous/,'A liver drainage territory or collecting channel. Blood flows from central veins through collecting tributaries to hepatic veins and then the inferior vena cava. Segment numbers here follow the source atlas.'],
- [/hepatic artery/,'This hepatic arterial subdivision conveys oxygenated blood toward a liver territory. Intrahepatic branches accompany portal veins and bile ducts in portal tracts. Branch patterns vary.'],
- [/lingular|segmental (artery|vein)|lobar artery/,'A pulmonary vascular subdivision named for a lung region. Segmental pulmonary arteries typically accompany the bronchi. Pulmonary venous channels often run between segments, receiving blood from both sides of a boundary.'],
- [/cerebellar|vermian|pontine/,'The basilar trunk gives off small branches to the pons. Superior cerebellar arteries arise near its upper end and distribute branches to the upper cerebellum, including the vermis.'],
- [/choroidal|thalamogeniculate|thalamoperforating/,'Small deep branches supply structures around the ventricular system. Posterior cerebral perforators reach the thalamus, while choroidal branches also reach the ventricular choroid plexus.'],
- [/middle cerebral|central sulcus|precentral sulcus|postcentral sulcus/,'The middle cerebral artery passes from its horizontal sphenoidal portion to the insula, then over the opercula onto the lateral cerebral surface. Deep perforators leave proximally and cortical branches follow the sulci.'],
- [/lateral occipital artery|medial occipital artery|posterior cerebral|splenial/,'The posterior cerebral artery curves around the midbrain. The posterior communicating artery separates its precommunicating and postcommunicating parts. Distal branches reach medial occipital and inferior temporal cortex.'],
- [/callosomarginal|pericallosal|frontobasal|temporal artery|parietal artery|prefrontal artery|hypothalamic branch/,'A named cerebral branch. Cortical branches travel in the subarachnoid space before smaller vessels penetrate brain tissue. The frontal, temporal and parietal territories meet at variable borders.'],
- [/intercostal|musculophrenic/,'Posterior intercostal vessels approach the rib spaces from the spine. Anterior branches approach from the internal thoracic and musculophrenic systems. They communicate along the thoracic wall.'],
- [/marginal colic|marginal artery of colon|ileocolic|ileal artery|superior mesenteric/,'The superior mesenteric artery supplies the small bowel beyond the proximal duodenum and much of the proximal colon. Colic branches form the marginal arcade along the colon and communicate with the inferior mesenteric circulation.'],
- [/gastro|pancreatic artery/,'Branches of the celiac circulation reach the stomach and pancreas. Vessels along the greater curvature form an arcade, while pancreatic branches enter the gland from the splenic and pancreaticoduodenal systems.'],
- [/gluteal/,'Gluteal veins drain the buttock into the internal iliac system. Superior vessels pass above piriformis through the greater sciatic foramen and inferior vessels pass below it.'],
- [/femoral|perforating arter|perforating vein/,'The deep femoral system supplies and drains deep thigh muscles. Perforating vessels traverse adductor magnus toward the posterior thigh and communicate with adjacent muscular territories.'],
- [/genicular|tibial recurrent/,'Part of the knee circulation. Descending vessels from the thigh communicate around the joint with popliteal branches and recurrent arteries ascending from the leg.'],
- [/plantar|foot|tarsal|calcaneal|arcuate artery/,'The dorsalis pedis continues the anterior tibial artery onto the foot. Its deep plantar branch joins the lateral plantar artery in the sole. Metatarsal and digital vessels extend toward the toes.'],
- [/thoraco-acromial|scapular|circumflex humeral/,'Vessels around the scapula and humeral neck reach the shoulder muscles. The scapular network links subclavian and axillary territories. The posterior circumflex humeral vessels travel with the axillary nerve.'],
- [/interosseous|recurrent artery|ulnar collateral|deep brachial|brachial vein/,'Collateral branches descend from the arm to connect with recurrent arteries around the elbow. Interosseous vessels continue along the forearm membrane and deep veins accompany the arteries.'],
- [/palmar|carpal|digital|dorsal venous network/,'Common digital vessels divide toward the facing sides of neighboring digits. Proper digital vessels course along individual sides. The superficial palmar arterial arch is usually predominantly ulnar and the deep arch predominantly radial.'],
- [/interventricular|coronary|ventricular branch|of ventricle|marginal vein|oblique vein of atrium/,'Interventricular vessels follow the grooves between the ventricles. Septal branches enter the muscular partition and ventricular branches spread over the free walls. Venous channels in these grooves return blood toward the coronary sinus.'],
- [/carotid artery/,'The common carotid divides in the neck. Its internal branch usually ascends without cervical branches to the carotid canal, whereas the external branch gives off vessels in the neck.'],
- [/vertebral artery/,'This subclavian branch usually enters the C6 transverse foramen, ascends through the cervical vertebrae and curves over the atlas before entering the foramen magnum.'],
- [/jugular/,'The internal jugular continues the sigmoid sinus at the jugular foramen. It descends in the carotid sheath and joins the subclavian vein to form the brachiocephalic vein.'],
- [/retromandibular|common facial vein|maxillary veins|superficial temporal veins/,'The maxillary and superficial temporal veins usually form the retromandibular vein in the parotid. Its anterior division joins facial drainage, and its posterior division contributes to the external jugular.'],
- [/labial/,'Small vessels course within the lip near orbicularis oris. Superior and inferior labial arterial branches arise from the facial artery and communicate across the midline. Venous return reaches facial channels.'],
- [/alveolar|infra-orbital|deep temporal|meningeal/,'The maxillary artery distributes branches to the deep face, teeth and dura. Its inferior alveolar branch enters the mandibular canal, while the infraorbital artery traverses the orbital floor.'],
- [/intercavernous/,'A midline venous communication between the cavernous sinuses. Anterior and posterior channels can form a ring around the pituitary gland.'],
-];
-series.arterial=vesselRules;
-series.venous=vesselRules;
 export function focusFor(name:string,system:SystemId){
  const key=name.toLowerCase().replace(/\b(left|right) /g,'').trim();
  const exact=system==='skeletal'?bone:system==='muscular'?muscle:system==='nervous'?brain:
   system==='arterial'||system==='venous'?vascular:['connective','digestive','respiratory'].includes(system)?viscera:organs;
  if(key==='marginal artery'&&name.toLowerCase()!=='left marginal artery')return;
- if(Object.hasOwn(exact,key))return {text:exact[key],shared:false};
- const rule=series[system]?.find(([pattern])=>pattern.test(key));
- if(rule)return {text:rule[1],shared:true};
+ if(Object.hasOwn(exact,key))return exact[key];
 }

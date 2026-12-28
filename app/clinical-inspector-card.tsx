@@ -46,7 +46,7 @@ export function ClinicalInspectorCard({
   try{
    const snap=readStudySnapshot();
    const card=makeFlashcard(
-    guide.definition&&!guide.shared?`Describe ${label}.`:`Explain ${guide.title.toLowerCase()} in the context of ${label}.`,
+    guide.definition?`Describe ${label}.`:`Explain ${guide.title.toLowerCase()} in the context of ${label}.`,
     [guide.definition,guide.context,guide.reference?.title??'OpenStax Anatomy and Physiology 2e, chapter '+guide.chapter].filter(Boolean).join('\n\n'),
     topic,
    );
@@ -66,7 +66,6 @@ export function ClinicalInspectorCard({
   </label>}
   <section className="clinical-block highlight" aria-label="Structure anatomy">
    <h4>{label}</h4>
-   {guide.shared&&<small>Shared anatomy of this group</small>}
    {guide.definition&&<p>{guide.definition}</p>}
    {guide.reference&&<a className="source-link" href={guide.reference.url} target="_blank" rel="noreferrer">{guide.reference.title}</a>}
    {!guide.definition&&<p>Individual description pending. {mixed?'Choose a piece above to study its anatomy.':'The lesson below covers the wider anatomy.'}</p>}
