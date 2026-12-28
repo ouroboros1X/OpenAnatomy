@@ -645,3 +645,41 @@ html[data-atlas-theme] .scene .structure-labels span{color:var(--ha-text);backgr
 .clinical-nearby-list{display:grid;gap:4px;max-height:145px;overflow:auto}
 .clinical-nearby-list button{display:flex;align-items:center;justify-content:space-between;gap:6px;padding:5px 8px;border-radius:6px;border:1px solid var(--ha-border);background:var(--ha-surface);color:var(--ha-text);font-size:.73rem;text-align:left;cursor:pointer}
 .clinical-nearby-list small{color:var(--ha-muted);font-size:.67rem;text-transform:capitalize}
+
+.lesson-size{display:none}
+@media(max-width:767px),(max-height:520px) and (max-width:980px){
+ html[data-atlas-theme] .detail-sheet:is(.glass,.is-isolated){
+  --inset:max(8px,env(safe-area-inset-bottom));
+  display:flex!important;flex-direction:column;gap:6px!important;overflow:hidden!important;
+  top:auto!important;bottom:var(--inset)!important;right:max(8px,env(safe-area-inset-right))!important;
+  width:min(440px,calc(100vw - 16px))!important;height:54dvh!important;max-height:none!important;
+  padding:10px 14px!important;border-radius:18px!important
+ }
+ .detail-sheet .detail-header{padding:0 38px 0 0;gap:3px;flex:none}
+ .detail-sheet .lesson-size{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 12px;color:var(--ha-link);font-size:14px;font-weight:600;border-radius:12px;background:var(--ha-raised);touch-action:manipulation}
+ html[data-atlas-theme] .detail-sheet .structure-title{font-size:17px!important;line-height:1.2!important;overflow-wrap:anywhere}
+ .detail-sheet .detail-scroll{min-height:0;flex:1;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;overflow-wrap:anywhere;padding:0 2px 12px}
+ .detail-sheet :is(.clinical-block p,.structure-description,.clinical-block summary){font-size:16px!important;line-height:1.55!important}
+ .detail-sheet .clinical-block h4{font-size:16px}
+ .detail-sheet :is(.source-link,.clinical-card-actions button,.clinical-block select,.primary-action,.secondary-action){min-height:44px!important;white-space:normal!important;height:auto;font-size:14px!important}
+ .detail-sheet .clinical-block select{font-size:16px!important;width:100%}
+ .detail-sheet .clinical-inspector-card{grid-template-columns:minmax(0,1fr);gap:14px}
+ .detail-sheet .clinical-card-actions{display:flex;flex-wrap:wrap}
+ .detail-sheet .detail-actions{flex:none;padding-top:4px;max-height:24dvh;overflow-y:auto;overscroll-behavior:contain}
+ html[data-atlas-theme] .detail-sheet:not(:has(.lesson-size[aria-expanded=true])) :is(.secondary-action,.bookmark-control,.eyebrow,.detail-accent,.structure-description,.context-note){display:none!important}
+ html[data-atlas-theme] .detail-sheet:has(.lesson-size[aria-expanded=true]){
+  height:calc(100dvh - var(--inset) - max(8px,env(safe-area-inset-top)))!important
+ }
+ .detail-sheet:has(.lesson-size[aria-expanded=true]) .detail-actions{max-height:100px}
+ .detail-sheet .detail-scroll{display:flex;flex-direction:column}
+ .detail-sheet .detail-scroll>*{flex:none}
+ .detail-sheet .clinical-inspector-card{order:-1}
+}
+@media(max-height:520px) and (max-width:980px){
+ html[data-atlas-theme] .detail-sheet:is(.glass,.is-isolated){width:min(48vw,440px)!important;height:calc(100dvh - 20px)!important}
+ html[data-atlas-theme] .detail-sheet:has(.lesson-size[aria-expanded=true]){width:min(680px,calc(100vw - 24px))!important}
+ .detail-sheet .detail-header{max-height:37dvh;overflow:auto}
+ .detail-sheet .detail-header .eyebrow{display:none}
+ .detail-sheet .detail-header .structure-title{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+ .detail-sheet .detail-actions{max-height:54px!important}
+}
