@@ -91,14 +91,27 @@ function lookup(name:string){
  return {...common,...row};
 }
 
+// Exact matches override imported definitions with known laterality or vessel errors.
+const corrections:Record<string,[string,string]>={
+ 'venous|left testicular vein':['The left pampiniform plexus converges into the left testicular vein. It normally empties into the left renal vein before blood reaches the inferior vena cava.','NBK470201'],
+ 'venous|right testicular vein':['The right pampiniform plexus converges into the right testicular vein. It usually enters the inferior vena cava directly, below the right renal vein.','NBK470201'],
+ 'venous|left suprarenal vein':['The left adrenal gland drains through the left suprarenal vein, which typically joins the left renal vein. It often shares a short trunk with the left inferior phrenic vein.','NBK482264'],
+ 'venous|right suprarenal vein':['The short right suprarenal vein usually empties directly into the inferior vena cava on the medial side of the right adrenal gland.','NBK482264'],
+ 'arterial|posterior communicating artery':['Connects the internal carotid artery with the posterior cerebral artery on the same side, providing a potential collateral route between the anterior and posterior circulations.','NBK538474'],
+ 'arterial|posterior cerebral artery':['Usually arises at the basilar bifurcation. Its proximal segment reaches the posterior communicating artery, and its distal branches supply the occipital and inferomedial temporal regions.','NBK538474'],
+};
 export function studyGuide(name:string,system:SystemId){
+ const key=system+'|'+name.trim().toLowerCase();
+ const correction=corrections[key]??corrections[key.replace(/\|(left|right) /,'|')];
+ const review=correction?'Source checked · clinical review pending':'Unverified · clinical review pending';
+
  const note=structureNote(name);
  const row=lookup(name);
  const [chapter,title,context]=lessonFor(name,system);
  const focus=focusFor(name,system);
  const lesson=individualNote(name,system);
- const definition=note?.text??focus??lesson?.text??row.term?.[1];
- const reference=note??(focus?undefined:lesson??(row.term?{
+ const definition=correction?.[0]??note?.text??focus??lesson?.text??row.term?.[1];
+ const reference=correction?{title:"NCBI Bookshelf · "+correction[1],url:"https://www.ncbi.nlm.nih.gov/books/"+correction[1]+"/"}:note??(focus?undefined:lesson??(row.term?{
   title:'Uberon · '+row.term[0],
   url:'https://purl.obolibrary.org/obo/'+row.term[0].replace(':','_')
  }:undefined));
@@ -111,7 +124,7 @@ export function studyGuide(name:string,system:SystemId){
  // Only use a parent named explicitly by the label. No spatial inference.
  const parent=name.split(/\bof (?:the )?/i).slice(1).join('of ').trim();
  const related=!definition&&parent?lookup(parent).term:undefined;
- return {name,definition,reference,readings,chapter,title,context,
+ return {name,review,definition,reference,readings,chapter,title,context,
   related:related?{name:parent,text:related[1],url:'https://purl.obolibrary.org/obo/'+related[0].replace(':','_')}:undefined,
   url:'https://openstax.org/books/anatomy-and-physiology-2e/pages/'+chapter+'-chapter-review'};
 }

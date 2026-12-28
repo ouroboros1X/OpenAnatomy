@@ -32,6 +32,7 @@ for(const id of ['male','female-study','female']){
   const g=studyGuide(p.name,p.system);
   assert.ok(g.definition?.length>=38,p.name);
   assert.doesNotMatch(g.definition,/branching_part_of|UBERON:|FMA:/);
+  assert.match(g.review,/^(Unverified|Source checked) · clinical review pending$/);
   assert.ok(g.context.length>80,p.name);
   assert.match(g.url,/^https:\/\/openstax\.org\//);
   if(g.reference)assert.equal(new URL(g.reference.url).protocol,'https:');
@@ -54,3 +55,12 @@ assert.match(studyGuide('Left marginal artery','arterial').definition,/circumfle
 assert.match(studyGuide('Left uterine artery','arterial').name,/artery/);
 assert.doesNotMatch(studyGuide('Left uterine artery','arterial').definition,/follicle/);
 assert.equal(studyGuide('Unknown structure','nervous').definition,undefined);
+
+assert.match(studyGuide('Left testicular vein','venous').definition,/left renal vein/);
+assert.match(studyGuide('Right testicular vein','venous').definition,/inferior vena cava directly/);
+assert.match(studyGuide('Left suprarenal vein','venous').definition,/left renal vein/);
+assert.equal(studyGuide('Gallbladder','digestive').chapter,23);
+assert.equal(studyGuide('Ileocecal valve','digestive').chapter,23);
+assert.equal(studyGuide('Left adrenal gland','endocrine').chapter,17);
+assert.equal(studyGuide('Pulmonary valve','cardiac').chapter,19);
+assert.equal(studyGuide('Flexor retinaculum of wrist','connective').chapter,4);

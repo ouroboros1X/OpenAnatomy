@@ -47,7 +47,7 @@ export function ClinicalInspectorCard({
    const snap=readStudySnapshot();
    const card=makeFlashcard(
     guide.definition?`Describe ${label}.`:`Explain ${guide.title.toLowerCase()} in the context of ${label}.`,
-    [guide.definition,guide.context,guide.reference?.title??'OpenStax Anatomy and Physiology 2e, chapter '+guide.chapter].filter(Boolean).join('\n\n'),
+    [guide.review,guide.definition,guide.context,guide.reference?.title??'OpenStax Anatomy and Physiology 2e, chapter '+guide.chapter].filter(Boolean).join('\n\n'),
     topic,
    );
    saveStudy({...snap.state,flashcards:[card,...snap.state.flashcards]},snap.raw);
@@ -66,6 +66,7 @@ export function ClinicalInspectorCard({
   </label>}
   <section className="clinical-block highlight" aria-label="Structure anatomy">
    <h4>{label}</h4>
+   <small>{guide.review}</small>
    {guide.definition&&<p>{guide.definition}</p>}
    {guide.reference&&<a className="source-link" href={guide.reference.url} target="_blank" rel="noreferrer">{guide.reference.title}</a>}
    {!guide.definition&&<p>Individual description pending. {mixed?'Choose a piece above to study its anatomy.':'The lesson below covers the wider anatomy.'}</p>}
@@ -85,7 +86,7 @@ export function ClinicalInspectorCard({
    {guide.readings.map(text=><p key={text}>{text}</p>)}
   </div>}
   {!mixed&&brief.hasEntry&&<details className="clinical-block">
-   <summary>Clinical context · {brief.tissueLabel}</summary>
+   <summary>Clinical context · unverified</summary>
    <p>{brief.landmarks}</p><p>{brief.clinicalSignificance}</p>
    <p>{brief.plainSummary}</p><p>{brief.studentPearl}</p>
   </details>}
