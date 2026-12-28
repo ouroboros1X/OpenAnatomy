@@ -76,8 +76,8 @@ export function OfflinePanel({close}:{close:()=>void}) {
   <div className="offline-panel">
    <section aria-label="App availability">
     <h3>App availability</h3>
-    <p>{platform.desktop?'Linux desktop app with bundled anatomy.':platform.controlled?(platform.standalone?'Installed web app. ':'')+'Offline app files ready.':'Offline app files are preparing or unavailable on this platform.'}</p>
-    <p>Lessons, practice, notes, and flashcards come with the app. {platform.desktop?'Both anatomy models are included.':'Download anatomy below for offline 3D.'} External medical references need a connection.</p>
+    <p>{platform.desktop?'Installed app with bundled anatomy.':platform.controlled?(platform.standalone?'Installed web app. ':'')+'Offline app files ready.':'Offline app files are preparing or unavailable on this platform.'}</p>
+    <p>Lessons, practice, notes, and flashcards come with the app. {platform.desktop?'All anatomy models are included.':'Download anatomy below for offline 3D.'} External medical references need a connection.</p>
     {platform.failure&&<p role="alert">Offline setup failed. Reload while connected to try again.</p>}
     {!platform.desktop&&!platform.supported&&<p>This browser does not expose all required download features.</p>}
     <div className="offline-actions">

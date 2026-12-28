@@ -4,7 +4,7 @@ interface InstallPrompt extends Event {
 let installPrompt: InstallPrompt | undefined;
 let registration: ServiceWorkerRegistration | undefined;
 let registrationFailure = '';
-const isDesktop = () => document.querySelector('meta[name="human-atlas-desktop"]')?.getAttribute('content')==='linux';
+const isDesktop = () => document.querySelector('meta[name="human-atlas-desktop"]')?.getAttribute('content')==='linux' || location.hostname==='appassets.androidplatform.net';
 const changed = () => window.dispatchEvent(new Event('atlas-offline-change'));
 export function startOfflinePlatform() {
  if (!import.meta.env.PROD || isDesktop() || !isSecureContext || !('serviceWorker' in navigator)) return;
