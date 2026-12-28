@@ -1,0 +1,115 @@
+system,id,label,vertices,index_components,nearest_other_mesh_in_layer,vertex_gap_mm,source_bidirectional_max_vertex_mm
+arterial,VH_F_left_uterine_artery,Left uterine artery,700,1,VH_F_right_uterine_artery,25.131,0.0
+arterial,VH_F_right_uterine_artery,Right uterine artery,706,1,VH_F_left_uterine_artery,25.131,0.0
+arterial,VH_F_long_posterior_ciliary_artery_L,Left long posterior ciliary artery,58043,14736,VH_F_central_retinal_artery_L,0.017,0.0
+arterial,VH_F_opthalmic_artery_L,ophthalmic artery,36854,9206,VH_F_central_retinal_artery_L,0.002,0.0
+arterial,VH_F_central_retinal_artery_L,Left central retinal artery,8702,2174,VH_F_opthalmic_artery_L,0.002,0.0
+arterial,VH_F_long_posterior_ciliary_artery_R,Right long posterior ciliary artery,58043,14736,VH_F_central_retinal_artery_R,0.01,0.0
+arterial,VH_F_opthalmic_artery_R,ophthalmic artery,36854,9206,VH_F_central_retinal_artery_R,0.02,0.0
+arterial,VH_F_central_retinal_artery_R,Right central retinal artery,8702,2174,VH_F_long_posterior_ciliary_artery_R,0.01,0.0
+arterial,VH_F_right_renal_artery,right renal artery,1608,1,VH_F_descending_aorta_b,0.0,0.0001
+arterial,VH_F_left_renal_artery,left renal artery,2884,1,VH_F_descending_aorta_b,0.0,0.0001
+arterial,VH_F_left_colic_artery,Left colic artery,653,1,VH_F_inferior_mesenteric_artery,0.0,0.0
+arterial,VH_F_right_colic_artery,Right colic artery,846,1,VH_F_superior_mesenteric_artery,0.0,0.0001
+arterial,VH_F_ileocolic_artery,ileocolic artery,765,1,VH_F_superior_mesenteric_artery,0.0,0.0
+arterial,VH_F_middle_colic_artery,middle colic artery,731,1,VH_F_superior_mesenteric_artery,0.0,0.0001
+arterial,VH_F_celiac_trunk,Celiac trunk,228,1,VH_F_descending_aorta_b,0.0,0.0
+arterial,VH_F_superior_rectal_artery,superior rectal artery,1051,1,VH_F_inferior_mesenteric_artery,0.0,0.0
+arterial,VH_F_superior_mesenteric_artery,superior mesenteric artery,1477,1,VH_F_right_colic_artery,0.0,0.0001
+arterial,VH_F_inferior_mesenteric_artery,inferior mesenteric artery,1137,1,VH_F_left_colic_artery,0.0,0.0001
+arterial,VH_F_marginal_artery_of_Drummond,marginal colic artery,3880,2,VH_F_middle_colic_artery,0.0,0.0001
+arterial,VH_F_sigmoid_artery_c,sigmoid artery,331,1,VH_F_inferior_mesenteric_artery,0.0,0.0
+arterial,VH_F_sigmoid_artery_b,sigmoid artery,268,1,VH_F_inferior_mesenteric_artery,0.0,0.0
+arterial,VH_F_sigmoid_artery_a,sigmoid artery,405,1,VH_F_inferior_mesenteric_artery,0.0,0.0
+arterial,VH_F_splenic_artery,splenic artery,2960,1,VH_F_celiac_trunk,0.0,0.0
+arterial,VH_F_cystic_artery,cystic artery,725,1,VH_F_right_hepatic_artery,0.0,0.0
+arterial,VH_F_middle_hepatic_artery_branch_of_left_hepatic_artery,Middle hepatic artery (branch of left hepatic artery),253,1,VH_F_left_hepatic_artery,0.0,0.0
+arterial,VH_F_proper_hepatic_artery,Hepatic artery proper,338,1,VH_F_right_hepatic_artery,0.0,0.0
+arterial,VH_F_right_hepatic_artery,Right hepatic artery,355,1,VH_F_cystic_artery,0.0,0.0
+arterial,VH_F_common_hepatic_artery,common hepatic artery,323,1,VH_F_proper_hepatic_artery,0.0,0.0
+arterial,VH_F_posterior_segmental_right_hepatic_artery,Posterior segmental branch of right hepatic artery,408,1,VH_F_right_hepatic_artery,0.0,0.0
+arterial,VH_F_anterior_segmental_right_hepatic_artery,Anterior segmental branch of right hepatic artery,160,1,VH_F_right_hepatic_artery,0.0,0.0
+arterial,VH_F_left_hepatic_artery,Left hepatic artery,666,1,VH_F_middle_hepatic_artery_branch_of_left_hepatic_artery,0.0,0.0
+arterial,VH_F_left_anterior_descending_artery,Left anterior descending artery (anterior interventricular branch of left coronary artery),1633,1,VH_F_diagonal_branch_of_left_anterior_descending_artery,0.0,0.0
+arterial,VH_F_left_circumflex_artery,circumflex branch of left coronary artery,760,1,VH_F_left_coronary_artery,0.0,0.0
+arterial,VH_F_diagonal_branch_of_left_anterior_descending_artery,Diagonal branch of anterior descending branch of left coronary artery,598,1,VH_F_left_anterior_descending_artery,0.0,0.0
+arterial,VH_F_left_coronary_artery,left coronary artery,335,1,VH_F_left_anterior_descending_artery,0.0,0.0
+arterial,VH_F_left_marginal_branch,Left marginal artery,551,1,VH_F_left_circumflex_artery,0.0,0.0
+arterial,VH_F_left_posterior_descending_branch_of_circumflex_branch_of_left_coronary_artery,left posterior descending branch of circumflex branch of left coronary artery,1235,1,VH_F_right_coronary_artery,0.0,0.0
+arterial,VH_F_posterior_left_ventricular_branch,Posterior ventricular branch of circumflex coronary artery,819,1,VH_F_right_coronary_artery,0.0,0.0
+arterial,VH_F_right_coronary_artery,right coronary artery,2751,1,VH_F_left_posterior_descending_branch_of_circumflex_branch_of_left_coronary_artery,0.0,0.0
+arterial,VH_F_right_marginal_artery,marginal branch of right coronary artery,828,1,VH_F_right_coronary_artery,0.0,0.0
+arterial,VH_F_pulmonary_artery_L,left pulmonary artery,1500,1,VH_F_pulmonary_trunk,0.0,0.0
+arterial,VH_F_pulmonary_trunk,pulmonary trunk,1259,2,VH_F_pulmonary_artery_L,0.0,0.0
+arterial,VH_F_pulmonary_artery_R,right pulmonary artery,1554,1,VH_F_pulmonary_trunk,0.0,0.0
+arterial,VH_F_aortic_arch,arch of aorta,3210,2,VH_F_ascending_aorta,0.0,0.0
+arterial,VH_F_ascending_aorta,ascending aorta,2764,2,VH_F_aortic_arch,0.0,0.0
+arterial,VH_F_descending_aorta_a,descending aorta,3040,1,VH_F_aortic_arch,0.0,0.0
+arterial,VH_F_descending_aorta_b,descending aorta,4051,1,VH_F_celiac_trunk,0.0,0.0001
+arterial,VH_F_left_common_carotid_artery_a,left common carotid artery plus branches,360,1,VH_F_left_common_carotid_artery_b,0.0,0.0
+arterial,VH_F_left_common_carotid_artery_b,left common carotid artery plus branches,1338,1,VH_F_left_common_carotid_artery_a,0.0,0.0
+arterial,VH_F_left_subclavian_artery_a,left subclavian artery,676,2,VH_F_aortic_arch,0.0,0.0
+arterial,VH_F_left_subclavian_artery_b,left subclavian artery,1377,1,VH_F_left_subclavian_artery_a,0.0,0.0
+arterial,VH_F_brachiocephalic_artery_b,brachiocephalic artery,1697,1,VH_F_brachiocephalic_artery_a,0.0,0.0
+arterial,VH_F_brachiocephalic_artery_a,brachiocephalic artery,383,2,VH_F_brachiocephalic_artery_b,0.0,0.0
+venous,VH_F_left_uterine_vein,Left uterine vein,1247,1,VH_F_middle_rectal_vein_L,2.489,0.0
+venous,VH_F_right_uterine_vein,Right uterine vein,1175,1,VH_F_internal_pudendal_vein_R,9.544,0.0
+venous,VH_F_ophthalmic_vein_L,ophthalmic vein,3256,814,VH_F_inferior_ophthalmic_vein_L,0.001,0.0
+venous,VH_F_superior_ophthalmic_vein_L,Left superior ophthalmic vein,26157,6537,VH_F_central_retinal_vein_L,0.05,0.0
+venous,VH_F_inferior_ophthalmic_vein_L,Left inferior ophthalmic vein,16762,4186,VH_F_ophthalmic_vein_L,0.001,0.0
+venous,VH_F_central_retinal_vein_L,Left central retinal vein,4156,1039,VH_F_superior_ophthalmic_vein_L,0.05,0.0
+venous,VH_F_ophthalmic_vein_R,ophthalmic vein,3256,814,VH_F_superior_ophthalmic_vein_R,0.023,0.0
+venous,VH_F_superior_ophthalmic_vein_R,Right superior ophthalmic vein,26157,6537,VH_F_ophthalmic_vein_R,0.023,0.0
+venous,VH_F_inferior_ophthalmic_vein_R,Right inferior ophthalmic vein,16762,4186,VH_F_ophthalmic_vein_R,0.036,0.0
+venous,VH_F_central_retinal_vein_R,Right central retinal vein,4156,1039,VH_F_superior_ophthalmic_vein_R,0.035,0.0
+venous,VH_F_left_renal_vein,left renal vein,1533,4,VH_F_inferior_vena_cava_b,0.021,0.0001
+venous,VH_F_right_renal_vein,right renal vein,593,2,VH_F_inferior_vena_cava_b,0.019,0.0
+venous,VH_F_superior_mesenteric_vein,superior mesenteric vein,2106,1,VH_F_right_colic_vein,0.0,0.0001
+venous,VH_F_superior_rectal_vein,Superior rectal vein,1807,1,VH_F_inferior_mesenteric_vein,0.0,0.0
+venous,VH_F_left_common_iliac_vein,Left common iliac vein,1007,1,VH_F_internal_iliac_vein_L,0.0,0.0
+venous,VH_F_right_common_iliac_vein,Right common iliac vein,728,1,VH_F_internal_iliac_vein_R,0.0,0.0
+venous,VH_F_left_colic_vein,Left colic vein,817,1,VH_F_inferior_mesenteric_vein,0.012,0.0
+venous,VH_F_right_colic_vein,Right colic vein,1000,1,VH_F_superior_mesenteric_vein,0.0,0.0001
+venous,VH_F_ileocolic_vein,ileocolic vein,960,1,VH_F_superior_mesenteric_vein,0.0,0.0
+venous,VH_F_middle_colic_vein,middle colic vein,1282,1,VH_F_superior_mesenteric_vein,0.0,0.0001
+venous,VH_F_inferior_rectal_vein_L,Inferior rectal vein,849,1,VH_F_internal_pudendal_vein_L,0.0,0.0
+venous,VH_F_inferior_rectal_vein_R,Inferior rectal vein,845,1,VH_F_internal_pudendal_vein_R,0.0,0.0
+venous,VH_F_internal_iliac_vein_L,internal iliac vein,314,1,VH_F_left_common_iliac_vein,0.0,0.0
+venous,VH_F_internal_iliac_vein_R,internal iliac vein,446,1,VH_F_right_common_iliac_vein,0.0,0.0
+venous,VH_F_internal_pudendal_vein_L,internal pudendal vein,720,1,VH_F_inferior_rectal_vein_L,0.0,0.0
+venous,VH_F_internal_pudendal_vein_R,internal pudendal vein,800,1,VH_F_inferior_rectal_vein_R,0.0,0.0
+venous,VH_F_middle_rectal_vein_L,Left middle rectal vein,528,1,VH_F_internal_iliac_vein_L,0.0,0.0
+venous,VH_F_middle_rectal_vein_R,Right middle rectal vein,510,1,VH_F_internal_iliac_vein_R,0.0,0.0
+venous,VH_F_sigmoid_vein_a,sigmoid vein,216,1,VH_F_inferior_mesenteric_vein,0.0,0.0
+venous,VH_F_sigmoid_vein_c,sigmoid vein,363,1,VH_F_inferior_mesenteric_vein,0.0,0.0
+venous,VH_F_median_sacral_vein,median sacral vein,928,1,VH_F_left_common_iliac_vein,0.0,0.0
+venous,VH_F_sigmoid_vein_b,sigmoid vein,879,1,VH_F_inferior_mesenteric_vein,0.0,0.0
+venous,VH_F_inferior_pancreaticoduodenal_vein,Inferior pancreaticoduodenal vein,946,1,VH_F_middle_colic_vein,0.0,0.0001
+venous,VH_F_inferior_mesenteric_vein,Inferior mesenteric vein,3524,1,VH_F_superior_rectal_vein,0.0,0.0001
+venous,VH_F_splenic_vein,splenic vein,4703,2,VH_F_superior_mesenteric_vein,0.0,0.0
+venous,VH_F_cystic_vein,cystic vein,1630,1,VH_F_right_branch_of_portal_vein,0.0,0.0
+venous,VH_F_hepatic_portal_vein,hepatic portal vein,1165,1,VH_F_superior_mesenteric_vein,0.0,0.0
+venous,VH_F_middle_hepatic_vein,Middle hepatic vein,433,1,VH_F_left_hepatic_vein,0.0,0.0
+venous,VH_F_left_hepatic_vein,Left hepatic vein,346,1,VH_F_middle_hepatic_vein,0.0,0.0
+venous,VH_F_right_hepatic_vein,Right hepatic vein,540,1,VH_F_inferior_vena_cava_a,0.51,0.0
+venous,VH_F_right_branch_of_portal_vein,Right branch of portal vein,940,1,VH_F_cystic_vein,0.0,0.0
+venous,VH_F_left_branch_of_portal_vein,Left branch of portal vein,832,1,VH_F_right_branch_of_portal_vein,0.0,0.0
+venous,VH_F_pulmonary_vein_L_sup,left superior pulmonary vein,1090,1,VH_F_pulmonary_vein_L_inf,3.602,0.0
+venous,VH_F_pulmonary_vein_R_inf,left inferior pulmonary vein,822,1,VH_F_pulmonary_vein_R_sup,3.116,0.0
+venous,VH_F_pulmonary_vein_R_sup,right superior pulmonary vein,1128,1,VH_F_superior_vena_cava,1.884,0.0
+venous,VH_F_pulmonary_vein_L_inf,right inferior pulmonary vein,965,1,VH_F_pulmonary_vein_L_sup,3.602,0.0
+venous,VH_F_coronary_sinus,coronary sinus,3099,2,VH_F_great_cardiac_vein,0.0,0.0
+venous,VH_F_great_cardiac_vein,great vein of heart,3445,1,VH_F_coronary_sinus,0.0,0.0
+venous,VH_F_middle_cardiac_vein,middle cardiac vein,1819,1,VH_F_coronary_sinus,0.0,0.0
+venous,VH_F_oblique_vein_of_left_atrium,Oblique vein of left atrium,484,1,VH_F_coronary_sinus,0.0,0.0
+venous,VH_F_left_marginal_vein,left marginal vein,1689,1,VH_F_coronary_sinus,0.0,0.0
+venous,VH_F_posterior_vein_of_left_ventricle,Posterior vein of left ventricle,2052,1,VH_F_coronary_sinus,0.0,0.0
+venous,VH_F_anterior_cardiac_vein,Anterior cardiac vein,1696,2,VH_F_small_cardiac_vein,25.762,0.0
+venous,VH_F_small_cardiac_vein,small cardiac vein,2411,1,VH_F_coronary_sinus,0.0,0.0
+venous,VH_F_superior_vena_cava,superior vena cava,2036,1,VH_F_pulmonary_vein_R_sup,1.884,0.0
+venous,VH_F_inferior_vena_cava_a,inferior vena cava,1838,1,VH_F_inferior_vena_cava_b,0.0,0.0
+venous,VH_F_inferior_vena_cava_b,inferior vena cava,5534,2,VH_F_left_common_iliac_vein,0.0,0.0001
+pregnancy,VH_F_placenta_vessels,Placental vessels,37797,4,VH_F_umbilical_vein,0.057,0.0001
+pregnancy,VH_F_umbilical_artery_1,umbilical artery,5348,5,VH_F_umbilical_artery_2,0.029,0.0
+pregnancy,VH_F_umbilical_artery_2,umbilical artery,6212,1,VH_F_umbilical_artery_1,0.029,0.0
+pregnancy,VH_F_umbilical_vein,umbilical vein,5082,1,VH_F_umbilical_artery_1,0.042,0.0

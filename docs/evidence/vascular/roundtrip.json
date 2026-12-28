@@ -1,0 +1,370 @@
+{
+  "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 2050/PCIe/SSE2, OpenGL ES 3.2)",
+  "url": "http://127.0.0.1:42011/",
+  "zoom": [],
+  "isolation": [
+    {
+      "names": [
+        "Left femur"
+      ],
+      "startingViewDirection": [
+        0.16075358118637437,
+        -0.30477890986324874,
+        -0.9387588094065086
+      ],
+      "selectedCount": 16,
+      "renderedVisibleCount": 16,
+      "preIsolationVisibleCount": 91,
+      "cameraRotationDegrees": 0.0458,
+      "screenBounds": {
+        "center": {
+          "x": 668.6036456968751,
+          "y": 478.7824352901372,
+          "z": 0.9983635559557194
+        },
+        "minX": 603.8214467962924,
+        "maxX": 736.1785558588767,
+        "minY": 224.77055654731646,
+        "maxY": 722.5419476583284,
+        "depthValid": true
+      },
+      "canvas": {
+        "x": 0,
+        "y": 46,
+        "width": 1440,
+        "height": 854
+      },
+      "overlappingPanels": [],
+      "projectedCenterToPrincipalPixels": 0,
+      "freeRectangle": {
+        "available": {
+          "x": 254,
+          "y": 148,
+          "width": 832,
+          "height": 651.3125,
+          "center": {
+            "x": 670,
+            "y": 473.65625
+          }
+        },
+        "projectedBoxCenterToFreeCenterPixels": 0,
+        "maximumOccupancy": 0.7643
+      },
+      "centerToForwardRayWorld": 0,
+      "geometryTranslationDelta": 0,
+      "insideCanvas": true,
+      "isolatedOnly": true,
+      "orbitAngleDegrees": 20.6292,
+      "orbitCenterDriftPixels": 0,
+      "restoration": {
+        "viewMaxDelta": 0.0007,
+        "projectionMaxDelta": 0,
+        "restoredVisibleCount": 91,
+        "visibilityRestored": true
+      },
+      "pass": true
+    },
+    {
+      "names": [
+        "Superior rectal vein"
+      ],
+      "startingViewDirection": [
+        0.5286015910834431,
+        -0.5331868572337182,
+        -0.6605241351966504
+      ],
+      "selectedCount": 1,
+      "renderedVisibleCount": 1,
+      "preIsolationVisibleCount": 92,
+      "cameraRotationDegrees": 0.05,
+      "screenBounds": {
+        "center": {
+          "x": 652.5825728223516,
+          "y": 449.0859241333393,
+          "z": 0.9890029671178713
+        },
+        "minX": 430.57928023369936,
+        "maxX": 909.4207538275431,
+        "minY": 244.21413024021217,
+        "maxY": 703.0977932079303,
+        "depthValid": true
+      },
+      "canvas": {
+        "x": 0,
+        "y": 46,
+        "width": 1440,
+        "height": 854
+      },
+      "overlappingPanels": [],
+      "projectedCenterToPrincipalPixels": 0.0004,
+      "freeRectangle": {
+        "available": {
+          "x": 254,
+          "y": 148,
+          "width": 832,
+          "height": 651.3125,
+          "center": {
+            "x": 670,
+            "y": 473.65625
+          }
+        },
+        "projectedBoxCenterToFreeCenterPixels": 0.0003,
+        "maximumOccupancy": 0.7046
+      },
+      "centerToForwardRayWorld": 0,
+      "geometryTranslationDelta": 0,
+      "insideCanvas": true,
+      "isolatedOnly": true,
+      "orbitAngleDegrees": 18.4177,
+      "orbitCenterDriftPixels": 0.0006,
+      "restoration": {
+        "viewMaxDelta": 0.0007,
+        "projectionMaxDelta": 0,
+        "restoredVisibleCount": 92,
+        "visibilityRestored": true
+      },
+      "pass": true
+    },
+    {
+      "names": [
+        "Inferior mesenteric vein"
+      ],
+      "startingViewDirection": [
+        0.6341919517428581,
+        -0.7277887709712961,
+        -0.2610058872758904
+      ],
+      "selectedCount": 1,
+      "renderedVisibleCount": 1,
+      "preIsolationVisibleCount": 92,
+      "cameraRotationDegrees": 0.0432,
+      "screenBounds": {
+        "center": {
+          "x": 671.5788348844121,
+          "y": 495.9681119612508,
+          "z": 0.9953081033081316
+        },
+        "minX": 585.4815418100826,
+        "maxX": 754.5184483489663,
+        "minY": 241.95623555174637,
+        "maxY": 705.3561332444704,
+        "depthValid": true
+      },
+      "canvas": {
+        "x": 0,
+        "y": 46,
+        "width": 1440,
+        "height": 854
+      },
+      "overlappingPanels": [],
+      "projectedCenterToPrincipalPixels": 0.0001,
+      "freeRectangle": {
+        "available": {
+          "x": 254,
+          "y": 148,
+          "width": 832,
+          "height": 651.3125,
+          "center": {
+            "x": 670,
+            "y": 473.65625
+          }
+        },
+        "projectedBoxCenterToFreeCenterPixels": 0.0001,
+        "maximumOccupancy": 0.7115
+      },
+      "centerToForwardRayWorld": 0,
+      "geometryTranslationDelta": 0,
+      "insideCanvas": true,
+      "isolatedOnly": true,
+      "orbitAngleDegrees": 15.5632,
+      "orbitCenterDriftPixels": 0,
+      "restoration": {
+        "viewMaxDelta": 0.0008,
+        "projectionMaxDelta": 0,
+        "restoredVisibleCount": 92,
+        "visibilityRestored": true
+      },
+      "pass": true
+    },
+    {
+      "names": [
+        "Left anterior descending artery (anterior interventricular branch of left coronary artery)"
+      ],
+      "startingViewDirection": [
+        0.47884883003234074,
+        -0.876152304562884,
+        0.055325737101331686
+      ],
+      "selectedCount": 1,
+      "renderedVisibleCount": 1,
+      "preIsolationVisibleCount": 92,
+      "cameraRotationDegrees": 0.0353,
+      "screenBounds": {
+        "center": {
+          "x": 662.1291314608061,
+          "y": 488.86012710578876,
+          "z": 0.9927960643226069
+        },
+        "minX": 527.3078163352758,
+        "maxX": 812.6921826671519,
+        "minY": 234.84819263377437,
+        "maxY": 712.4640819163305,
+        "depthValid": true
+      },
+      "canvas": {
+        "x": 0,
+        "y": 46,
+        "width": 1440,
+        "height": 854
+      },
+      "overlappingPanels": [],
+      "projectedCenterToPrincipalPixels": 0.0001,
+      "freeRectangle": {
+        "available": {
+          "x": 254,
+          "y": 148,
+          "width": 832,
+          "height": 651.3125,
+          "center": {
+            "x": 670,
+            "y": 473.65625
+          }
+        },
+        "projectedBoxCenterToFreeCenterPixels": 0.0001,
+        "maximumOccupancy": 0.7333
+      },
+      "centerToForwardRayWorld": 0,
+      "geometryTranslationDelta": 0,
+      "insideCanvas": true,
+      "isolatedOnly": true,
+      "orbitAngleDegrees": 12.5203,
+      "orbitCenterDriftPixels": 0,
+      "restoration": {
+        "viewMaxDelta": 0.0009,
+        "projectionMaxDelta": 0,
+        "restoredVisibleCount": 92,
+        "visibilityRestored": true
+      },
+      "pass": true
+    },
+    {
+      "names": [
+        "left pulmonary artery"
+      ],
+      "startingViewDirection": [
+        0.20148072958880434,
+        -0.9688514981542007,
+        0.1439871179263065
+      ],
+      "selectedCount": 1,
+      "renderedVisibleCount": 1,
+      "preIsolationVisibleCount": 92,
+      "cameraRotationDegrees": 0.0284,
+      "screenBounds": {
+        "center": {
+          "x": 668.4315574473242,
+          "y": 477.6355286401392,
+          "z": 0.9889919839749537
+        },
+        "minX": 416.4933390770401,
+        "maxX": 923.5066696190479,
+        "minY": 223.62362842257858,
+        "maxY": 723.6888101336496,
+        "depthValid": true
+      },
+      "canvas": {
+        "x": 0,
+        "y": 46,
+        "width": 1440,
+        "height": 854
+      },
+      "overlappingPanels": [],
+      "projectedCenterToPrincipalPixels": 0.0001,
+      "freeRectangle": {
+        "available": {
+          "x": 254,
+          "y": 148,
+          "width": 832,
+          "height": 651.3125,
+          "center": {
+            "x": 670,
+            "y": 473.65625
+          }
+        },
+        "projectedBoxCenterToFreeCenterPixels": 0,
+        "maximumOccupancy": 0.7678
+      },
+      "centerToForwardRayWorld": 0,
+      "geometryTranslationDelta": 0,
+      "insideCanvas": true,
+      "isolatedOnly": true,
+      "orbitAngleDegrees": 10.1957,
+      "orbitCenterDriftPixels": 0,
+      "restoration": {
+        "viewMaxDelta": 0.0008,
+        "projectionMaxDelta": 0,
+        "restoredVisibleCount": 92,
+        "visibilityRestored": true
+      },
+      "pass": true
+    }
+  ],
+  "regressions": [
+    {
+      "name": "idle render on demand",
+      "intervalMs": 240,
+      "draws": 0
+    },
+    {
+      "name": "model switch",
+      "roundTrip": true
+    }
+  ],
+  "initial": {
+    "canvas": {
+      "x": 0,
+      "y": 46,
+      "width": 1440,
+      "height": 854
+    },
+    "projection": [
+      1.939797282218933,
+      0,
+      0,
+      0,
+      0,
+      3.270852565765381,
+      0,
+      0,
+      0,
+      0,
+      -1.0000200271606445,
+      -1,
+      0,
+      0,
+      -0.002000019885599613,
+      0
+    ],
+    "view": [
+      0.9438583850860596,
+      -0.018678313121199608,
+      0.32982194423675537,
+      0,
+      0,
+      0.9984002709388733,
+      0.05654090642929077,
+      0,
+      -0.33035042881965637,
+      -0.053366608917713165,
+      0.9423484802246094,
+      0,
+      -5.065392549852277e-16,
+      -0.6789122223854065,
+      -4.038447856903076,
+      1
+    ],
+    "draws": 68
+  },
+  "exceptions": [],
+  "failures": []
+}

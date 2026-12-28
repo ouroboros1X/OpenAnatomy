@@ -7,8 +7,13 @@ import {validatePersonalBackup,restorePersonalBackup,encodePersonalBackup,decode
 
 const plan=validateOfflinePlan(JSON.parse(await readFile('dist/offline-packages.json')));
 assert.deepEqual(resolvePackages(plan,'male-reference').map(pkg=>pkg.id),['male-skeleton','male-reference']);
-assert.equal(packageFiles(plan,'male-reference').length,46);
-assert.equal(packageFiles(plan,'female-reference').length,33);
+const catalog=JSON.parse(await readFile('dist/atlas-assets/catalog.json'));
+for(const id of ['male','female']){
+ const model=catalog.models.find(m=>m.id===id);
+ const atlas=JSON.parse(await readFile('dist'+model.manifest));
+ assert.ok(atlas.chunks.length>0);
+ assert.deepEqual(packageFiles(plan,id+'-reference').map(f=>f.path).sort(),atlas.chunks.map(c=>c.gzip).sort());
+}
 const cycle=structuredClone(plan);
 cycle.packages.find(pkg=>pkg.id==='male-skeleton').dependencies=['male-reference'];
 assert.throws(()=>validateOfflinePlan(cycle),/Circular/);

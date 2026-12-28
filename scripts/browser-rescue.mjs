@@ -185,7 +185,7 @@ export async function checkRescue(client,waitFor,profile){
   await check(`!!document.querySelector('.atlas-empty-viewport')`);
   await button('Show available systems');
   await button('Skeleton');
-  await check(`document.querySelector('.panel-foot').textContent.includes('296 pieces visible')`);
+  await check(`document.querySelector('.panel-foot').textContent.includes('269 pieces visible')`);
   await check(`!document.querySelector('.loading')`);
  });
  await scenario('contextAndHover',async()=>{

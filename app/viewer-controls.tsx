@@ -85,6 +85,7 @@ export function ViewerControls({initialSection,state,appearance,systemOptions,hi
      <button type="button" onClick={()=>setAppearance({opacity:.28,ghost:false})}>X-ray opacity</button>
      <button type="button" aria-pressed={!!appearance.ghost} onClick={()=>setAppearance({ghost:!appearance.ghost,opacity:1})}>Ghost surroundings</button>
      <button type="button" aria-pressed={!!appearance.colorCoded} onClick={()=>setAppearance({colorCoded:!appearance.colorCoded})}>Color-coded bones &amp; regions</button>
+     <small>{appearance.colorCoded?'Vessel key · Red arteries, blue veins. Colors indicate vessel type.':'Vessel tint · Lighter red for oxygen-rich blood, darker red for oxygen-poor blood. Illustrative only.'}</small>
      <button type="button" disabled={!state.selected.length}
       onClick={()=>setAppearance({colors:{...appearance.colors,...Object.fromEntries(state.selected.map(id=>[id,appearance.color]))}})}>Color selected structures</button>
      <button type="button" onClick={()=>setAppearance({opacity:1,color:initialAppearance.color,colors:{},colorCoded:false,ghost:false,groupOpacity:undefined,partOpacity:{},systemOpacity:{},opaqueSelection:false})}>Reset materials</button>

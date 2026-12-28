@@ -191,6 +191,20 @@ const ENTRIES:Entry[] = [
 export function clinicalBriefFor(name:string,system:SystemId):ClinicalBrief {
  const tissueLabel=TISSUE_LABELS[classifyTissue({name,system})];
  const lower=name.toLowerCase();
+ if(lower==='head and neck vessels'||lower==='reference blood vessels')return {
+  tissueLabel:'Arteries and veins',
+  plainSummary:lower==='head and neck vessels'?'Selected head and neck vessels from BodyParts3D and Z-Anatomy. The neck joins are approximate.':'Selected Human Reference Atlas vessels. Many branches in the neck and limbs are absent.',
+  landmarks:'Search for a named vessel to inspect its individual course. Some vessels end at the boundary of the available data.',
+  clinicalSignificance:'Educational reference only. Branching and junctions have not been clinically verified. Unsuitable for procedural planning.',
+  studentPearl:'The color-coded view distinguishes arteries from veins. The default tint illustrates blood oxygenation.',
+ };
+ if(system==='arterial'||system==='venous')return {
+  tissueLabel,
+  plainSummary:system==='arterial'?'Arteries carry blood away from the heart.':'Veins return blood toward the heart.',
+  landmarks:'Use surrounding anatomy to inspect the course. Gaps and nearby surfaces do not establish a connection.',
+  clinicalSignificance:'Reference geometry varies in completeness. Do not use this model for procedural measurements.',
+  studentPearl:'Pulmonary arteries carry oxygen-poor blood to the lungs. Pulmonary veins return oxygen-rich blood to the heart.',
+ };
  for(const entry of ENTRIES){
   if(entry.match.test(lower)){
    return {

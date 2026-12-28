@@ -1,0 +1,1154 @@
+system,id,label,vertices,index_components,nearest_other_mesh_in_layer,vertex_gap_mm,source_bidirectional_max_vertex_mm
+arterial,FJ1654,Right anterior cerebral artery,213,1,FJ1676,0.111,0.0001
+arterial,FJ1654M,Left anterior cerebral artery,213,1,FJ1676M,0.107,0.0001
+arterial,FJ1655,Anterior communicating artery,63,1,FJ1654M,0.214,0.0001
+arterial,FJ1656,anterior inferior cerebellar artery,524,12,FJ1656M,0.012,0.0001
+arterial,FJ1656M,Anterior inferior cerebellar artery,519,9,FJ1656,0.012,0.0001
+arterial,FJ1657,Right anterior spinal artery,218,5,FJ1657M,0.054,0.0001
+arterial,FJ1657M,Left anterior spinal artery,218,5,FJ1657,0.054,0.0001
+arterial,FJ1658,Right anterior choroidal artery,343,19,FJ1674,0.083,0.0001
+arterial,FJ1658M,Left anterior choroidal artery,343,19,FJ1674M,0.083,0.0001
+arterial,FJ1659,Right anterior temporal artery,1104,59,FJ1718,0.038,0.0001
+arterial,FJ1659M,Left anterior temporal artery,1104,58,FJ1718M,0.038,0.0001
+arterial,FJ1660,Insular part of right middle cerebral artery,579,1,FJ1668,0.009,0.0001
+arterial,FJ1660M,Insular part of left middle cerebral artery,579,1,FJ1668M,0.01,0.0001
+arterial,FJ1661,Anterior temporal branch of right lateral occipital artery,1473,10,FJ1680,0.015,0.0001
+arterial,FJ1661M,Anterior temporal branch of left lateral occipital artery,1471,9,FJ1680M,0.015,0.0001
+arterial,FJ1662,Anterolateral central branch of right middle cerebral artery,1431,170,FJ1692,0.106,0.0001
+arterial,FJ1662M,Anterolateral central branch of left middle cerebral artery,1424,166,FJ1692M,0.106,0.0001
+arterial,FJ1663,Anterolateral central branch of right middle cerebral artery,368,49,FJ1682,0.236,0.0001
+arterial,FJ1663M,Anterolateral central branch of left middle cerebral artery,370,50,FJ1682M,0.237,0.0001
+arterial,FJ1664,artery of central sulcus,1972,3,FJ1665,0.065,0.0001
+arterial,FJ1664M,Artery of central sulcus,1967,2,FJ1665M,0.065,0.0001
+arterial,FJ1665,artery of central sulcus,1791,1,FJ1664,0.065,0.0001
+arterial,FJ1665M,Artery of central sulcus,1791,1,FJ1664M,0.065,0.0001
+arterial,FJ1666,Artery of right postcentral sulcus,1414,1,FJ1694,0.01,0.0001
+arterial,FJ1666M,Artery of left postcentral sulcus,1412,1,FJ1694M,0.01,0.0001
+arterial,FJ1667,Right anterior parietal artery,964,1,FJ1666,0.023,0.0001
+arterial,FJ1667M,Left anterior parietal artery,963,1,FJ1666M,0.023,0.0001
+arterial,FJ1668,Artery of right precentral sulcus,1757,1,FJ1660,0.009,0.0001
+arterial,FJ1668M,Artery of left precentral sulcus,1758,1,FJ1660M,0.01,0.0001
+arterial,FJ1669,Artery of right precentral sulcus,637,1,FJ1668,0.03,0.0001
+arterial,FJ1669M,Artery of left precentral sulcus,637,1,FJ1668M,0.029,0.0001
+arterial,FJ1670,Artery of right precentral sulcus,450,1,FJ1668,0.025,0.0001
+arterial,FJ1670M,Artery of left precentral sulcus,450,1,FJ1668M,0.025,0.0001
+arterial,FJ1671,Precuneal branch of right pericallosal artery,932,49,FJ1696,0.086,0.0001
+arterial,FJ1671M,Precuneal branch of left pericallosal artery,938,52,FJ1696M,0.087,0.0001
+arterial,FJ1672,Basilar artery,140,1,FJ1725M,0.067,0.0001
+arterial,FJ1673,Branch of right middle cerebral artery to right angular gyrus,928,6,FJ1716,0.057,0.0001
+arterial,FJ1673M,Branch of left middle cerebral artery to left angular gyrus,924,5,FJ1716M,0.057,0.0001
+arterial,FJ1674,Branch of right anterior choroidal artery to posterior limb of right internal capsule,400,41,FJ1658,0.083,0.0001
+arterial,FJ1674M,Branch of left anterior choroidal artery to posterior limb of left internal capsule,400,41,FJ1658M,0.083,0.0001
+arterial,FJ1675,Right thalamogeniculate artery,882,92,FJ1713,0.108,0.0001
+arterial,FJ1675M,Left thalamogeniculate artery,883,92,FJ1713M,0.108,0.0001
+arterial,FJ1676,Right callosomarginal artery,334,1,FJ1681,0.074,0.0001
+arterial,FJ1676M,Left callosomarginal artery,337,2,FJ1681M,0.074,0.0001
+arterial,FJ1677,Right splenial artery,142,1,FJ1678,0.014,0.0001
+arterial,FJ1677M,Left splenial artery,144,1,FJ1678M,0.014,0.0001
+arterial,FJ1678,Right splenial artery,648,1,FJ1727,0.0,0.0001
+arterial,FJ1678M,Left splenial artery,649,1,FJ1727M,0.0,0.0001
+arterial,FJ1679,Hypothalamic branch of right posterior communicating artery,193,29,FJ1713,0.263,0.0001
+arterial,FJ1679M,Hypothalamic branch of left posterior communicating artery,195,30,FJ1713M,0.263,0.0001
+arterial,FJ1680,Middle temporal branch of right lateral occipital artery,855,5,FJ1661,0.015,0.0001
+arterial,FJ1680M,Middle temporal branch of left lateral occipital artery,853,5,FJ1661M,0.015,0.0001
+arterial,FJ1681,Intermediomedial branch of right callosomarginal artery,619,12,FJ1676,0.074,0.0001
+arterial,FJ1681M,Intermediomedial branch of left callosomarginal artery,615,12,FJ1676M,0.074,0.0001
+arterial,FJ1682,Right internal carotid artery,650,1,ZA-right-internal-carotid-artery-cervical-segment,0.096,0.0001
+arterial,FJ1682M,Left internal carotid artery,650,1,ZA-left-internal-carotid-artery-cervical-segment,0.096,0.0001
+arterial,FJ1683,Lateral branch of right superior cerebellar artery,713,50,FJ1688,0.078,0.0001
+arterial,FJ1683M,Lateral branch of left superior cerebellar artery,720,52,FJ1688M,0.078,0.0001
+arterial,FJ1684,Lateral branch of right pontine artery,515,39,FJ1672,0.408,0.0001
+arterial,FJ1684M,Lateral branch of left pontine artery,524,43,FJ1672,0.184,0.0001
+arterial,FJ1685,Right lateral frontobasal artery,1818,2,FJ1724,0.084,0.0001
+arterial,FJ1685M,Left lateral frontobasal artery,1821,2,FJ1724M,0.084,0.0001
+arterial,FJ1686,Right lateral frontobasal artery,411,1,FJ1712,1.339,0.0001
+arterial,FJ1686M,Left lateral frontobasal artery,411,1,FJ1712M,1.339,0.0001
+arterial,FJ1687,Right lateral occipital artery,1198,4,FJ1719,0.074,0.0001
+arterial,FJ1687M,Left lateral occipital artery,1202,4,FJ1719M,0.073,0.0001
+arterial,FJ1688,Medial branch of right superior cerebellar artery,342,28,FJ1683,0.078,0.0001
+arterial,FJ1688M,Medial branch of left superior cerebellar artery,343,27,FJ1683M,0.078,0.0001
+arterial,FJ1689,Medial branch of right pontine artery,282,15,FJ1672,0.152,0.0001
+arterial,FJ1689M,Medial branch of left pontine artery,282,16,FJ1726M,0.255,0.0001
+arterial,FJ1690,Right medial frontobasal artery,553,12,FJ1695,0.127,0.0001
+arterial,FJ1690M,Left medial frontobasal artery,557,14,FJ1695M,0.121,0.0001
+arterial,FJ1691,Right medial occipital artery,1724,42,FJ1714,0.029,0.0001
+arterial,FJ1691M,Left medial occipital artery,1713,37,FJ1714M,0.029,0.0001
+arterial,FJ1692,Sphenoid part of right middle cerebral artery,402,1,FJ1694,0.022,0.0001
+arterial,FJ1692M,Sphenoid part of left middle cerebral artery,402,1,FJ1694M,0.022,0.0001
+arterial,FJ1693,Middle temporal branch of right middle cerebral artery,704,58,FJ1729,0.276,0.0001
+arterial,FJ1693M,Middle temporal branch of left middle cerebral artery,701,56,FJ1729M,0.276,0.0001
+arterial,FJ1694,Insular part of right middle cerebral artery,2361,1,FJ1666,0.01,0.0001
+arterial,FJ1694M,Insular part of left middle cerebral artery,2362,1,FJ1666M,0.01,0.0001
+arterial,FJ1695,Right ophthalmic artery,1207,1,FJ1690,0.127,0.0001
+arterial,FJ1695M,Left ophthalmic artery,1207,1,FJ1690M,0.121,0.0001
+arterial,FJ1696,Paracentral branch of right callosomarginal artery,1170,4,FJ1696M,0.0,0.0001
+arterial,FJ1696M,Paracentral branch of left callosomarginal artery,1176,4,FJ1696,0.0,0.0001
+arterial,FJ1697,Paracentral branch of right callosomarginal artery,551,12,FJ1696,0.083,0.0001
+arterial,FJ1697M,Paracentral branch of left callosomarginal artery,553,16,FJ1696M,0.083,0.0001
+arterial,FJ1698,Paracentral branch of right callosomarginal artery,553,20,FJ1698M,0.001,0.0001
+arterial,FJ1698M,Paracentral branch of left callosomarginal artery,557,19,FJ1698,0.001,0.0001
+arterial,FJ1699,Right pericallosal artery,984,118,FJ1678,0.124,0.0001
+arterial,FJ1699M,Left pericallosal artery,972,112,FJ1678M,0.125,0.0001
+arterial,FJ1700,Right posterior inferior cerebellar artery,272,13,FJ1707,0.028,0.0001
+arterial,FJ1700M,Left posterior inferior cerebellar artery,274,13,FJ1707M,0.028,0.0001
+arterial,FJ1701,Right posterior inferior cerebellar artery,427,62,FJ1711,0.12,0.0001
+arterial,FJ1701M,Left posterior inferior cerebellar artery,428,62,FJ1711M,0.12,0.0001
+arterial,FJ1702,Right posterior inferior cerebellar artery,356,60,FJ1711,0.138,0.0001
+arterial,FJ1702M,Left posterior inferior cerebellar artery,356,60,FJ1711M,0.138,0.0001
+arterial,FJ1703,Right posterior inferior cerebellar artery,348,63,FJ1702,0.215,0.0001
+arterial,FJ1703M,Left posterior inferior cerebellar artery,344,61,FJ1702M,0.214,0.0001
+arterial,FJ1704,Right posterior inferior cerebellar artery,261,13,FJ1715,0.106,0.0001
+arterial,FJ1704M,Left posterior inferior cerebellar artery,258,12,FJ1715M,0.125,0.0001
+arterial,FJ1705,Right posterior inferior cerebellar artery,277,9,FJ1715,0.165,0.0001
+arterial,FJ1705M,Left posterior inferior cerebellar artery,280,9,FJ1715M,0.163,0.0001
+arterial,FJ1706,Right posterior inferior cerebellar artery,290,21,FJ1709,0.086,0.0001
+arterial,FJ1706M,Left posterior inferior cerebellar artery,284,19,FJ1709M,0.086,0.0001
+arterial,FJ1707,Right posterior inferior cerebellar artery,122,19,FJ1700,0.028,0.0001
+arterial,FJ1707M,Left posterior inferior cerebellar artery,122,19,FJ1700M,0.028,0.0001
+arterial,FJ1708,Right posterior inferior cerebellar artery,136,26,FJ1704,0.158,0.0001
+arterial,FJ1708M,Left posterior inferior cerebellar artery,136,26,FJ1704M,0.158,0.0001
+arterial,FJ1709,Right posterior inferior cerebellar artery,238,33,FJ1706,0.086,0.0001
+arterial,FJ1709M,Left posterior inferior cerebellar artery,238,33,FJ1706M,0.086,0.0001
+arterial,FJ1710,Right posterior inferior cerebellar artery,212,26,FJ1715,0.142,0.0001
+arterial,FJ1710M,Left posterior inferior cerebellar artery,210,25,FJ1715M,0.142,0.0001
+arterial,FJ1711,Right posterior inferior cerebellar artery,821,82,FJ1701,0.12,0.0001
+arterial,FJ1711M,Left posterior inferior cerebellar artery,817,80,FJ1701M,0.12,0.0001
+arterial,FJ1712,Right polar temporal artery,269,10,FJ1718,0.172,0.0001
+arterial,FJ1712M,Left polar temporal artery,271,11,FJ1718M,0.173,0.0001
+arterial,FJ1713,Right posterior communicating artery,122,1,FJ1714,0.099,0.0001
+arterial,FJ1713M,Left posterior communicating artery,122,1,FJ1714M,0.099,0.0001
+arterial,FJ1714,Postcommunicating part of right posterior cerebral artery,280,1,FJ1691,0.029,0.0001
+arterial,FJ1714M,Postcommunicating part of left posterior cerebral artery,280,1,FJ1691M,0.029,0.0001
+arterial,FJ1715,Right posterior inferior cerebellar artery,668,30,FJ1706,0.102,0.0001
+arterial,FJ1715M,Left posterior inferior cerebellar artery,673,33,FJ1706M,0.102,0.0001
+arterial,FJ1716,Right posterior parietal artery,3447,7,FJ1673,0.057,0.0001
+arterial,FJ1716M,Left posterior parietal artery,3447,7,FJ1694M,0.056,0.0001
+arterial,FJ1717,Posterior temporal branch of right middle cerebral artery,1697,2,FJ1729,0.022,0.0001
+arterial,FJ1717M,Posterior temporal branch of left middle cerebral artery,1701,1,FJ1729M,0.022,0.0001
+arterial,FJ1718,Trunk of inferior terminal branch of right middle cerebral artery,208,1,FJ1659,0.038,0.0001
+arterial,FJ1718M,Trunk of inferior terminal branch of left middle cerebral artery,210,1,FJ1659M,0.038,0.0001
+arterial,FJ1719,set of posterior temporal branches of lateral occipital artery,983,14,FJ1687,0.074,0.0001
+arterial,FJ1719M,Set of posterior temporal branches of lateral occipital artery,979,13,FJ1687M,0.073,0.0001
+arterial,FJ1720,Right thalamoperforating artery,503,9,FJ1714,0.468,0.0001
+arterial,FJ1720M,Left thalamoperforating artery,505,9,FJ1714M,0.477,0.0001
+arterial,FJ1721,Posteromedial central branch of right posterior cerebral artery,196,5,FJ1714,0.314,0.0001
+arterial,FJ1721M,Posteromedial central branch of left posterior cerebral artery,196,5,FJ1714M,0.322,0.0001
+arterial,FJ1722,Posteromedial branch of right callosomarginal artery,394,5,FJ1676,0.107,0.0001
+arterial,FJ1722M,Posteromedial branch of left callosomarginal artery,394,5,FJ1676M,0.098,0.0001
+arterial,FJ1723,Precommunicating part of right posterior cerebral artery,155,1,FJ1723M,0.007,0.0001
+arterial,FJ1723M,Precommunicating part of left posterior cerebral artery,155,1,FJ1723,0.007,0.0001
+arterial,FJ1724,Right prefrontal artery,2789,4,FJ1660,0.013,0.0001
+arterial,FJ1724M,Left prefrontal artery,2786,5,FJ1660M,0.013,0.0001
+arterial,FJ1725,Right vertebral artery,489,3,FJ1725M,0.065,0.0001
+arterial,FJ1725M,Left vertebral artery,489,3,FJ1725,0.065,0.0001
+arterial,FJ1726,Right superior cerebellar artery,226,1,FJ1726M,0.001,0.0001
+arterial,FJ1726M,Left superior cerebellar artery,226,1,FJ1726,0.001,0.0001
+arterial,FJ1727,Right posterior medial choroidal artery,557,9,FJ1678,0.0,0.0001
+arterial,FJ1727M,Left posterior medial choroidal artery,557,11,FJ1678M,0.0,0.0001
+arterial,FJ1728,Superior vermian branch of medial branch of right superior cerebellar artery,283,6,FJ1688,0.146,0.0001
+arterial,FJ1728M,Superior vermian branch of medial branch of left superior cerebellar artery,285,6,FJ1688M,0.148,0.0001
+arterial,FJ1729,Temporo-occipital branch of right middle cerebral artery,1538,20,FJ1717,0.022,0.0001
+arterial,FJ1729M,Temporo-occipital branch of left middle cerebral artery,1540,21,FJ1717M,0.022,0.0001
+arterial,FJ1844,Basilar artery,128,1,FJ1672,0.088,0.0001
+arterial,FJ1846,Celiac artery,133,1,FJ2013,0.0,0.0001
+arterial,FJ1874,Left lobe branch of left hepatic artery,371,12,FJ3107,0.0,0.0001
+arterial,FJ1916,Caudate lobe branch of right hepatic artery,214,1,FJ2386,0.0,0.0001
+arterial,FJ1924,Right lobe branch of right hepatic artery,1016,31,FJ2394,0.0,0.0001
+arterial,FJ1928,Superior mesenteric artery,615,8,FJ2011,0.0,0.0001
+arterial,FJ1931,Descending thoracic aorta,1229,4,FJ1975,0.078,0.0001
+arterial,FJ1932,Abdominal aorta,1226,4,FJ3427,0.058,0.0001
+arterial,FJ1933,Bronchial artery,917,15,FJ3018,0.285,0.0001
+arterial,FJ1934,Esophageal artery,727,14,FJ3427,0.778,0.0001
+arterial,FJ1935,Right superior intercostal artery,103,1,FJ2276,0.052,0.0001
+arterial,FJ1936,Right superior epigastric artery,1149,3,FJ1937,0.036,0.0001
+arterial,FJ1937,Right internal thoracic artery,1775,1,FJ1936,0.036,0.0001
+arterial,FJ1938,Right lateral thoracic artery,1215,6,FJ2268,0.242,0.0001
+arterial,FJ1939,Right first posterior intercostal artery,760,1,FJ1935,0.089,0.0001
+arterial,FJ1950,Right second posterior intercostal artery,1332,1,FJ1937,0.09,0.0001
+arterial,FJ1961,Posterior intercostal arteries,19082,10,FJ1975,0.105,0.0001
+arterial,FJ1967,Right subcostal artery,780,1,FJ1932,0.565,0.0001
+arterial,FJ1969,Right musculophrenic artery,1268,1,FJ1936,0.135,0.0001
+arterial,FJ1970,Left superior intercostal artery,106,1,FJ2224,0.177,0.0001
+arterial,FJ1971,Left superior epigastric artery,1167,5,FJ1972,0.082,0.0001
+arterial,FJ1972,Left internal thoracic artery,1823,1,FJ1971,0.082,0.0001
+arterial,FJ1973,Left first posterior intercostal artery,773,1,FJ1974,0.155,0.0001
+arterial,FJ1974,Left second posterior intercostal artery,1365,1,FJ1972,0.127,0.0001
+arterial,FJ1975,Posterior intercostal arteries,17901,58,FJ1931,0.078,0.0001
+arterial,FJ1976,Left lateral thoracic artery,1216,5,FJ2216,0.31,0.0001
+arterial,FJ1977,Left subcostal artery,706,2,FJ1932,0.477,0.0001
+arterial,FJ1979,Left musculophrenic artery,1284,1,FJ1975,0.1,0.0001
+arterial,FJ2011,Superior mesenteric artery,548,4,FJ1928,0.0,0.0001
+arterial,FJ2013,Celiac artery,133,1,FJ1846,0.0,0.0001
+arterial,FJ2025,Marginal colic artery,1360,20,FJ3399,0.0,0.0001
+arterial,FJ2034,Ileal branch of inferior branch of ileocolic artery,94,7,FJ1928,0.026,0.0001
+arterial,FJ2038,Right renal artery,124,1,FJ3576,0.107,0.0001
+arterial,FJ2041,Right anterior segmental artery,158,1,FJ3562,0.113,0.0001
+arterial,FJ2042,Superior segmental branch of right renal artery,192,2,FJ2044,0.274,0.0001
+arterial,FJ2043,Inferior segmental branch of right renal artery,139,1,FJ2044,0.104,0.0001
+arterial,FJ2044,Right anterior segmental artery,155,1,FJ2043,0.104,0.0001
+arterial,FJ2045,Posterior segmental branch of right renal artery,291,2,FJ3563,0.293,0.0001
+arterial,FJ2046,Left renal artery,166,5,FJ3476,0.151,0.0001
+arterial,FJ2049,Inferior segmental branch of left renal artery,162,1,FJ3458,0.435,0.0001
+arterial,FJ2052,Superior segmental branch of left renal artery,167,1,FJ3458,0.256,0.0001
+arterial,FJ2053,Posterior segmental branch of left renal artery,185,5,FJ3475,5.781,0.0001
+arterial,FJ2054,Posterior segmental branch of left renal artery,292,2,FJ3463,0.401,0.0001
+arterial,FJ2055,Right dorsalis pedis artery,553,1,FJ2130,0.07,0.0
+arterial,FJ2057,Descending branch of right lateral circumflex femoral artery,2619,1,FJ2195,0.005,0.0
+arterial,FJ2058,Distal perforating artery,407,4,FJ2206,0.053,0.0
+arterial,FJ2063,Descending branch of left lateral circumflex femoral artery,2617,1,FJ2091,0.01,0.0
+arterial,FJ2064,Distal perforating artery,405,5,FJ2096,0.039,0.0
+arterial,FJ2065,Left anterior tibial artery,8708,1,FJ2073,0.059,0.0
+arterial,FJ2066,Left anterior tibial recurrent artery,3223,34,FJ2063,0.029,0.0
+arterial,FJ2067,Left arcuate artery,324,1,FJ2081,0.032,0.0
+arterial,FJ2068,Left deep plantar artery,242,1,FJ2073,0.269,0.0
+arterial,FJ2069,Left descending genicular artery,3293,5,FJ2086,0.024,0.0
+arterial,FJ2072,Dorsal digital artery of foot,2988,17,FJ2067,0.144,0.0
+arterial,FJ2073,Left dorsalis pedis artery,576,1,FJ2065,0.059,0.0
+arterial,FJ2074,Left femoral artery,373,1,FJ2086,0.196,0.0
+arterial,FJ2076,Left inferior lateral genicular artery,1116,1,FJ2066,0.111,0.0
+arterial,FJ2077,Left inferior medial genicular artery,1148,1,FJ2066,0.036,0.0
+arterial,FJ2078,Left lateral circumflex femoral artery,577,1,FJ2094,0.056,0.0
+arterial,FJ2079,Left lateral plantar artery,453,1,FJ2085,0.0,0.0
+arterial,FJ2080,Left lateral superior genicular artery,1119,1,FJ2066,0.237,0.0
+arterial,FJ2081,Left lateral tarsal artery,806,1,FJ2067,0.032,0.0
+arterial,FJ2082,Left medial plantar artery,410,2,FJ2085,0.027,0.0
+arterial,FJ2083,Left medial superior genicular artery,887,1,FJ2066,0.391,0.0
+arterial,FJ2084,Left middle genicular artery,1310,14,FJ2086,0.21,0.0
+arterial,FJ2085,Left plantar arch,607,2,FJ2079,0.0,0.0
+arterial,FJ2086,Left popliteal artery,8368,1,FJ2069,0.024,0.0
+arterial,FJ2087,Left posterior tibial artery,6658,4,FJ2093,0.0,0.0
+arterial,FJ2089,Left superficial medial plantar artery,476,1,FJ2085,0.002,0.0
+arterial,FJ2090,Set of perforating arteries,633,4,FJ2094,0.187,0.0
+arterial,FJ2091,Set of calcaneal branches of posterior tibial artery,1275,2,FJ2063,0.01,0.0
+arterial,FJ2092,Set of common plantar digital arteries,636,7,FJ2096,0.017,0.0
+arterial,FJ2093,Set of dorsal digital arteries,6056,1,FJ2087,0.0,0.0
+arterial,FJ2094,Set of perforating arteries,3071,1,FJ2078,0.056,0.0
+arterial,FJ2095,Set of plantar digital arteries proper,612,27,FJ2096,0.053,0.0
+arterial,FJ2096,Plantar metatarsal artery,1371,4,FJ2085,0.009,0.0
+arterial,FJ2127,Set of perforating arteries,634,4,FJ2203,0.08,0.0
+arterial,FJ2130,Right anterior tibial artery,8669,1,FJ2170,0.035,0.0
+arterial,FJ2131,Right anterior tibial recurrent artery,3278,49,FJ2057,0.05,0.0
+arterial,FJ2133,Right arcuate artery,322,1,FJ2163,0.049,0.0
+arterial,FJ2136,Right deep plantar artery,245,1,FJ2055,0.256,0.0
+arterial,FJ2137,Right descending genicular artery,3338,16,FJ2170,0.05,0.0
+arterial,FJ2141,Dorsal digital artery of foot,2717,20,FJ2163,0.088,0.0
+arterial,FJ2143,Right femoral artery,380,1,FJ2170,0.148,0.0
+arterial,FJ2150,Right inferior lateral genicular artery,1119,1,FJ2131,0.059,0.0
+arterial,FJ2152,Right inferior medial genicular artery,1142,1,FJ2131,0.063,0.0
+arterial,FJ2158,Right lateral circumflex femoral artery,579,1,FJ2203,0.101,0.0
+arterial,FJ2159,Right lateral plantar artery,470,1,FJ2169,0.0,0.0
+arterial,FJ2162,Right lateral superior genicular artery,1098,1,FJ2131,0.21,0.0
+arterial,FJ2163,Right lateral tarsal artery,852,1,FJ2133,0.049,0.0
+arterial,FJ2164,Right medial plantar artery,412,3,FJ2169,0.009,0.0
+arterial,FJ2166,Right medial superior genicular artery,885,1,FJ2131,0.373,0.0
+arterial,FJ2167,Right middle genicular artery,1315,15,FJ2170,0.232,0.0
+arterial,FJ2169,Right plantar arch,622,1,FJ2159,0.0,0.0
+arterial,FJ2170,Right popliteal artery,8391,1,FJ2130,0.035,0.0
+arterial,FJ2172,Right posterior tibial artery,6601,5,FJ2197,0.0,0.0
+arterial,FJ2179,Right superficial medial plantar artery,451,1,FJ2169,0.005,0.0
+arterial,FJ2195,Set of calcaneal branches of posterior tibial artery,1285,2,FJ2057,0.005,0.0
+arterial,FJ2196,Set of common plantar digital arteries,643,20,FJ2205,0.011,0.0
+arterial,FJ2197,Set of dorsal digital arteries,6046,1,FJ2172,0.0,0.0
+arterial,FJ2203,Set of perforating arteries,3068,1,FJ2127,0.08,0.0
+arterial,FJ2204,Set of plantar digital arteries proper,678,57,FJ2206,0.074,0.0
+arterial,FJ2205,Set of plantar digital arteries proper,3499,21,FJ2169,0.004,0.0
+arterial,FJ2206,Plantar metatarsal artery,1341,5,FJ2196,0.022,0.0
+arterial,FJ2209,Right inferior thyroid artery,311,9,FJ2307,0.078,0.0001
+arterial,FJ2210,Left inferior thyroid artery,302,2,FJ2255,0.044,0.0001
+arterial,FJ2211,Acromial branch of left thoraco-acromial artery,491,1,FJ2330,0.104,0.0001
+arterial,FJ2212,Left anterior circumflex humeral artery,1669,4,FJ2216,0.071,0.0001
+arterial,FJ2214,Left anterior interosseous artery,991,2,FJ2223,0.108,0.0001
+arterial,FJ2215,Left inferior ulnar collateral artery,591,1,FJ2241,0.041,0.0001
+arterial,FJ2216,Left axillary artery,902,1,FJ2212,0.071,0.0001
+arterial,FJ2219,Left brachial artery,1737,1,FJ2258,0.096,0.0001
+arterial,FJ2221,Left circumflex scapular artery,389,1,FJ2239,0.124,0.0001
+arterial,FJ2223,Left common interosseous artery,220,1,FJ2214,0.108,0.0001
+arterial,FJ2224,Left costocervical trunk,142,2,FJ2226,0.082,0.0001
+arterial,FJ2225,Left deep brachial artery,1255,1,FJ2261,0.019,0.0001
+arterial,FJ2226,Left deep cervical artery,586,1,FJ2224,0.082,0.0001
+arterial,FJ2227,Left deep palmar arch,885,1,FJ2348,0.066,0.0
+arterial,FJ2230,Deltoid branch of left thoraco-acromial artery,398,1,FJ2211,0.135,0.0001
+arterial,FJ2231,Dorsal carpal branch of left radial artery,169,1,FJ2242,0.033,0.0
+arterial,FJ2232,Left dorsal scapular artery,2335,4,FJ2257,0.113,0.0001
+arterial,FJ2236,Left dorsal carpal branch of ulnar artery,379,1,FJ2348,0.076,0.0
+arterial,FJ2237,Left palmar metacarpal artery,981,4,FJ2316,0.086,0.0
+arterial,FJ2239,Left posterior circumflex humeral artery,489,1,FJ2246,0.096,0.0001
+arterial,FJ2240,Left posterior circumflex humeral artery,367,1,FJ2239,0.159,0.0001
+arterial,FJ2241,Left posterior ulnar recurrent artery,216,1,FJ2215,0.041,0.0001
+arterial,FJ2242,Left radial artery,3884,1,FJ2258,0.0,0.0001
+arterial,FJ2243,Left radial recurrent artery,1305,1,FJ2261,0.09,0.0001
+arterial,FJ2245,Left recurrent interosseous artery,652,1,FJ2331,0.028,0.0001
+arterial,FJ2246,Left subscapular artery,417,1,FJ2253,0.044,0.0001
+arterial,FJ2248,Left superficial palmar arterial arch,1481,1,FJ2258,0.021,0.0
+arterial,FJ2251,Left suprascapular artery,1062,4,FJ2221,0.14,0.0001
+arterial,FJ2252,Trunk of left thoraco-acromial artery,236,1,FJ2330,0.042,0.0001
+arterial,FJ2253,Left thoracodorsal artery,1100,4,FJ2246,0.044,0.0001
+arterial,FJ2255,Left thyrocervical trunk,79,2,FJ2210,0.044,0.0001
+arterial,FJ2256,Left superficial cervical artery,426,5,FJ2257,0.038,0.0001
+arterial,FJ2257,Left transverse cervical artery,200,2,FJ2256,0.038,0.0001
+arterial,FJ2258,Left ulnar artery,3562,2,FJ2242,0.0,0.0001
+arterial,FJ2259,Left anterior ulnar recurrent artery,236,1,FJ2241,0.046,0.0001
+arterial,FJ2261,Radial collateral branch of left deep brachial artery,728,1,FJ2225,0.019,0.0001
+arterial,FJ2262,Radial collateral branch of right deep brachial artery,671,1,FJ2362,0.044,0.0001
+arterial,FJ2263,Acromial branch of right thoraco-acromial artery,504,1,FJ2361,0.042,0.0001
+arterial,FJ2264,Right anterior circumflex humeral artery,1652,6,FJ2271,0.091,0.0001
+arterial,FJ2266,Right anterior interosseous artery,1008,3,FJ2297,0.099,0.0001
+arterial,FJ2267,Right inferior ulnar collateral artery,609,1,FJ2293,0.01,0.0001
+arterial,FJ2268,Right axillary artery,915,1,FJ2298,0.113,0.0001
+arterial,FJ2271,Right brachial artery,1558,1,FJ2310,0.054,0.0001
+arterial,FJ2273,Right circumflex scapular artery,399,1,FJ2291,0.07,0.0001
+arterial,FJ2275,Right common interosseous artery,222,1,FJ2266,0.129,0.0001
+arterial,FJ2276,Right costocervical trunk,140,3,FJ1935,0.052,0.0001
+arterial,FJ2277,Right deep brachial artery,1175,1,FJ2362,0.051,0.0001
+arterial,FJ2278,Right deep cervical artery,594,3,FJ2276,0.097,0.0001
+arterial,FJ2279,Right deep palmar arch,870,1,FJ2347,0.045,0.0
+arterial,FJ2282,Deltoid branch of right thoraco-acromial artery,409,1,FJ2263,0.046,0.0001
+arterial,FJ2283,Dorsal carpal branch of right radial artery,166,1,FJ2294,0.032,0.0
+arterial,FJ2284,Right dorsal scapular artery,2293,7,FJ2309,0.082,0.0001
+arterial,FJ2288,Right dorsal carpal branch of ulnar artery,378,1,FJ2347,0.042,0.0
+arterial,FJ2289,Right palmar metacarpal artery,980,5,FJ2345,0.127,0.0
+arterial,FJ2291,Right posterior circumflex humeral artery,495,1,FJ2273,0.07,0.0001
+arterial,FJ2292,Right posterior circumflex humeral artery,570,1,FJ2291,0.134,0.0001
+arterial,FJ2293,Right posterior ulnar recurrent artery,226,1,FJ2267,0.01,0.0001
+arterial,FJ2294,Right radial artery,3738,1,FJ2310,0.0,0.0001
+arterial,FJ2295,Right radial recurrent artery,1303,1,FJ2262,0.11,0.0001
+arterial,FJ2297,Right recurrent interosseous artery,637,1,FJ2362,0.026,0.0001
+arterial,FJ2298,Right subscapular artery,431,6,FJ2305,0.009,0.0001
+arterial,FJ2300,Right superficial palmar arterial arch,1506,1,FJ2310,0.028,0.0
+arterial,FJ2303,Right suprascapular artery,1027,5,FJ2273,0.081,0.0001
+arterial,FJ2304,Trunk of right thoraco-acromial artery,238,1,FJ2361,0.073,0.0001
+arterial,FJ2305,Right thoracodorsal artery,1106,7,FJ2298,0.009,0.0001
+arterial,FJ2307,Right thyrocervical trunk,76,4,FJ2209,0.078,0.0001
+arterial,FJ2308,Right superficial cervical artery,449,8,FJ2309,0.088,0.0001
+arterial,FJ2309,Right transverse cervical artery,201,2,FJ2284,0.082,0.0001
+arterial,FJ2310,Right ulnar artery,3440,1,FJ2294,0.0,0.0001
+arterial,FJ2311,Right anterior ulnar recurrent artery,239,1,FJ2293,0.046,0.0001
+arterial,FJ2314,Left arteria radialis indicis,377,1,FJ2332,0.037,0.0
+arterial,FJ2315,Left first common palmar digital artery,232,1,FJ2333,0.014,0.0
+arterial,FJ2316,Left second common palmar digital artery,209,1,FJ2335,0.041,0.0
+arterial,FJ2317,Left third common palmar digital artery,208,1,FJ2336,0.046,0.0
+arterial,FJ2318,Set of dorsal digital arteries,4237,26,FJ2348,0.053,0.0
+arterial,FJ2330,Pectoral branch of left thoraco-acromial artery,1693,2,FJ2252,0.042,0.0001
+arterial,FJ2331,Middle collateral branch of left deep brachial artery,950,1,FJ2245,0.028,0.0001
+arterial,FJ2332,Left arteria radialis indicis,407,6,FJ2314,0.037,0.0
+arterial,FJ2333,Medial proper palmar digital artery of left index finger,446,5,FJ2334,0.0,0.0
+arterial,FJ2334,Lateral proper palmar digital artery of left middle finger,439,6,FJ2333,0.0,0.0
+arterial,FJ2335,Lateral proper palmar digital artery of left ring finger,403,5,FJ2316,0.041,0.0
+arterial,FJ2336,Lateral proper palmar digital artery of left little finger,328,3,FJ2317,0.046,0.0
+arterial,FJ2337,Left fourth common palmar digital artery,493,6,FJ2248,0.095,0.0
+arterial,FJ2338,Left arteria princeps pollicis,575,3,FJ2242,0.152,0.0
+arterial,FJ2339,Left arteria princeps pollicis,400,1,FJ2237,0.128,0.0
+arterial,FJ2342,Right arteria radialis indicis,375,1,FJ2363,0.026,0.0
+arterial,FJ2343,Right first common palmar digital artery,221,1,FJ2364,0.025,0.0
+arterial,FJ2344,Right second common palmar digital artery,209,1,FJ2366,0.048,0.0
+arterial,FJ2345,Right third common palmar digital artery,210,1,FJ2369,0.017,0.0
+arterial,FJ2346,Set of dorsal digital arteries,4264,28,FJ2347,0.019,0.0
+arterial,FJ2347,Set of dorsal metacarpal arteries,2167,5,FJ2346,0.019,0.0
+arterial,FJ2348,Set of dorsal metacarpal arteries,2169,5,FJ2318,0.053,0.0
+arterial,FJ2361,Pectoral branch of right thoraco-acromial artery,1702,1,FJ2263,0.042,0.0001
+arterial,FJ2362,Middle collateral branch of right deep brachial artery,844,1,FJ2297,0.026,0.0001
+arterial,FJ2363,Right arteria radialis indicis,392,4,FJ2342,0.026,0.0
+arterial,FJ2364,Medial proper palmar digital artery of right index finger,442,6,FJ2365,0.0,0.0
+arterial,FJ2365,Lateral proper palmar digital artery of right middle finger,442,4,FJ2364,0.0,0.0
+arterial,FJ2366,Lateral proper palmar digital artery of right ring finger,391,3,FJ2367,0.043,0.0
+arterial,FJ2367,Medial proper palmar digital artery of right middle finger,451,2,FJ2366,0.043,0.0
+arterial,FJ2368,Lateral proper palmar digital artery of right little finger,335,1,FJ2369,0.017,0.0
+arterial,FJ2369,Medial proper palmar digital artery of right ring finger,396,4,FJ2345,0.017,0.0
+arterial,FJ2370,Right fourth common palmar digital artery,511,2,FJ2300,0.15,0.0
+arterial,FJ2371,Right arteria princeps pollicis,579,5,FJ2294,0.078,0.0
+arterial,FJ2372,Right arteria princeps pollicis,401,1,FJ2289,0.162,0.0
+arterial,FJ2373,Right superior ulnar collateral artery,740,1,FJ2293,0.022,0.0001
+arterial,FJ2374,Left superior ulnar collateral artery,740,1,FJ2241,0.041,0.0001
+arterial,FJ2386,Caudate lobe branch of right hepatic artery,214,1,FJ1916,0.0,0.0001
+arterial,FJ2394,Right lobe branch of right hepatic artery,1016,31,FJ1924,0.0,0.0001
+arterial,FJ2562,Splenic artery,1228,32,FJ3640,0.265,0.0001
+arterial,FJ2631,Trunk of anterior interventricular branch of left coronary artery,1549,3,FJ2700,0.083,0.0001
+arterial,FJ2632,First right anterior branch of anterior interventricular branch of left coronary artery,91,5,FJ2645,0.064,0.0001
+arterial,FJ2633,Diagonal branch of anterior descending branch of left coronary artery,318,4,FJ2634,0.131,0.0001
+arterial,FJ2634,Diagonal branch of anterior descending branch of left coronary artery,158,2,FJ2633,0.131,0.0001
+arterial,FJ2635,Diagonal branch of anterior descending branch of left coronary artery,495,4,FJ2637,0.141,0.0001
+arterial,FJ2636,Diagonal branch of anterior descending branch of left coronary artery,282,3,FJ2635,0.239,0.0001
+arterial,FJ2637,Diagonal branch of anterior descending branch of left coronary artery,144,6,FJ2635,0.141,0.0001
+arterial,FJ2638,Diagonal branch of anterior descending branch of left coronary artery,246,7,FJ2896,2.858,0.0001
+arterial,FJ2639,Diagonal branch of anterior descending branch of left coronary artery,122,4,FJ2640,0.004,0.0001
+arterial,FJ2640,Diagonal branch of anterior descending branch of left coronary artery,218,4,FJ2639,0.004,0.0001
+arterial,FJ2641,Third right anterior branch of anterior interventricular branch of left coronary artery,322,9,FJ2647,0.041,0.0001
+arterial,FJ2642,Diagonal branch of anterior descending branch of left coronary artery,525,1,FJ2648,0.066,0.0001
+arterial,FJ2643,Conus branch of anterior interventricular branch of left coronary artery,269,3,FJ2644,0.122,0.0001
+arterial,FJ2644,Conus branch of anterior interventricular branch of left coronary artery,193,1,FJ2643,0.122,0.0001
+arterial,FJ2645,First right anterior branch of anterior interventricular branch of left coronary artery,224,4,FJ2632,0.064,0.0001
+arterial,FJ2646,Second right anterior branch of anterior interventricular branch of left coronary artery,287,3,FJ2631,0.16,0.0001
+arterial,FJ2647,Third right anterior branch of anterior interventricular branch of left coronary artery,216,4,FJ2641,0.041,0.0001
+arterial,FJ2648,Diagonal branch of anterior descending branch of left coronary artery,203,3,FJ2642,0.066,0.0001
+arterial,FJ2649,Circumflex branch of left coronary artery,692,1,FJ2631,0.084,0.0001
+arterial,FJ2650,Circumflex branch of left coronary artery,316,8,FJ2651,2.714,0.0001
+arterial,FJ2651,Circumflex branch of left coronary artery,395,4,FJ2650,2.714,0.0001
+arterial,FJ2652,Circumflex branch of left coronary artery,240,6,FJ2720,6.391,0.0001
+arterial,FJ2653,Circumflex branch of left coronary artery,232,9,FJ2654,4.539,0.0001
+arterial,FJ2654,Circumflex branch of left coronary artery,150,9,FJ2715,3.028,0.0001
+arterial,FJ2667,Marginal branch of right coronary artery,267,7,FJ2672,0.023,0.0001
+arterial,FJ2668,Marginal branch of right coronary artery,176,6,FJ2667,0.111,0.0001
+arterial,FJ2670,Right conus artery,280,2,FJ2676,0.096,0.0001
+arterial,FJ2671,First anterior ventricular branch of right coronary artery,313,6,FJ2673,0.055,0.0001
+arterial,FJ2672,Marginal branch of right coronary artery,447,3,FJ2667,0.023,0.0001
+arterial,FJ2673,First anterior ventricular branch of right coronary artery,243,8,FJ2671,0.055,0.0001
+arterial,FJ2674,Marginal branch of right coronary artery,186,3,FJ2672,0.157,0.0001
+arterial,FJ2675,Marginal branch of right coronary artery,148,4,FJ2672,0.183,0.0001
+arterial,FJ2676,Right conus artery,233,6,FJ2670,0.096,0.0001
+arterial,FJ2677,First anterior ventricular branch of right coronary artery,198,4,FJ2673,0.059,0.0001
+arterial,FJ2692,Posterior interventricular branch of right coronary artery,608,5,FJ2723,0.085,0.0001
+arterial,FJ2693,Posterior interventricular branch of right coronary artery,480,1,FJ2692,0.099,0.0001
+arterial,FJ2694,Posterior interventricular branch of right coronary artery,305,6,FJ2693,0.196,0.0001
+arterial,FJ2695,Posterior interventricular branch of right coronary artery,163,7,FJ2693,0.195,0.0001
+arterial,FJ2696,Posterior interventricular branch of right coronary artery,286,11,FJ2692,0.162,0.0001
+arterial,FJ2697,Posterior interventricular branch of right coronary artery,188,6,FJ2692,0.134,0.0001
+arterial,FJ2698,Posterior interventricular branch of right coronary artery,195,8,FJ2697,0.165,0.0001
+arterial,FJ2699,Posterior interventricular branch of right coronary artery,126,7,FJ2692,0.085,0.0001
+arterial,FJ2700,Posterior interventricular branch of right coronary artery,197,5,FJ2631,0.083,0.0001
+arterial,FJ2714,First posterior ventricular branch of right coronary artery,482,3,FJ2716,0.019,0.0001
+arterial,FJ2715,First posterior ventricular branch of right coronary artery,185,4,FJ2716,0.01,0.0001
+arterial,FJ2716,First posterior ventricular branch of right coronary artery,188,4,FJ2715,0.01,0.0001
+arterial,FJ2717,First posterior ventricular branch of right coronary artery,259,7,FJ2714,0.184,0.0001
+arterial,FJ2718,First posterior ventricular branch of right coronary artery,139,2,FJ2714,0.208,0.0001
+arterial,FJ2719,First posterior ventricular branch of right coronary artery,299,6,FJ2714,0.079,0.0001
+arterial,FJ2720,First posterior ventricular branch of right coronary artery,233,2,FJ2714,0.061,0.0001
+arterial,FJ2721,First posterior ventricular branch of right coronary artery,198,4,FJ2722,0.014,0.0001
+arterial,FJ2722,First posterior ventricular branch of right coronary artery,244,4,FJ2721,0.014,0.0001
+arterial,FJ2723,Trunk of right coronary artery,2255,1,FJ2714,0.071,0.0001
+arterial,FJ2732,Septal branch of anterior interventricular artery,425,21,FJ2641,0.093,0.0001
+arterial,FJ2733,Septal branch of anterior interventricular artery,286,11,FJ2631,0.133,0.0001
+arterial,FJ2734,Septal branch of anterior interventricular artery,254,7,FJ2631,0.203,0.0001
+arterial,FJ2735,First septal branch of right posterior interventricular artery,285,16,FJ2692,0.421,0.0001
+arterial,FJ2736,Second septal branch of right posterior interventricular artery,286,17,FJ2692,0.286,0.0001
+arterial,FJ2737,Trunk of left coronary artery,121,2,FJ2631,0.108,0.0001
+arterial,FJ2881,Left posterior basal segmental artery,878,1,FJ2883,0.106,0.0001
+arterial,FJ2882,Left lateral basal segmental artery,66,7,FJ2922,0.425,0.0001
+arterial,FJ2883,Left anterior basal segmental artery,1292,12,FJ2881,0.106,0.0001
+arterial,FJ2884,Left medial basal segmental artery,698,9,FJ2924,0.193,0.0001
+arterial,FJ2885,Left medial basal segmental artery,276,3,FJ2884,0.311,0.0001
+arterial,FJ2886,Left anterior basal segmental artery,102,6,FJ2887,0.172,0.0001
+arterial,FJ2887,Left anterior basal segmental artery,88,3,FJ2886,0.172,0.0001
+arterial,FJ2888,Left superior segmental artery,332,3,FJ2890,0.075,0.0001
+arterial,FJ2889,Left superior segmental artery,85,6,FJ2888,0.366,0.0001
+arterial,FJ2890,Left superior segmental artery,91,3,FJ2888,0.075,0.0001
+arterial,FJ2891,Left superior segmental artery,224,2,FJ2894,0.163,0.0001
+arterial,FJ2892,Left posterior basal segmental artery,115,5,FJ2881,0.29,0.0001
+arterial,FJ2893,Left superior segmental artery,87,2,FJ2891,0.36,0.0001
+arterial,FJ2894,Left superior segmental artery,242,3,FJ2898,0.141,0.0001
+arterial,FJ2895,Left superior segmental artery,96,2,FJ2894,0.466,0.0001
+arterial,FJ2896,Inferior lingular artery,1111,5,FJ2898,0.162,0.0001
+arterial,FJ2897,Inferior lingular artery,306,10,FJ2896,0.349,0.0001
+arterial,FJ2898,Superior lingular artery,609,6,FJ2900,0.075,0.0001
+arterial,FJ2899,Superior lingular artery,85,7,FJ2898,0.249,0.0001
+arterial,FJ2900,Superior lingular artery,133,2,FJ2898,0.075,0.0001
+arterial,FJ2901,Superior lingular artery,105,1,FJ2900,0.297,0.0001
+arterial,FJ2902,Left anterior segmental artery,400,6,FJ2905,0.149,0.0001
+arterial,FJ2903,Left posterior basal segmental artery,354,5,FJ2914,0.346,0.0001
+arterial,FJ2904,Left anterior segmental artery,127,1,FJ2902,0.231,0.0001
+arterial,FJ2905,Left anterior segmental artery,147,1,FJ2902,0.149,0.0001
+arterial,FJ2906,Left anterior segmental artery,543,5,FJ2908,0.275,0.0001
+arterial,FJ2907,Left anterior segmental artery,131,5,FJ2906,0.466,0.0001
+arterial,FJ2908,Left anterior segmental artery,435,5,FJ2924,0.143,0.0001
+arterial,FJ2909,Left anterior segmental artery,101,5,FJ2908,0.273,0.0001
+arterial,FJ2910,Left anterior segmental artery,146,4,FJ2908,0.361,0.0001
+arterial,FJ2911,Left posterior segmental artery,184,1,FJ2912,0.282,0.0001
+arterial,FJ2912,Left posterior segmental artery,118,4,FJ2911,0.282,0.0001
+arterial,FJ2913,Left posterior segmental artery,125,4,FJ2911,0.398,0.0001
+arterial,FJ2914,Left posterior basal segmental artery,79,4,FJ2903,0.346,0.0001
+arterial,FJ2915,Left apical segmental artery,220,1,FJ2917,0.415,0.0001
+arterial,FJ2916,Left apical segmental artery,121,4,FJ2918,0.178,0.0001
+arterial,FJ2917,Left apical segmental artery,133,4,FJ2915,0.415,0.0001
+arterial,FJ2918,Left apical segmental artery,123,3,FJ2916,0.178,0.0001
+arterial,FJ2919,Left posterior basal segmental artery,330,5,FJ2881,0.238,0.0001
+arterial,FJ2920,Left posterior basal segmental artery,164,6,FJ2919,0.45,0.0001
+arterial,FJ2921,Left lateral basal segmental artery,861,1,FJ2924,0.097,0.0001
+arterial,FJ2922,Left lateral basal segmental artery,397,6,FJ2921,0.229,0.0001
+arterial,FJ2923,Left lateral basal segmental artery,151,3,FJ2921,0.207,0.0001
+arterial,FJ2924,Left pulmonary artery,2727,1,FJ2921,0.097,0.0001
+arterial,FJ2966,Pulmonary trunk,871,31,FJ2924,0.234,0.0001
+arterial,FJ2967,Apical part of right apical segmental artery,234,7,FJ3015,0.325,0.0001
+arterial,FJ2968,Apical part of right posterior segmental artery,88,6,FJ3018,0.159,0.0001
+arterial,FJ2969,Apical part of right posterior segmental artery,100,5,FJ3018,0.292,0.0001
+arterial,FJ2970,Posterior part of right posterior segmental artery,408,6,FJ2971,0.131,0.0001
+arterial,FJ2971,Posterior part of right posterior segmental artery,121,6,FJ2970,0.131,0.0001
+arterial,FJ2972,Posterior part of right posterior segmental artery,167,7,FJ2970,0.171,0.0001
+arterial,FJ2973,Right upper lobar artery,325,9,FJ2974,0.177,0.0001
+arterial,FJ2974,Posterior branch of right anterior segmental artery,165,2,FJ2973,0.177,0.0001
+arterial,FJ2975,Anterior branch of right anterior segmental artery,162,2,FJ2977,0.283,0.0001
+arterial,FJ2976,Anterior branch of right anterior segmental artery,90,5,FJ2975,0.663,0.0001
+arterial,FJ2977,Anterior branch of right anterior segmental artery,125,4,FJ2975,0.283,0.0001
+arterial,FJ2978,Anterior part of right apical segmental artery,167,7,FJ2989,0.134,0.0001
+arterial,FJ2979,Anterior branch of right anterior segmental artery,109,5,FJ2975,0.599,0.0001
+arterial,FJ2980,Posterior branch of right anterior segmental artery,102,5,FJ2974,0.429,0.0001
+arterial,FJ2981,Posterior branch of right anterior segmental artery,263,4,FJ2974,0.208,0.0001
+arterial,FJ2982,Anterior branch of lateral segmental artery,296,6,FJ2990,0.321,0.0001
+arterial,FJ2983,Posterior branch of lateral segmental artery,149,5,FJ2982,0.328,0.0001
+arterial,FJ2984,Posterior branch of lateral segmental artery,68,6,FJ2983,0.54,0.0001
+arterial,FJ2985,Anterior branch of lateral segmental artery,83,8,FJ2982,0.667,0.0001
+arterial,FJ2986,Superior branch of medial segmental artery,76,7,FJ2990,0.623,0.0001
+arterial,FJ2987,Inferior branch of medial segmental artery,89,4,FJ2988,0.871,0.0001
+arterial,FJ2988,Inferior branch of medial segmental artery,130,5,FJ2990,0.182,0.0001
+arterial,FJ2989,Anterior part of right apical segmental artery,368,6,FJ3000,0.111,0.0001
+arterial,FJ2990,Superior branch of medial segmental artery,313,1,FJ2988,0.182,0.0001
+arterial,FJ2991,Lateral branch of right superior segmental artery,366,6,FJ2990,0.378,0.0001
+arterial,FJ2992,Lateral branch of right superior segmental artery,143,8,FJ2993,0.222,0.0001
+arterial,FJ2993,Lateral branch of right superior segmental artery,60,8,FJ2992,0.222,0.0001
+arterial,FJ2994,Medial branch of right superior segmental artery,167,5,FJ2996,0.328,0.0001
+arterial,FJ2995,Medial branch of right superior segmental artery,353,6,FJ2994,0.457,0.0001
+arterial,FJ2996,Medial branch of right superior segmental artery,200,5,FJ2994,0.328,0.0001
+arterial,FJ2997,Superior branch of right superior segmental artery,178,5,FJ2999,0.258,0.0001
+arterial,FJ2998,Superior branch of right superior segmental artery,173,5,FJ2997,0.272,0.0001
+arterial,FJ2999,Superior branch of right superior segmental artery,511,11,FJ2997,0.258,0.0001
+arterial,FJ3000,Anterior part of right apical segmental artery,134,3,FJ2989,0.111,0.0001
+arterial,FJ3001,Lateral branch of right anterior basal segmental artery,241,4,FJ3002,0.509,0.0001
+arterial,FJ3002,Basal branch of right anterior basal segmental artery,109,4,FJ3003,0.256,0.0001
+arterial,FJ3003,Basal branch of right anterior basal segmental artery,232,11,FJ3002,0.256,0.0001
+arterial,FJ3004,Lateral branch of right lateral basal segmental artery,111,2,FJ3005,0.521,0.0001
+arterial,FJ3005,Lateral branch of right lateral basal segmental artery,237,3,FJ3006,0.234,0.0001
+arterial,FJ3006,Lateral branch of right lateral basal segmental artery,730,1,FJ3007,0.206,0.0001
+arterial,FJ3007,Lateral branch of right lateral basal segmental artery,222,7,FJ3006,0.206,0.0001
+arterial,FJ3008,Mediobasal branch of right posterior basal segmental artery,466,4,FJ3013,0.224,0.0001
+arterial,FJ3009,Accessory subsuperior branch of right posterior basal segmental artery,118,5,FJ3010,0.336,0.0001
+arterial,FJ3010,Accessory subsuperior branch of right posterior basal segmental artery,75,8,FJ3009,0.336,0.0001
+arterial,FJ3011,Anterior part of right apical segmental artery,130,7,FJ2978,0.224,0.0001
+arterial,FJ3012,Mediobasal branch of right posterior basal segmental artery,71,8,FJ3008,0.382,0.0001
+arterial,FJ3013,Laterobasal branch of right posterior basal segmental artery,841,6,FJ3014,0.129,0.0001
+arterial,FJ3014,Laterobasal branch of right posterior basal segmental artery,376,5,FJ3013,0.129,0.0001
+arterial,FJ3015,Apical part of right apical segmental artery,101,4,FJ2967,0.325,0.0001
+arterial,FJ3016,Apical part of right apical segmental artery,517,7,FJ3017,0.18,0.0001
+arterial,FJ3017,Apical part of right apical segmental artery,148,7,FJ3016,0.18,0.0001
+arterial,FJ3018,Apical part of right posterior segmental artery,498,4,FJ2968,0.159,0.0001
+arterial,FJ3019,Right pulmonary artery,341,1,FJ3008,0.254,0.0001
+arterial,FJ3075,Anterior inferior segmental hepatic artery,1244,32,FJ1924,0.035,0.0001
+arterial,FJ3076,Anterior superior segmental hepatic artery,459,1,FJ3117,0.016,0.0001
+arterial,FJ3077,Caudate lobe branch of left hepatic artery,250,2,FJ3095,0.212,0.0001
+arterial,FJ3078,Common hepatic artery,184,1,FJ3081,0.092,0.0001
+arterial,FJ3081,Hepatic artery proper,181,1,FJ3078,0.092,0.0001
+arterial,FJ3091,Lateral superior segmental hepatic artery,341,2,FJ3106,0.083,0.0001
+arterial,FJ3092,Lateral inferior segmental hepatic artery,364,1,FJ3093,0.058,0.0001
+arterial,FJ3093,Lateral superior segmental hepatic artery,460,6,FJ3092,0.058,0.0001
+arterial,FJ3095,Trunk of left hepatic artery,666,1,FJ3117,0.069,0.0001
+arterial,FJ3106,Medial inferior segmental hepatic artery,425,3,FJ3091,0.083,0.0001
+arterial,FJ3107,Medial superior segmental hepatic artery,496,17,FJ1874,0.0,0.0001
+arterial,FJ3114,Posterior inferior segmental hepatic artery,479,4,FJ3117,0.07,0.0001
+arterial,FJ3115,Posterior superior segmental hepatic artery,1037,9,FJ1916,0.0,0.0001
+arterial,FJ3116,Posterior superior segmental hepatic artery,631,23,FJ1924,0.0,0.0001
+arterial,FJ3117,Trunk of right hepatic artery,223,1,FJ3076,0.016,0.0001
+arterial,FJ3399,Ascending branch of left colic artery,329,3,FJ2025,0.0,0.0001
+arterial,FJ3401,Anterior inferior pancreaticoduodenal artery,218,3,FJ3546,0.099,0.0001
+arterial,FJ3406,Anterior cecal artery,97,1,FJ2011,0.243,0.0001
+arterial,FJ3409,Anterior superior pancreaticoduodenal artery,287,6,FJ3596,0.117,0.0001
+arterial,FJ3410,Appendicular artery,733,39,FJ1928,0.073,0.0001
+arterial,FJ3411,Arch of aorta,381,2,FJ3427,0.117,0.0001
+arterial,FJ3413,Ascending aorta,229,3,FJ2924,0.349,0.0001
+arterial,FJ3414,Ascending branch of inferior branch of ileocolic artery,262,1,FJ2025,0.214,0.0001
+arterial,FJ3417,Brachiocephalic artery,160,4,FJ3564,0.494,0.0001
+arterial,FJ3418,Bronchial branch of arch of aorta,794,19,FJ3411,1.125,0.0001
+arterial,FJ3419,Caudal pancreatic artery,642,42,FJ3444,0.018,0.0001
+arterial,FJ3420,Splenic artery,599,97,FJ3640,0.893,0.0001
+arterial,FJ3421,Celiac trunk,133,1,FJ1846,0.0,0.0001
+arterial,FJ3427,Descending aorta,2351,2,FJ1932,0.058,0.0001
+arterial,FJ3428,Descending branch of left colic artery,297,1,FJ3534,0.111,0.0001
+arterial,FJ3430,Dorsal pancreatic artery,687,2,FJ3444,0.032,0.0001
+arterial,FJ3431,Set of oesophageal branches of thoracic aorta,925,12,FJ1931,0.516,0.0001
+arterial,FJ3432,Trunk of gastroduodenal artery,119,1,FJ3596,0.075,0.0001
+arterial,FJ3433,Great pancreatic artery,144,1,FJ3419,0.058,0.0001
+arterial,FJ3437,Ileal artery,134,6,FJ1928,0.035,0.0001
+arterial,FJ3439,Ileocolic artery,136,2,FJ3437,0.038,0.0001
+arterial,FJ3442,Inferior mesenteric artery,299,5,FJ3656,0.08,0.0001
+arterial,FJ3444,Inferior pancreatic artery,500,3,FJ3419,0.018,0.0001
+arterial,FJ3446,Inferior pancreaticoduodenal artery,154,1,FJ3401,0.125,0.0001
+arterial,FJ3458,Anterior division of left renal artery,736,1,FJ3460,0.046,0.0001
+arterial,FJ3459,Anterior division of left renal artery,310,2,FJ3463,0.161,0.0001
+arterial,FJ3460,Anterior division of left renal artery,392,8,FJ3458,0.046,0.0001
+arterial,FJ3461,Anterior division of left renal artery,2917,38,FJ3462,0.011,0.0001
+arterial,FJ3462,Anterior division of left renal artery,758,1,FJ3461,0.011,0.0001
+arterial,FJ3463,Anterior division of left renal artery,1471,2,FJ3461,0.026,0.0001
+arterial,FJ3464,Left common iliac artery,128,1,FJ3636,0.191,0.0001
+arterial,FJ3466,Left external iliac artery,236,1,FJ3464,0.239,0.0
+arterial,FJ3467,Left inferior suprarenal artery,810,58,FJ2046,0.579,0.0001
+arterial,FJ3468,Left internal iliac artery,194,5,FJ3466,0.59,0.0
+arterial,FJ3472,Left middle suprarenal artery,540,47,FJ1977,0.749,0.0001
+arterial,FJ3473,Posterior division of left renal artery,288,23,FJ3474,0.104,0.0001
+arterial,FJ3474,Posterior division of left renal artery,174,9,FJ3473,0.104,0.0001
+arterial,FJ3475,Posterior division of left renal artery,244,1,FJ3463,0.072,0.0001
+arterial,FJ3476,Trunk of left renal artery,132,1,FJ2046,0.151,0.0001
+arterial,FJ3479,Left subclavian artery,362,3,FJ1972,0.23,0.0001
+arterial,FJ3481,Ureteric segment of left renal artery,868,12,FJ3473,1.077,0.0001
+arterial,FJ3483,Left common carotid artery,126,3,ZA-left-common-carotid-artery-cervical-segment,0.32,0.0001
+arterial,FJ3494,Left colic artery,131,6,FJ3399,0.06,0.0001
+arterial,FJ3496,Left dorsal artery of penis,2867,22,FJ3497,0.092,0.0
+arterial,FJ3497,Left dorsal artery of penis,758,2,FJ3496,0.092,0.0
+arterial,FJ3499,Left gastric artery,578,3,FJ3594,0.054,0.0001
+arterial,FJ3501,Left gastro-epiploic artery,1232,2,FJ3596,0.001,0.0001
+arterial,FJ3511,Left inferior epigastric artery,3414,1,FJ2074,3.753,0.0001
+arterial,FJ3514,Left inferior phrenic artery,594,10,FJ3516,0.137,0.0001
+arterial,FJ3515,Left inferior phrenic artery,603,16,FJ3519,0.143,0.0001
+arterial,FJ3516,Left inferior phrenic artery,305,13,FJ3514,0.137,0.0001
+arterial,FJ3517,Left inferior phrenic artery,338,18,FJ3515,0.162,0.0001
+arterial,FJ3518,Left inferior phrenic artery,496,17,FJ3520,0.085,0.0001
+arterial,FJ3519,Left inferior phrenic artery,233,8,FJ3515,0.143,0.0001
+arterial,FJ3520,Left inferior phrenic artery,190,11,FJ3518,0.085,0.0001
+arterial,FJ3529,Left superficial epigastric artery,1391,7,FJ3466,0.37,0.0001
+arterial,FJ3532,Left testicular artery,6233,1,FJ3466,0.277,0.0001
+arterial,FJ3534,Marginal artery of colon,1361,20,FJ2025,0.0,0.0001
+arterial,FJ3542,Middle colic artery,944,5,FJ3399,0.091,0.0001
+arterial,FJ3544,Splenic artery,2325,107,FJ3640,0.347,0.0001
+arterial,FJ3546,Posterior inferior pancreaticoduodenal artery,246,6,FJ3557,0.033,0.0001
+arterial,FJ3553,Posterior cecal artery,132,23,FJ3644,0.291,0.0
+arterial,FJ3557,Posterior superior pancreaticoduodenal artery,278,5,FJ3546,0.033,0.0001
+arterial,FJ3558,Anterior division of right renal artery,570,4,FJ3562,0.038,0.0001
+arterial,FJ3559,Anterior division of right renal artery,372,1,FJ3562,0.046,0.0001
+arterial,FJ3560,Anterior division of right renal artery,346,1,FJ3563,0.041,0.0001
+arterial,FJ3561,Anterior division of right renal artery,355,4,FJ3563,0.075,0.0001
+arterial,FJ3562,Anterior division of right renal artery,745,6,FJ3558,0.038,0.0001
+arterial,FJ3563,Anterior division of right renal artery,2995,25,FJ3560,0.041,0.0001
+arterial,FJ3564,Right common carotid artery,448,1,ZA-right-common-carotid-artery-cervical-segment,0.19,0.0001
+arterial,FJ3565,Right common iliac artery,117,1,FJ3567,0.152,0.0001
+arterial,FJ3567,Right external iliac artery,214,1,FJ3565,0.152,0.0
+arterial,FJ3569,Right internal iliac artery,201,5,FJ3567,0.77,0.0
+arterial,FJ3573,Posterior division of right renal artery,297,2,FJ3574,0.045,0.0001
+arterial,FJ3574,Posterior division of right renal artery,253,2,FJ3573,0.045,0.0001
+arterial,FJ3575,Posterior division of right renal artery,994,9,FJ3573,0.09,0.0001
+arterial,FJ3576,Trunk of right renal artery,145,1,FJ2038,0.107,0.0001
+arterial,FJ3579,Right subclavian artery,247,1,FJ2268,0.197,0.0001
+arterial,FJ3581,Ureteric segment of right renal artery,280,1,FJ3582,0.077,0.0001
+arterial,FJ3582,Ureteric segment of right renal artery,365,2,FJ3581,0.077,0.0001
+arterial,FJ3584,Right inferior suprarenal artery,606,27,FJ3575,0.527,0.0001
+arterial,FJ3586,Right middle suprarenal artery,625,61,FJ3584,0.78,0.0001
+arterial,FJ3590,Right colic artery,744,28,FJ3542,0.165,0.0001
+arterial,FJ3592,Right dorsal artery of penis,2838,13,FJ3593,0.133,0.0
+arterial,FJ3593,Right dorsal artery of penis,792,1,FJ3592,0.133,0.0
+arterial,FJ3594,Right gastric artery,267,3,FJ3499,0.054,0.0001
+arterial,FJ3596,Right gastro-epiploic artery,1890,3,FJ3501,0.001,0.0001
+arterial,FJ3604,Right inferior epigastric artery,3446,1,FJ3567,2.554,0.0001
+arterial,FJ3614,Right superficial epigastric artery,1565,12,FJ3567,0.481,0.0001
+arterial,FJ3617,Right testicular artery,6497,1,FJ1932,0.316,0.0001
+arterial,FJ3619,Right inferior phrenic artery,599,15,FJ3620,0.18,0.0001
+arterial,FJ3620,Right inferior phrenic artery,580,17,FJ3624,0.142,0.0001
+arterial,FJ3621,Right inferior phrenic artery,356,11,FJ3623,0.285,0.0001
+arterial,FJ3622,Right inferior phrenic artery,322,13,FJ3620,0.522,0.0001
+arterial,FJ3623,Right inferior phrenic artery,215,8,FJ3621,0.285,0.0001
+arterial,FJ3624,Right inferior phrenic artery,472,27,FJ3626,0.111,0.0001
+arterial,FJ3625,Right inferior phrenic artery,343,21,FJ3620,0.164,0.0001
+arterial,FJ3626,Right inferior phrenic artery,302,20,FJ3624,0.111,0.0001
+arterial,FJ3632,Lumbar artery,6183,11,FJ3476,0.152,0.0001
+arterial,FJ3636,Lumbar artery,6330,4,FJ3464,0.191,0.0001
+arterial,FJ3638,Sigmoid artery,1222,27,FJ3656,0.071,0.0001
+arterial,FJ3640,Splenic artery,1273,34,FJ3501,0.211,0.0001
+arterial,FJ3644,Trunk of superior mesenteric artery,782,1,FJ2011,0.05,0.0001
+arterial,FJ3656,Superior rectal artery,260,3,FJ3638,0.071,0.0
+arterial,ZA-left-common-carotid-artery-cervical-segment,Left common carotid artery (cervical segment),204,1,FJ3483,0.32,
+arterial,ZA-left-internal-carotid-artery-cervical-segment,Left internal carotid artery (cervical segment),359,1,FJ1682M,0.096,
+arterial,ZA-left-vertebral-artery-cervical-segment,Left vertebral artery (cervical segment),500,1,FJ1725M,0.104,
+arterial,ZA-right-common-carotid-artery-cervical-segment,Right common carotid artery (cervical segment),180,1,ZA-right-internal-carotid-artery-cervical-segment,0.067,
+arterial,ZA-right-internal-carotid-artery-cervical-segment,Right internal carotid artery (cervical segment),359,1,ZA-right-common-carotid-artery-cervical-segment,0.067,
+arterial,ZA-right-vertebral-artery-cervical-segment,Right vertebral artery (cervical segment),500,1,FJ1725,0.114,
+arterial,ZA-right-ascending-pharyngeal-artery,Right ascending pharyngeal artery,2184,2,ZA-right-facial-artery,0.512,
+arterial,ZA-left-ascending-pharyngeal-artery,Left ascending pharyngeal artery,2184,2,ZA-left-facial-artery,0.512,
+arterial,ZA-right-superior-labial-artery,Right superior labial artery,588,1,ZA-right-facial-artery,0.163,
+arterial,ZA-left-superior-labial-artery,Left superior labial artery,588,1,ZA-left-facial-artery,0.163,
+arterial,ZA-right-facial-artery,Right facial artery,1308,1,ZA-right-angular-artery,0.058,
+arterial,ZA-right-angular-artery,Right angular artery,5988,7,ZA-right-facial-artery,0.058,
+arterial,ZA-right-inferior-labial-artery,Right inferior labial artery,1164,1,ZA-right-facial-artery,0.147,
+arterial,ZA-right-submental-artery,Right submental artery,2196,3,ZA-right-facial-artery,0.138,
+arterial,ZA-left-facial-artery,Left facial artery,1308,1,ZA-left-angular-artery,0.058,
+arterial,ZA-left-angular-artery,Left angular artery,5988,7,ZA-left-facial-artery,0.058,
+arterial,ZA-left-inferior-labial-artery,Left inferior labial artery,1164,1,ZA-left-facial-artery,0.147,
+arterial,ZA-left-submental-artery,Left submental artery,2196,3,ZA-left-facial-artery,0.138,
+arterial,ZA-right-occipital-artery,Right occipital artery,6876,9,FJ1729,0.078,
+arterial,ZA-left-occipital-artery,Left occipital artery,6876,9,FJ1729M,0.078,
+arterial,ZA-right-superficial-temporal-artery,Right superficial temporal artery,13272,14,FJ1666,0.051,
+arterial,ZA-right-frontal-branch-of-superficial-temporal-artery,Right frontal branch of superficial temporal artery,2316,1,ZA-right-superficial-temporal-artery,0.067,
+arterial,ZA-left-superficial-temporal-artery,Left superficial temporal artery,13272,14,FJ1666M,0.051,
+arterial,ZA-left-transverse-facial-artery,Left transverse facial artery,2028,1,ZA-left-angular-artery,0.067,
+arterial,ZA-left-frontal-branch-of-superficial-temporal-artery,Left frontal branch of superficial temporal artery,2316,1,ZA-left-superficial-temporal-artery,0.067,
+arterial,ZA-left-mental-branch-of-inferior-alveolar-artery,Left mental branch of inferior alveolar artery,600,2,ZA-left-inferior-alveolar-artery,0.042,
+arterial,ZA-right-inferior-alveolar-artery,Right inferior alveolar artery,2604,1,ZA-right-mental-branch-of-inferior-alveolar-artery,0.042,
+arterial,ZA-right-mylohyoid-branch-of-inferior-alveolar-artery,Right mylohyoid branch of inferior alveolar artery,1620,3,ZA-right-inferior-alveolar-artery,0.071,
+arterial,ZA-right-mental-branch-of-inferior-alveolar-artery,Right mental branch of inferior alveolar artery,600,2,ZA-right-inferior-alveolar-artery,0.042,
+arterial,ZA-left-inferior-alveolar-artery,Left inferior alveolar artery,2604,1,ZA-left-mental-branch-of-inferior-alveolar-artery,0.042,
+arterial,ZA-left-mylohyoid-branch-of-inferior-alveolar-artery,Left mylohyoid branch of inferior alveolar artery,1620,3,ZA-left-inferior-alveolar-artery,0.071,
+arterial,ZA-right-middle-meningeal-artery,Right middle meningeal artery,732,1,ZA-right-maxillary-artery,0.163,
+arterial,ZA-right-accessory-branch-of-middle-meningeal-artery,Right accessory branch of middle meningeal artery,732,1,ZA-right-maxillary-artery,0.191,
+arterial,ZA-left-middle-meningeal-artery,Left middle meningeal artery,732,1,ZA-left-maxillary-artery,0.163,
+arterial,ZA-left-accessory-branch-of-middle-meningeal-artery,Left accessory branch of middle meningeal artery,732,1,ZA-left-maxillary-artery,0.191,
+arterial,ZA-right-posterior-deep-temporal-artery,Right posterior deep temporal artery,1908,3,ZA-right-maxillary-artery,0.217,
+arterial,ZA-left-posterior-deep-temporal-artery,Left posterior deep temporal artery,1908,3,ZA-left-maxillary-artery,0.217,
+arterial,ZA-right-posterior-superior-alveolar-artery,Right posterior superior alveolar artery,1308,1,ZA-right-anterior-deep-temporal-artery,0.062,
+arterial,ZA-left-posterior-superior-alveolar-artery,Left posterior superior alveolar artery,1308,1,ZA-left-anterior-deep-temporal-artery,0.062,
+arterial,ZA-right-artery-of-pterygoid-canal,Right artery of pterygoid canal,732,1,ZA-right-descending-palatine-artery,0.078,
+arterial,ZA-left-artery-of-pterygoid-canal,Left artery of pterygoid canal,732,1,ZA-left-descending-palatine-artery,0.078,
+arterial,ZA-right-maxillary-artery,Right maxillary artery,4860,9,ZA-right-infra-orbital-artery,0.074,
+arterial,ZA-right-anterior-deep-temporal-artery,Right anterior deep temporal artery,2052,3,ZA-right-buccal-artery,0.03,
+arterial,ZA-left-maxillary-artery,Left maxillary artery,4860,9,ZA-left-infra-orbital-artery,0.074,
+arterial,ZA-left-anterior-deep-temporal-artery,Left anterior deep temporal artery,2052,3,ZA-left-buccal-artery,0.03,
+arterial,ZA-right-external-carotid-artery,Right external carotid artery,876,1,FJ1682,0.099,
+arterial,ZA-left-external-carotid-artery,Left external carotid artery,876,1,FJ1682M,0.099,
+arterial,ZA-right-buccal-artery,Right buccal artery,732,1,ZA-right-anterior-deep-temporal-artery,0.03,
+arterial,ZA-left-buccal-artery,Left buccal artery,732,1,ZA-left-anterior-deep-temporal-artery,0.03,
+arterial,ZA-right-descending-palatine-artery,Right descending palatine artery,1740,1,ZA-right-greater-palatine-artery,0.067,
+arterial,ZA-right-infra-orbital-artery,Right infra-orbital artery,588,1,ZA-right-maxillary-artery,0.074,
+arterial,ZA-left-infra-orbital-artery,Left infra-orbital artery,588,1,ZA-left-maxillary-artery,0.074,
+arterial,ZA-left-greater-palatine-artery,Left greater palatine artery,1020,1,ZA-left-descending-palatine-artery,0.067,
+arterial,ZA-right-greater-palatine-artery,Right greater palatine artery,1020,1,ZA-right-descending-palatine-artery,0.067,
+arterial,ZA-right-transverse-facial-artery,Right transverse facial artery,2028,1,ZA-right-angular-artery,0.067,
+arterial,ZA-left-descending-palatine-artery,Left descending palatine artery,1740,1,ZA-left-greater-palatine-artery,0.067,
+venous,FJ1853,Hepatic portal vein,1793,1,FJ3082,0.0,0.0001
+venous,FJ1858,Hepatovenous segment IX,5687,100,FJ2409,0.003,0.0001
+venous,FJ1867,Tributary of middle hepatic vein,613,1,FJ3083,0.343,0.0001
+venous,FJ1893,Left portal vein,786,8,FJ3126,0.002,0.0001
+venous,FJ1913,Right portal vein,1910,16,FJ3074,0.0,0.0001
+venous,FJ1914,Caudate lobe branch of right portal vein,180,1,FJ3113,0.013,0.0001
+venous,FJ1981,Accessory hemiazygos vein,2268,1,FJ1985,0.128,0.0001
+venous,FJ1985,Set of anterior intercostal veins,19220,37,FJ1986,0.03,0.0001
+venous,FJ1986,Left superior intercostal vein,396,1,FJ1985,0.03,0.0001
+venous,FJ1987,Left subcostal vein,521,2,FJ3434,0.321,0.0001
+venous,FJ1988,Left musculophrenic vein,1620,1,FJ1985,0.146,0.0001
+venous,FJ1991,Right superior intercostal vein,562,1,FJ1994,0.044,0.0001
+venous,FJ1993,Right internal thoracic vein,1557,1,FJ1996,0.049,0.0001
+venous,FJ1994,Set of anterior intercostal veins,19693,23,FJ1991,0.044,0.0001
+venous,FJ1995,Right subcostal vein,656,1,FJ3493,0.182,0.0001
+venous,FJ1996,Right musculophrenic vein,1622,1,FJ1993,0.049,0.0001
+venous,FJ2056,Deep dorsal vein of penis,1228,8,FJ3426,0.002,0.0
+venous,FJ2059,Dorsal venous arch of left foot,947,1,FJ2186,0.047,0.0
+venous,FJ2060,Dorsal venous arch of left foot,334,2,FJ2191,0.09,0.0
+venous,FJ2061,Dorsal venous arch of right foot,948,1,FJ2199,0.062,0.0
+venous,FJ2062,Dorsal venous arch of right foot,341,1,FJ2145,0.055,0.0
+venous,FJ2097,Left anterior tibial vein,1435,4,FJ2125,0.038,0.0
+venous,FJ2099,Left deep femoral vein,3171,1,FJ2102,0.136,0.0
+venous,FJ2100,Set of perforating veins,698,4,FJ2191,0.09,0.0
+venous,FJ2102,Left femoral vein,332,1,FJ2099,0.136,0.0
+venous,FJ2103,Left great saphenous vein,15199,25,FJ2186,0.029,0.0
+venous,FJ2107,Left genicular vein,965,2,FJ2117,0.147,0.0
+venous,FJ2108,Left genicular vein,1118,1,FJ2097,0.061,0.0
+venous,FJ2113,Tributary of plantar venous arch,453,1,FJ2128,0.0,0.0
+venous,FJ2115,Tributary of plantar venous arch,413,5,FJ2128,0.018,0.0
+venous,FJ2117,Left popliteal vein,8433,12,FJ2183,0.029,0.0
+venous,FJ2118,Left posterior tibial vein,6982,10,FJ2115,0.076,0.0
+venous,FJ2119,Set of perforating veins,1087,28,FJ2186,0.112,0.0
+venous,FJ2120,Set of plantar digital veins,4054,22,FJ2128,0.008,0.0
+venous,FJ2121,Left small saphenous vein,8170,1,FJ2059,0.122,0.0
+venous,FJ2122,Left superficial epigastric vein,833,7,FJ3530,0.0,0.0001
+venous,FJ2124,Left genicular vein,1186,4,FJ2097,0.069,0.0
+venous,FJ2125,Left genicular vein,851,4,FJ2097,0.038,0.0
+venous,FJ2128,Plantar venous arch of left foot,605,1,FJ2113,0.0,0.0
+venous,FJ2129,Plantar venous arch of right foot,621,1,FJ2160,0.0,0.0
+venous,FJ2132,Right anterior tibial vein,1427,1,FJ2182,0.051,0.0
+venous,FJ2135,Right deep femoral vein,3175,1,FJ2202,0.066,0.0
+venous,FJ2138,Set of perforating veins,733,5,FJ2199,0.081,0.0
+venous,FJ2144,Right femoral vein,336,1,FJ2145,0.131,0.0
+venous,FJ2145,Right great saphenous vein,15163,17,FJ2199,0.052,0.0
+venous,FJ2151,Right genicular vein,987,4,FJ2132,0.094,0.0
+venous,FJ2153,Right genicular vein,1117,1,FJ2132,0.055,0.0
+venous,FJ2160,Tributary of plantar venous arch,470,1,FJ2129,0.0,0.0
+venous,FJ2165,Tributary of plantar venous arch,407,3,FJ2129,0.004,0.0
+venous,FJ2171,Right popliteal vein,8505,16,FJ2193,0.018,0.0
+venous,FJ2173,Right posterior tibial vein,6983,20,FJ2193,0.058,0.0
+venous,FJ2174,Set of perforating veins,1120,31,FJ2199,0.103,0.0
+venous,FJ2175,Set of plantar digital veins,3940,25,FJ2129,0.002,0.0
+venous,FJ2176,Right small saphenous vein,8171,2,FJ2061,0.102,0.0
+venous,FJ2178,Right superficial epigastric vein,832,5,FJ3615,0.0,0.0001
+venous,FJ2181,Right genicular vein,1168,2,FJ2132,0.093,0.0
+venous,FJ2182,Right genicular vein,872,7,FJ2132,0.051,0.0
+venous,FJ2183,Left anterior tibial vein,6399,1,FJ2117,0.029,0.0
+venous,FJ2184,Left fibular vein,312,2,FJ2187,0.156,0.0
+venous,FJ2185,Set of dorsal digital veins,2703,21,FJ2186,0.039,0.0
+venous,FJ2186,Dorsal metacarpal vein,2161,5,FJ2103,0.029,0.0
+venous,FJ2187,Left fibular vein,5430,14,FJ2118,0.119,0.0
+venous,FJ2188,Left lateral circumflex femoral vein,1513,3,FJ2099,0.181,0.0
+venous,FJ2189,Left medial circumflex femoral vein,577,1,FJ2099,0.142,0.0
+venous,FJ2190,Right fibular vein,632,4,FJ2099,0.218,0.0
+venous,FJ2191,Plantar metatarsal vein,1953,15,FJ2120,0.017,0.0
+venous,FJ2192,Set of perforating veins,640,4,FJ2135,0.181,0.0
+venous,FJ2193,Right anterior tibial vein,6383,2,FJ2171,0.018,0.0
+venous,FJ2194,Right fibular vein,323,2,FJ2173,0.096,0.0
+venous,FJ2198,Set of dorsal digital veins,2707,22,FJ2199,0.019,0.0
+venous,FJ2199,Dorsal metacarpal vein,2157,5,FJ2198,0.019,0.0
+venous,FJ2200,Right fibular vein,5405,18,FJ2194,0.142,0.0
+venous,FJ2201,Right lateral circumflex femoral vein,1506,3,FJ2135,0.235,0.0
+venous,FJ2202,Right medial circumflex femoral vein,583,1,FJ2135,0.066,0.0
+venous,FJ2207,Plantar metatarsal vein,1923,17,FJ2175,0.018,0.0
+venous,FJ2208,Superficial dorsal vein of penis,743,1,FJ3637,0.048,0.0
+venous,FJ2213,Left anterior circumflex humeral vein,1554,7,FJ2217,0.236,0.0001
+venous,FJ2217,Left axillary vein,1089,2,FJ2218,0.092,0.0001
+venous,FJ2218,Left basilic vein,9177,3,FJ2228,0.061,0.0001
+venous,FJ2220,Left cephalic vein,11505,6,FJ2228,0.033,0.0001
+venous,FJ2222,Left circumflex scapular vein,492,2,FJ2250,0.04,0.0001
+venous,FJ2228,Dorsal venous network of left hand,2157,2,FJ2220,0.033,0.0
+venous,FJ2229,Left deep palmar venous arch,992,2,FJ2320,0.048,0.0
+venous,FJ2233,Left lateral thoracic vein,1823,1,FJ2217,0.241,0.0001
+venous,FJ2234,Left median antebrachial vein,2685,4,FJ2260,0.038,0.0001
+venous,FJ2235,Left median cubital vein,1253,1,FJ2220,0.093,0.0001
+venous,FJ2238,Left palmar metacarpal vein,324,4,FJ2323,0.041,0.0
+venous,FJ2244,Left radial vein,2515,7,FJ2320,0.065,0.0001
+venous,FJ2247,Left subscapular vein,262,1,FJ2254,0.052,0.0001
+venous,FJ2249,Left superficial palmar venous arch,1236,1,FJ2320,0.005,0.0
+venous,FJ2250,Left suprascapular vein,998,1,FJ2222,0.04,0.0001
+venous,FJ2254,Left thoracodorsal vein,846,1,FJ2247,0.052,0.0001
+venous,FJ2260,Left ulnar vein,2962,1,FJ2249,0.027,0.0001
+venous,FJ2265,Right anterior circumflex humeral vein,1577,13,FJ2269,0.29,0.0001
+venous,FJ2269,Right axillary vein,1112,2,FJ3587,0.074,0.0001
+venous,FJ2270,Right basilic vein,9080,2,FJ2280,0.057,0.0001
+venous,FJ2272,Right cephalic vein,11381,10,FJ2280,0.027,0.0001
+venous,FJ2274,Right circumflex scapular vein,505,3,FJ2302,0.024,0.0001
+venous,FJ2280,Dorsal venous network of right hand,2187,5,FJ2272,0.027,0.0
+venous,FJ2281,Right deep palmar venous arch,1012,1,FJ2350,0.062,0.0
+venous,FJ2285,Right lateral thoracic vein,1830,2,FJ2269,0.13,0.0001
+venous,FJ2286,Right median antebrachial vein,2716,3,FJ2312,0.014,0.0001
+venous,FJ2287,Right median cubital vein,1253,1,FJ2272,0.09,0.0001
+venous,FJ2290,Right palmar metacarpal vein,315,1,FJ2281,0.08,0.0
+venous,FJ2296,Right radial vein,2713,14,FJ2350,0.031,0.0001
+venous,FJ2299,Right subscapular vein,265,1,FJ2306,0.04,0.0001
+venous,FJ2301,Right superficial palmar venous arch,1256,2,FJ2350,0.026,0.0
+venous,FJ2302,Right suprascapular vein,1003,1,FJ2274,0.024,0.0001
+venous,FJ2306,Right thoracodorsal vein,853,1,FJ2299,0.04,0.0001
+venous,FJ2312,Right ulnar vein,3043,1,FJ2286,0.014,0.0001
+venous,FJ2313,Left medial brachial vein,1454,1,FJ2244,0.081,0.0001
+venous,FJ2319,Proper palmar digital vein of left little finger,1068,5,FJ2324,0.033,0.0
+venous,FJ2320,Left palmar metacarpal vein,629,1,FJ2249,0.005,0.0
+venous,FJ2321,Proper palmar digital vein of left little finger,474,5,FJ2249,0.093,0.0
+venous,FJ2322,Common palmar digital vein,280,4,FJ2329,0.018,0.0
+venous,FJ2323,Left palmar metacarpal vein,386,3,FJ2238,0.041,0.0
+venous,FJ2324,Proper palmar digital vein of left index finger,307,1,FJ2319,0.033,0.0
+venous,FJ2325,Proper palmar digital vein of left index finger,438,2,FJ2322,0.053,0.0
+venous,FJ2326,Proper palmar digital vein of left middle finger,394,1,FJ2325,0.06,0.0
+venous,FJ2327,Proper palmar digital vein of left ring finger,392,2,FJ2340,0.001,0.0
+venous,FJ2328,Proper palmar digital vein of left ring finger,389,1,FJ2329,0.007,0.0
+venous,FJ2329,Proper palmar digital vein of left little finger,305,1,FJ2328,0.007,0.0
+venous,FJ2340,Proper palmar digital vein of left middle finger,447,2,FJ2327,0.001,0.0
+venous,FJ2341,Right medial brachial vein,1337,7,FJ2296,0.046,0.0001
+venous,FJ2349,Proper palmar digital vein of right little finger,1080,7,FJ2352,0.018,0.0
+venous,FJ2350,Right palmar metacarpal vein,624,1,FJ2301,0.026,0.0
+venous,FJ2351,Proper palmar digital vein of right little finger,479,3,FJ2301,0.087,0.0
+venous,FJ2352,Common palmar digital vein,294,5,FJ2349,0.018,0.0
+venous,FJ2353,Right palmar metacarpal vein,377,1,FJ2290,0.099,0.0
+venous,FJ2354,Proper palmar digital vein of right index finger,340,9,FJ2349,0.038,0.0
+venous,FJ2355,Proper palmar digital vein of right index finger,444,2,FJ2352,0.045,0.0
+venous,FJ2356,Proper palmar digital vein of right middle finger,392,1,FJ2355,0.054,0.0
+venous,FJ2357,Proper palmar digital vein of right middle finger,455,2,FJ2358,0.005,0.0
+venous,FJ2358,Proper palmar digital vein of right ring finger,372,1,FJ2357,0.005,0.0
+venous,FJ2359,Proper palmar digital vein of right ring finger,389,1,FJ2360,0.002,0.0
+venous,FJ2360,Proper palmar digital vein of right little finger,302,1,FJ2359,0.002,0.0
+venous,FJ2404,Left portal vein,4965,136,FJ3083,0.072,0.0001
+venous,FJ2405,Right portal vein,2605,120,FJ2404,0.086,0.0001
+venous,FJ2409,Hepatovenous segment VII,5091,100,FJ1858,0.003,0.0001
+venous,FJ2414,Middle hepatic vein,1191,1,FJ2821,0.123,0.0001
+venous,FJ2415,Left hepatic vein,803,4,FJ3126,0.243,0.0001
+venous,FJ2416,Right hepatic vein,2510,95,FJ2824,0.067,0.0001
+venous,FJ2655,Coronary sinus,331,3,FJ2656,0.16,0.0001
+venous,FJ2656,Great cardiac vein,434,3,FJ2655,0.16,0.0001
+venous,FJ2657,Anterior interventricular vein,237,2,FJ2665,0.29,0.0001
+venous,FJ2658,Anterior interventricular vein,268,3,FJ2665,0.311,0.0001
+venous,FJ2659,Anterior interventricular vein,399,6,FJ2660,0.053,0.0001
+venous,FJ2660,Anterior interventricular vein,182,2,FJ2659,0.053,0.0001
+venous,FJ2661,Anterior interventricular vein,266,3,FJ2665,0.199,0.0001
+venous,FJ2662,Anterior interventricular vein,126,1,FJ2663,0.106,0.0001
+venous,FJ2663,Anterior interventricular vein,183,3,FJ2662,0.106,0.0001
+venous,FJ2664,Anterior interventricular vein,137,4,FJ2663,0.106,0.0001
+venous,FJ2665,Anterior interventricular vein,426,4,FJ2659,0.176,0.0001
+venous,FJ2678,Middle cardiac vein,450,4,FJ2682,0.083,0.0001
+venous,FJ2679,Middle cardiac vein,184,6,FJ2690,0.024,0.0001
+venous,FJ2680,Middle cardiac vein,331,7,FJ2678,0.275,0.0001
+venous,FJ2681,Middle cardiac vein,210,14,FJ2665,0.207,0.0001
+venous,FJ2682,Middle cardiac vein,365,30,FJ2678,0.083,0.0001
+venous,FJ2683,Middle cardiac vein,178,12,FJ2678,0.198,0.0001
+venous,FJ2684,Middle cardiac vein,192,2,FJ2686,0.014,0.0001
+venous,FJ2685,Middle cardiac vein,171,3,FJ2684,0.023,0.0001
+venous,FJ2686,Middle cardiac vein,220,3,FJ2684,0.014,0.0001
+venous,FJ2687,Middle cardiac vein,493,12,FJ2688,0.147,0.0001
+venous,FJ2688,Middle cardiac vein,313,19,FJ2687,0.147,0.0001
+venous,FJ2689,Middle cardiac vein,172,2,FJ2691,0.071,0.0001
+venous,FJ2690,Middle cardiac vein,232,2,FJ2679,0.024,0.0001
+venous,FJ2691,Middle cardiac vein,125,3,FJ2689,0.071,0.0001
+venous,FJ2701,Posterior vein of left ventricle,497,3,FJ2713,0.02,0.0001
+venous,FJ2702,Posterior vein of left ventricle,229,8,FJ2701,0.032,0.0001
+venous,FJ2703,Left marginal vein,547,6,FJ2705,0.2,0.0001
+venous,FJ2704,Left marginal vein,195,2,FJ2703,0.259,0.0001
+venous,FJ2705,Left marginal vein,185,5,FJ2703,0.2,0.0001
+venous,FJ2706,Posterior vein of left ventricle,340,19,FJ2710,0.021,0.0001
+venous,FJ2707,Posterior vein of left ventricle,377,7,FJ2711,0.064,0.0001
+venous,FJ2708,Posterior vein of left ventricle,387,24,FJ2701,0.134,0.0001
+venous,FJ2709,Posterior vein of left ventricle,352,7,FJ2701,0.204,0.0001
+venous,FJ2710,Posterior vein of left ventricle,175,4,FJ2706,0.021,0.0001
+venous,FJ2711,Posterior vein of left ventricle,172,8,FJ2707,0.064,0.0001
+venous,FJ2712,Posterior vein of left ventricle,119,8,FJ2701,0.06,0.0001
+venous,FJ2713,Posterior vein of left ventricle,310,13,FJ2701,0.02,0.0001
+venous,FJ2724,Small cardiac vein,294,1,FJ2731,0.063,0.0001
+venous,FJ2725,Anterior cardiac vein,288,7,FJ2724,0.08,0.0001
+venous,FJ2727,Right marginal vein,627,5,FJ2724,0.194,0.0001
+venous,FJ2728,Right marginal vein,190,4,FJ2729,11.651,0.0001
+venous,FJ2729,Right marginal vein,156,4,FJ2728,11.651,0.0001
+venous,FJ2730,Anterior cardiac vein,192,3,FJ2725,0.092,0.0001
+venous,FJ2731,Small cardiac vein,454,1,FJ2724,0.063,0.0001
+venous,FJ2818,Hepatovenous segment II,7482,23,FJ2819,0.074,0.0001
+venous,FJ2819,Hepatovenous segment III,5487,24,FJ2820,0.033,0.0001
+venous,FJ2820,Hepatovenous segment IV,11418,587,FJ2819,0.033,0.0001
+venous,FJ2821,Hepatovenous segment V,6605,79,FJ2824,0.022,0.0001
+venous,FJ2822,Hepatovenous segment VI,9988,14,FJ1858,0.03,0.0001
+venous,FJ2823,Hepatovenous segment VIII,10230,37,FJ2409,0.02,0.0001
+venous,FJ2824,Hepatovenous segment VIII,11459,55,FJ2821,0.022,0.0001
+venous,FJ2925,Left superior pulmonary vein,209,1,FJ2930,0.214,0.0001
+venous,FJ2926,Left posterior segmental vein,144,2,FJ2928,0.152,0.0001
+venous,FJ2927,Left posterior segmental vein,178,1,FJ2936,0.693,0.0001
+venous,FJ2928,Left posterior segmental vein,216,7,FJ2929,0.137,0.0001
+venous,FJ2929,Left posterior segmental vein,98,3,FJ2928,0.137,0.0001
+venous,FJ2930,Left anterior segmental vein,239,1,FJ2925,0.214,0.0001
+venous,FJ2931,Left anterior segmental vein,150,2,FJ2932,0.282,0.0001
+venous,FJ2932,Left anterior segmental vein,88,4,FJ2931,0.282,0.0001
+venous,FJ2933,Left superior pulmonary vein,239,1,FJ2934,0.147,0.0001
+venous,FJ2934,Inferior lingular vein,161,2,FJ2933,0.147,0.0001
+venous,FJ2935,Inferior lingular vein,115,3,FJ2934,0.382,0.0001
+venous,FJ2936,Left apical segmental vein,228,1,FJ2925,0.225,0.0001
+venous,FJ2937,Superior lingular vein,218,1,FJ2930,0.367,0.0001
+venous,FJ2938,Superior lingular vein,125,3,FJ2663,0.706,0.0001
+venous,FJ2939,Left posterior segmental vein,293,2,FJ2955,0.308,0.0001
+venous,FJ2940,Left posterior segmental vein,90,5,FJ2939,0.76,0.0001
+venous,FJ2941,Left posterior segmental vein,106,1,FJ2942,0.1,0.0001
+venous,FJ2942,Left posterior segmental vein,105,2,FJ2941,0.1,0.0001
+venous,FJ2943,Left posterior segmental vein,109,3,FJ2941,0.272,0.0001
+venous,FJ2944,Left inferior pulmonary vein,157,1,FJ2945,0.029,0.0001
+venous,FJ2945,Left posterior basal segmental vein,209,3,FJ2944,0.029,0.0001
+venous,FJ2946,Left posterior basal segmental vein,117,2,FJ2945,0.272,0.0001
+venous,FJ2947,Left apical segmental vein,90,1,FJ2936,0.356,0.0001
+venous,FJ2948,Left posterior basal segmental vein,83,5,FJ2949,0.428,0.0001
+venous,FJ2949,Left posterior basal segmental vein,119,3,FJ2945,0.313,0.0001
+venous,FJ2950,Left inferior pulmonary vein,165,1,FJ2955,0.173,0.0001
+venous,FJ2951,Left lateral basal segmental vein,355,2,FJ2950,0.181,0.0001
+venous,FJ2952,Left lateral basal segmental vein,82,2,FJ2951,0.282,0.0001
+venous,FJ2953,Left lateral basal segmental vein,114,4,FJ2954,0.509,0.0001
+venous,FJ2954,Left lateral basal segmental vein,92,6,FJ2953,0.509,0.0001
+venous,FJ2955,Left inferior pulmonary vein,280,1,FJ2956,0.072,0.0001
+venous,FJ2956,Left anterior basal segmental vein,312,2,FJ2955,0.072,0.0001
+venous,FJ2957,Left anterior basal segmental vein,93,4,FJ2956,0.484,0.0001
+venous,FJ2958,Left apical segmental vein,186,2,FJ2928,0.219,0.0001
+venous,FJ2959,Left anterior basal segmental vein,274,2,FJ2956,0.08,0.0001
+venous,FJ2960,Left anterior basal segmental vein,101,2,FJ2956,0.402,0.0001
+venous,FJ2961,Left apical segmental vein,103,1,FJ2926,0.202,0.0001
+venous,FJ2962,Left apical segmental vein,117,2,FJ2961,0.668,0.0001
+venous,FJ2963,Left apical segmental vein,76,1,FJ2958,0.272,0.0001
+venous,FJ2964,Left apical segmental vein,104,2,FJ2958,0.815,0.0001
+venous,FJ2965,Left posterior segmental vein,100,4,FJ2926,0.365,0.0001
+venous,FJ3020,Right superior pulmonary vein,171,1,FJ3069,0.337,0.0001
+venous,FJ3021,Inferior part of right anterior segmental vein,158,3,FJ3022,0.182,0.0001
+venous,FJ3022,Right posterior segmental vein,141,1,FJ3021,0.182,0.0001
+venous,FJ3023,Right posterior segmental vein,109,1,FJ3024,0.281,0.0001
+venous,FJ3024,Right posterior segmental vein,77,2,FJ3023,0.281,0.0001
+venous,FJ3025,Right posterior segmental vein,100,3,FJ3070,0.834,0.0001
+venous,FJ3026,Right posterior segmental vein,106,1,FJ3070,0.283,0.0001
+venous,FJ3027,Superior part of right anterior segmental vein,171,1,FJ3069,0.264,0.0001
+venous,FJ3028,Right anterior segmental vein,111,1,FJ3029,0.668,0.0001
+venous,FJ3029,Right anterior segmental vein,86,2,FJ3028,0.668,0.0001
+venous,FJ3030,Superior part of medial segmental vein,282,1,FJ3034,0.322,0.0001
+venous,FJ3031,Trunk of right apical segmental vein,140,1,FJ3064,0.264,0.0001
+venous,FJ3032,Inferior part of medial segmental vein,258,2,FJ3034,0.151,0.0001
+venous,FJ3033,Inferior part of medial segmental vein,75,2,FJ3032,0.162,0.0001
+venous,FJ3034,Anterior part of lateral segmental vein,197,1,FJ3035,0.143,0.0001
+venous,FJ3035,Anterior part of lateral segmental vein,117,1,FJ3034,0.143,0.0001
+venous,FJ3036,Anterior part of lateral segmental vein,161,1,FJ3035,0.294,0.0001
+venous,FJ3037,Posterior part of lateral segmental vein,212,1,FJ3039,0.231,0.0001
+venous,FJ3038,Posterior part of lateral segmental vein,137,2,FJ3039,0.233,0.0001
+venous,FJ3039,Posterior part of lateral segmental vein,123,1,FJ3037,0.231,0.0001
+venous,FJ3040,Right inferior pulmonary vein,113,1,FJ3049,0.146,0.0001
+venous,FJ3041,Right posterior basal segmental vein,297,1,FJ3059,0.224,0.0001
+venous,FJ3042,Anterior part of right apical segmental vein,134,4,FJ3053,0.458,0.0001
+venous,FJ3043,Right posterior basal segmental vein,159,4,FJ3044,0.339,0.0001
+venous,FJ3044,Right posterior basal segmental vein,98,5,FJ3043,0.339,0.0001
+venous,FJ3045,Right posterior basal segmental vein,127,3,FJ3046,0.248,0.0001
+venous,FJ3046,Right posterior basal segmental vein,121,5,FJ3045,0.248,0.0001
+venous,FJ3047,Right posterior basal segmental vein,131,2,FJ3048,0.272,0.0001
+venous,FJ3048,Right posterior basal segmental vein,101,1,FJ3047,0.272,0.0001
+venous,FJ3049,Right anterior basal segmental vein,171,1,FJ3040,0.146,0.0001
+venous,FJ3050,Right superior segmental vein,284,1,FJ3049,0.3,0.0001
+venous,FJ3051,Right superior segmental vein,205,2,FJ3054,0.221,0.0001
+venous,FJ3052,Right superior segmental vein,68,3,FJ3051,0.225,0.0001
+venous,FJ3053,Anterior part of right apical segmental vein,103,1,FJ3042,0.458,0.0001
+venous,FJ3054,Right medial basal segmental vein,143,4,FJ3051,0.221,0.0001
+venous,FJ3055,Right medial basal segmental vein,73,6,FJ3054,0.227,0.0001
+venous,FJ3056,Right anterior basal segmental vein,136,1,FJ3049,0.723,0.0001
+venous,FJ3057,Right posterior basal segmental vein,89,4,FJ3041,0.369,0.0001
+venous,FJ3058,Right posterior basal segmental vein,100,1,FJ3057,1.168,0.0001
+venous,FJ3059,Right lateral basal segmental vein,231,1,FJ3049,0.219,0.0001
+venous,FJ3060,Right lateral basal segmental vein,123,1,FJ3059,0.338,0.0001
+venous,FJ3061,Right lateral basal segmental vein,85,1,FJ3062,0.431,0.0001
+venous,FJ3062,Right lateral basal segmental vein,120,2,FJ3061,0.431,0.0001
+venous,FJ3063,Right superior segmental vein,97,4,FJ3065,0.301,0.0001
+venous,FJ3064,Apical part of right apical segmental vein,132,1,FJ3031,0.264,0.0001
+venous,FJ3065,Right superior segmental vein,95,4,FJ3063,0.301,0.0001
+venous,FJ3066,Right superior segmental vein,100,5,FJ3050,1.814,0.0001
+venous,FJ3067,Apical part of right apical segmental vein,107,1,FJ3064,0.578,0.0001
+venous,FJ3068,Apical part of right apical segmental vein,81,2,FJ3064,0.553,0.0001
+venous,FJ3069,Right posterior segmental vein,185,1,FJ3070,0.154,0.0001
+venous,FJ3070,Right posterior segmental vein,132,1,FJ3069,0.154,0.0001
+venous,FJ3073,Anterior superior segmental branch of right portal vein,404,1,FJ3102,0.034,0.0001
+venous,FJ3074,Anterior inferior segmental branch of right portal vein,1582,15,FJ1913,0.0,0.0001
+venous,FJ3082,Pre-hepatic portal vein,1793,1,FJ1853,0.0,0.0001
+venous,FJ3083,Anterior inferior segmental tributary of middle hepatic vein,1409,1,FJ2404,0.072,0.0001
+venous,FJ3084,Medial inferior segmental tributary of middle hepatic vein,1515,1,FJ3085,0.027,0.0001
+venous,FJ3085,Medial inferior segmental tributary of middle hepatic vein,293,1,FJ3084,0.027,0.0001
+venous,FJ3086,Anterior inferior segmental tributary of middle hepatic vein,502,1,FJ3083,0.24,0.0001
+venous,FJ3097,Lateral inferior segmental tributary of left hepatic vein,385,1,FJ2820,0.142,0.0001
+venous,FJ3098,Lateral superior segmental tributary of left hepatic vein,348,1,FJ3099,0.082,0.0001
+venous,FJ3099,Lateral inferior segmental tributary of left hepatic vein,272,1,FJ3100,0.027,0.0001
+venous,FJ3100,Lateral inferior segmental tributary of left hepatic vein,195,1,FJ3099,0.027,0.0001
+venous,FJ3101,Medial superior segmental tributary of left hepatic vein,440,1,FJ3097,0.284,0.0001
+venous,FJ3102,Trunk of left portal vein,367,1,FJ3073,0.034,0.0001
+venous,FJ3111,Posterior inferior segmental branch of right portal vein,1100,1,FJ3113,0.084,0.0001
+venous,FJ3112,Posterior superior segmental branch of right portal vein,554,1,FJ3113,0.076,0.0001
+venous,FJ3113,Posterior superior segmental branch of right portal vein,1031,10,FJ1913,0.0,0.0001
+venous,FJ3118,Posterior inferior segmental tributary of right hepatic vein,728,4,FJ3121,0.11,0.0001
+venous,FJ3119,Posterior superior segmental tributary of right hepatic vein,1033,1,FJ2416,0.082,0.0001
+venous,FJ3120,Posterior inferior segmental tributary of right hepatic vein,718,1,FJ2416,0.136,0.0001
+venous,FJ3121,Anterior superior segmental tributary of right hepatic vein,1882,4,FJ3118,0.11,0.0001
+venous,FJ3122,Trunk of right portal vein,105,1,FJ3073,0.043,0.0001
+venous,FJ3124,Caudate lobe branch of left portal vein,319,6,FJ3102,0.596,0.0001
+venous,FJ3125,Lateral inferior segmental branch of left portal vein,1161,3,FJ1893,0.011,0.0001
+venous,FJ3126,Lateral superior segmental branch of left portal vein,1217,6,FJ1893,0.002,0.0001
+venous,FJ3127,Medial superior segmental branch of left portal vein,662,8,FJ1893,0.056,0.0001
+venous,FJ3128,Medial inferior segmental branch of left portal vein,838,1,FJ3125,0.105,0.0001
+venous,FJ3400,Left colic vein,343,4,FJ3543,0.115,0.0001
+venous,FJ3415,Ileocolic vein,275,1,FJ3440,0.207,0.0001
+venous,FJ3416,Azygos vein,9132,1,FJ3493,0.071,0.0001
+venous,FJ3426,Left superficial dorsal vein of penis,2453,1,FJ2056,0.002,0.0
+venous,FJ3429,Left colic vein,317,5,FJ3639,0.156,0.0001
+venous,FJ3434,Hemiazygos vein,2135,1,FJ3589,0.016,0.0001
+venous,FJ3438,Ileal vein,140,5,FJ3440,0.116,0.0001
+venous,FJ3440,Ileocolic vein,164,4,FJ3438,0.116,0.0001
+venous,FJ3441,Inferior vena cava,793,10,FJ3659,0.01,0.0001
+venous,FJ3443,Inferior mesenteric vein,574,2,FJ3639,0.041,0.0001
+venous,FJ3447,Inferior phrenic vein,651,2,FJ3449,0.251,0.0001
+venous,FJ3448,Inferior phrenic vein,654,23,FJ3451,0.108,0.0001
+venous,FJ3449,Inferior phrenic vein,478,39,FJ3451,0.176,0.0001
+venous,FJ3450,Inferior phrenic vein,297,13,FJ3447,0.303,0.0001
+venous,FJ3451,Inferior phrenic vein,624,44,FJ3448,0.108,0.0001
+venous,FJ3452,Inferior phrenic vein,510,1,FJ3451,0.706,0.0001
+venous,FJ3465,Left common iliac vein,244,4,FJ3566,0.142,0.0001
+venous,FJ3469,Left internal iliac vein,134,3,FJ3471,0.153,0.0
+venous,FJ3470,Left internal iliac vein,121,2,FJ3531,0.48,0.0
+venous,FJ3471,Left internal iliac vein,144,6,FJ3469,0.153,0.0
+venous,FJ3477,Left renal vein,334,1,FJ3478,0.203,0.0001
+venous,FJ3478,Left renal vein,3657,139,FJ3477,0.203,0.0001
+venous,FJ3480,Left suprarenal vein,476,9,FJ3477,0.778,0.0001
+venous,FJ3482,Left brachiocephalic vein,377,1,FJ3583,0.146,0.0001
+venous,FJ3484,Left external iliac vein,376,2,FJ3465,0.162,0.0
+venous,FJ3485,Left internal jugular vein,158,1,FJ3482,0.189,0.0001
+venous,FJ3486,Left subclavian vein,271,10,FJ2217,0.339,0.0001
+venous,FJ3493,Left ascending lumbar vein,893,1,FJ3416,0.071,0.0001
+venous,FJ3495,Left colic vein,67,2,FJ3400,0.124,0.0001
+venous,FJ3500,Left gastric vein,672,1,FJ3595,0.164,0.0001
+venous,FJ3502,Left gastroepiploic vein,316,9,FJ3597,0.061,0.0001
+venous,FJ3510,Left iliolumbar vein,5400,2,FJ3524,0.273,0.0001
+venous,FJ3512,Left inferior epigastric vein,3740,2,FJ3484,1.729,0.0001
+venous,FJ3513,Left inferior gluteal vein,5681,2,FJ3527,0.033,0.0
+venous,FJ3522,Left external iliac vein,100,1,FJ3523,0.505,0.0
+venous,FJ3523,Left external iliac vein,100,1,FJ3527,0.064,0.0
+venous,FJ3524,Left external iliac vein,88,5,FJ3531,0.199,0.0
+venous,FJ3525,Left internal pudendal vein,3813,9,FJ3513,0.192,0.0
+venous,FJ3526,Left lateral sacral vein,1610,13,FJ3531,0.508,0.0
+venous,FJ3527,Left obturator vein,2480,1,FJ3513,0.033,0.0
+venous,FJ3530,Left superior epigastric vein,1597,11,FJ2122,0.0,0.0001
+venous,FJ3531,Left superior gluteal vein,262,7,FJ3524,0.199,0.0
+venous,FJ3533,Left testicular vein,7286,2,FJ3477,0.286,0.0001
+venous,FJ3541,Median sacral vein,2391,12,FJ3465,0.928,0.0001
+venous,FJ3543,Middle colic vein,889,9,FJ3400,0.115,0.0001
+venous,FJ3545,Pancreaticoduodenal vein,540,18,FJ3597,0.22,0.0001
+venous,FJ3566,Right common iliac vein,199,3,FJ3465,0.142,0.0001
+venous,FJ3568,Right external iliac vein,396,4,FJ2135,0.278,0.0
+venous,FJ3570,Right internal iliac vein,157,5,FJ3611,0.198,0.0
+venous,FJ3571,Right internal iliac vein,134,1,FJ3611,0.257,0.0
+venous,FJ3572,Right internal iliac vein,149,4,FJ3570,0.454,0.0
+venous,FJ3577,Right renal vein,172,1,FJ3578,0.147,0.0001
+venous,FJ3578,Right renal vein,3865,139,FJ3577,0.147,0.0001
+venous,FJ3580,Right suprarenal vein,474,21,FJ2409,0.868,0.0001
+venous,FJ3583,Right brachiocephalic vein,275,1,FJ3482,0.146,0.0001
+venous,FJ3585,Right internal jugular vein,153,10,FJ3587,0.179,0.0001
+venous,FJ3587,Right subclavian vein,209,2,FJ2269,0.074,0.0001
+venous,FJ3589,Right ascending lumbar vein,3944,1,FJ3434,0.016,0.0001
+venous,FJ3591,Right colic vein,775,13,FJ3543,0.231,0.0001
+venous,FJ3595,Right gastric vein,257,1,FJ3500,0.164,0.0001
+venous,FJ3597,Right gastroepiploic vein,441,5,FJ3502,0.061,0.0001
+venous,FJ3603,Right iliolumbar vein,5430,22,FJ3570,0.224,0.0001
+venous,FJ3605,Right inferior epigastric vein,3897,1,FJ3568,0.324,0.0001
+venous,FJ3606,Right inferior gluteal vein,5755,1,FJ3608,0.087,0.0
+venous,FJ3607,Right internal iliac vein,79,4,FJ3609,0.28,0.0
+venous,FJ3608,Right internal iliac vein,111,1,FJ3606,0.087,0.0
+venous,FJ3609,Right internal iliac vein,70,5,FJ3607,0.28,0.0
+venous,FJ3610,Right internal pudendal vein,3755,6,FJ3426,0.038,0.0
+venous,FJ3611,Right lateral sacral vein,1642,18,FJ3570,0.198,0.0
+venous,FJ3612,Right obturator vein,2476,8,FJ3606,0.097,0.0
+venous,FJ3615,Right superior epigastric vein,1649,5,FJ2178,0.0,0.0001
+venous,FJ3616,Right superior gluteal vein,243,5,FJ3609,0.468,0.0
+venous,FJ3618,Right testicular vein,6899,8,FJ3615,1.577,0.0001
+venous,FJ3631,Lumbar vein,4585,18,FJ3658,0.06,0.0001
+venous,FJ3635,Lumbar vein,4635,16,FJ3493,0.109,0.0001
+venous,FJ3637,Right superficial dorsal vein of penis,1393,1,FJ3426,0.021,0.0
+venous,FJ3639,Sigmoid vein,1131,45,FJ3443,0.041,0.0001
+venous,FJ3641,Splenic vein,922,37,FJ3647,0.12,0.0001
+venous,FJ3645,Superior vena cava,318,1,FJ3482,0.214,0.0001
+venous,FJ3646,Pancreaticoduodenal vein,262,3,FJ3655,0.081,0.0001
+venous,FJ3647,Superior mesenteric vein,489,6,FJ3641,0.12,0.0001
+venous,FJ3648,Superior phrenic vein,584,33,FJ3652,0.074,0.0001
+venous,FJ3649,Superior phrenic vein,298,30,FJ3648,0.182,0.0001
+venous,FJ3650,Superior phrenic vein,397,23,FJ3651,0.162,0.0001
+venous,FJ3651,Superior phrenic vein,286,12,FJ3650,0.162,0.0001
+venous,FJ3652,Superior phrenic vein,588,43,FJ3648,0.074,0.0001
+venous,FJ3653,Superior phrenic vein,1355,57,FJ3654,0.189,0.0001
+venous,FJ3654,Superior phrenic vein,454,45,FJ3652,0.143,0.0001
+venous,FJ3655,Pancreaticoduodenal vein,285,2,FJ3646,0.081,0.0001
+venous,FJ3657,Superior rectal vein,285,3,FJ3443,0.105,0.0
+venous,FJ3658,Ascending lumbar vein,2979,3,FJ3631,0.06,0.0001
+venous,FJ3659,Inferior vena cava,968,14,FJ3441,0.01,0.0001
+venous,ZA-left-internal-jugular-vein-cervical-segment,Left internal jugular vein (cervical segment),1477,1,ZA-left-inferior-petrosal-sinus,0.116,
+venous,ZA-left-external-jugular-vein,Left external jugular vein,984,1,ZA-left-superior-thyroid-vein,0.097,
+venous,ZA-right-internal-jugular-vein-cervical-segment,Right internal jugular vein (cervical segment),1471,1,ZA-right-inferior-petrosal-sinus,0.116,
+venous,ZA-right-external-jugular-vein,Right external jugular vein,984,1,ZA-right-superior-thyroid-vein,0.097,
+venous,ZA-right-posterior-division-of-retromandibular-vein,Right posterior division of retromandibular vein,300,1,ZA-right-anterior-division-of-retromandibular-vein,0.086,
+venous,ZA-right-angular-vein,Right angular vein,2184,2,ZA-right-superior-ophthalmic-vein,0.04,
+venous,ZA-right-submental-vein,Right submental vein,1164,1,ZA-right-inferior-labial-veins,0.052,
+venous,ZA-right-inferior-labial-veins,Right inferior labial veins,3060,3,ZA-right-submental-vein,0.052,
+venous,ZA-right-superior-labial-vein,Right superior labial vein,588,1,ZA-right-facial-vein,0.167,
+venous,ZA-right-facial-vein,Right facial vein,1740,1,ZA-right-common-facial-vein,0.069,
+venous,ZA-right-inferior-ophthalmic-vein,Right inferior ophthalmic vein,444,1,ZA-right-superior-ophthalmic-vein,0.414,
+venous,ZA-right-superior-thyroid-vein,Right superior thyroid vein,588,1,ZA-right-external-jugular-vein,0.097,
+venous,ZA-right-occipital-vein,Right occipital vein,2616,2,ZA-right-posterior-division-of-retromandibular-vein,0.134,
+venous,ZA-right-superficial-temporal-veins,Right superficial temporal veins,1752,2,ZA-right-retromandibular-vein,0.0,
+venous,ZA-right-posterior-auricular-vein,Right posterior auricular vein,1020,1,ZA-right-superficial-temporal-veins,0.176,
+venous,ZA-right-maxillary-veins,Right maxillary veins,1452,1,ZA-right-retromandibular-vein,0.02,
+venous,ZA-right-lingual-vein,Right lingual vein,588,1,ZA-right-common-facial-vein,0.095,
+venous,ZA-left-posterior-division-of-retromandibular-vein,Left posterior division of retromandibular vein,300,1,ZA-left-anterior-division-of-retromandibular-vein,0.086,
+venous,ZA-left-angular-vein,Left angular vein,2184,2,ZA-left-superior-ophthalmic-vein,0.04,
+venous,ZA-left-submental-vein,Left submental vein,1164,1,ZA-left-inferior-labial-veins,0.052,
+venous,ZA-left-inferior-labial-veins,Left inferior labial veins,3060,3,ZA-left-submental-vein,0.052,
+venous,ZA-left-superior-labial-vein,Left superior labial vein,588,1,ZA-left-facial-vein,0.167,
+venous,ZA-left-facial-vein,Left facial vein,1740,1,ZA-left-common-facial-vein,0.069,
+venous,ZA-left-inferior-ophthalmic-vein,Left inferior ophthalmic vein,444,1,ZA-left-superior-ophthalmic-vein,0.414,
+venous,ZA-left-superior-thyroid-vein,Left superior thyroid vein,588,1,ZA-left-external-jugular-vein,0.097,
+venous,ZA-left-occipital-vein,Left occipital vein,2616,2,ZA-left-posterior-division-of-retromandibular-vein,0.134,
+venous,ZA-left-superficial-temporal-veins,Left superficial temporal veins,1752,2,ZA-left-retromandibular-vein,0.0,
+venous,ZA-left-posterior-auricular-vein,Left posterior auricular vein,1020,1,ZA-left-superficial-temporal-veins,0.176,
+venous,ZA-left-maxillary-veins,Left maxillary veins,1452,1,ZA-left-retromandibular-vein,0.02,
+venous,ZA-left-lingual-vein,Left lingual vein,588,1,ZA-left-common-facial-vein,0.095,
+venous,ZA-right-common-facial-vein,Right common facial vein,300,1,ZA-right-anterior-division-of-retromandibular-vein,0.058,
+venous,ZA-left-common-facial-vein,Left common facial vein,300,1,ZA-left-anterior-division-of-retromandibular-vein,0.058,
+venous,ZA-straight-sinus,Straight sinus,1164,1,ZA-occipital-sinus,0.339,
+venous,ZA-inferior-sagittal-sinus,Inferior sagittal sinus,1740,1,ZA-straight-sinus,12.574,
+venous,ZA-superior-sagittal-sinus,Superior sagittal sinus,3180,1,ZA-left-transverse-sinus,0.063,
+venous,ZA-occipital-sinus,Occipital sinus,588,1,ZA-straight-sinus,0.339,
+venous,ZA-right-superior-petrosal-sinus,Right superior petrosal sinus,876,1,ZA-right-sigmoid-sinus,0.254,
+venous,ZA-right-transverse-sinus,Right transverse sinus,1020,1,ZA-left-transverse-sinus,0.001,
+venous,ZA-left-superior-petrosal-sinus,Left superior petrosal sinus,876,1,ZA-left-sigmoid-sinus,0.254,
+venous,ZA-left-transverse-sinus,Left transverse sinus,1020,1,ZA-right-transverse-sinus,0.001,
+venous,ZA-right-sigmoid-sinus,Right sigmoid sinus,444,1,ZA-right-inferior-petrosal-sinus,0.162,
+venous,ZA-left-sigmoid-sinus,Left sigmoid sinus,444,1,ZA-left-inferior-petrosal-sinus,0.162,
+venous,ZA-left-anterior-division-of-retromandibular-vein,Left anterior division of retromandibular vein,300,1,ZA-left-common-facial-vein,0.058,
+venous,ZA-left-retromandibular-vein,Left retromandibular vein,300,1,ZA-left-superficial-temporal-veins,0.0,
+venous,ZA-right-anterior-division-of-retromandibular-vein,Right anterior division of retromandibular vein,300,1,ZA-right-common-facial-vein,0.058,
+venous,ZA-right-retromandibular-vein,Right retromandibular vein,300,1,ZA-right-superficial-temporal-veins,0.0,
+venous,ZA-right-inferior-petrosal-sinus,Right inferior petrosal sinus,876,1,ZA-right-internal-jugular-vein-cervical-segment,0.116,
+venous,ZA-left-inferior-petrosal-sinus,Left inferior petrosal sinus,876,1,ZA-left-internal-jugular-vein-cervical-segment,0.116,
+venous,ZA-right-cavernous-sinus,Right cavernous sinus,326,2,ZA-posterior-intercavernous-sinus,0.023,
+venous,ZA-left-cavernous-sinus,Left cavernous sinus,326,2,ZA-posterior-intercavernous-sinus,0.023,
+venous,ZA-posterior-intercavernous-sinus,Posterior intercavernous sinus,732,1,ZA-anterior-intercavernous-sinus,0.0,
+venous,ZA-anterior-intercavernous-sinus,Anterior intercavernous sinus,300,1,ZA-posterior-intercavernous-sinus,0.0,
+venous,ZA-left-superior-ophthalmic-vein,Left superior ophthalmic vein,588,1,ZA-left-angular-vein,0.04,
+venous,ZA-right-superior-ophthalmic-vein,Right superior ophthalmic vein,588,1,ZA-right-angular-vein,0.04,

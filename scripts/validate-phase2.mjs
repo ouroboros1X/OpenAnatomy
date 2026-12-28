@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
+import {classifyTissue,surfaceTissue,clinicalColorForPart,TissueKind} from '../app/tissue-material.ts';
 import {createHash} from 'node:crypto';
 import {gunzipSync} from 'node:zlib';
 import {indexAtlas} from '../app/local-search.ts';
@@ -14,6 +15,57 @@ validateCatalog(catalog);
 assert.ok(catalog.models.length>=1);
 for(const model of catalog.models){
  const atlas=JSON.parse(fs.readFileSync('public'+model.manifest));
+ for(const p of atlas.parts){
+  if(p.system==='arterial')assert.doesNotMatch(p.name,/\bveins?\b/i);
+  if(p.system==='venous')assert.doesNotMatch(p.name,/\bartery\b/i);
+  if(p.system==='cardiac')assert.doesNotMatch(p.name,/\b(artery|aorta|pulmonary trunk)\b/i);
+  assert.notEqual(p.name.trim(),'-','Unnamed anatomical mesh '+p.id);
+  if(p.system==='skeletal'){
+   assert.doesNotMatch(p.name,/\b(fibularis|tibialis|subscapularis|levator scapulae|iliotibial tract|gingiva|ligament|meniscus|cricoid|thyroid cartilage|arytenoid cartilage|corniculate cartilage|cuneiform cartilage)\b/i,'Misclassified skeletal part '+p.id+': '+p.name);
+  }
+ }
+ if(model.id==='male'){
+  const midX=p=>(p.bounds[0][0]+p.bounds[1][0])/2;
+  assert.ok(midX(atlas.parts.find(p=>p.id==='FJ1469'))<0,'FJ1469 Right flexor pollicis brevis X');
+  assert.ok(midX(atlas.parts.find(p=>p.id==='FJ1469M'))>0,'FJ1469M Left flexor pollicis brevis X');
+  assert.ok(midX(atlas.parts.find(p=>p.id==='FJ2190'))>0,'FJ2190 Left perforating femoral vein X');
+  assert.ok(midX(atlas.parts.find(p=>p.id==='FJ3493'))<0,'FJ3493 Right ascending lumbar vein X');
+  assert.ok(midX(atlas.parts.find(p=>p.id==='FJ3589'))>0,'FJ3589 Left ascending lumbar vein X');
+  assert.equal(atlas.parts.find(p=>p.id==='FJ1730').system,'nervous','Cerebral ventricle in nervous');
+  assert.equal(atlas.parts.find(p=>p.id==='FJ2418').system,'cardiac','Cardiac papillary muscle in cardiac');
+  assert.equal(atlas.parts.find(p=>p.id==='FJ1438').system,'muscular','Tensor fasciae latae in muscular');
+  assert.equal(atlas.parts.find(p=>p.id==='FJ3265').system,'skeletal','Lacrimal bone in skeletal');
+  assert.equal(atlas.parts.find(p=>p.id==='FJ1471').system,'connective','Flexor retinaculum in connective');
+  assert.ok(atlas.parts.find(p=>p.id==='FJ1595').bounds[1][0]<=0.005,'Right sternocleidomastoid pure right side');
+  assert.ok(atlas.parts.find(p=>p.id==='FJ1337').bounds[1][0]<=0.005,'Right choroid pure right eye');
+ }
+ const artery=atlas.parts.find(p=>/^left pulmonary artery$/i.test(p.name));
+ const vein=atlas.parts.find(p=>/^left superior pulmonary vein$/i.test(p.name));
+ assert.equal(classifyTissue(artery),TissueKind.Arterial);
+ assert.equal(classifyTissue(vein),TissueKind.Venous);
+ assert.equal(surfaceTissue(artery),surfaceTissue(atlas.parts.find(p=>/^superior vena cava$/i.test(p.name))));
+ assert.equal(surfaceTissue(vein),surfaceTissue(atlas.parts.find(p=>/^ascending aorta$/i.test(p.name))));
+ assert.notEqual(surfaceTissue(artery),surfaceTissue(vein));
+ assert.equal(clinicalColorForPart(artery),'#c9332d');
+ assert.equal(clinicalColorForPart(vein),'#376fa3');
+ if(model.id==='female'){
+  const midX=p=>(p.bounds[0][0]+p.bounds[1][0])/2;
+  assert.ok(midX(atlas.parts.find(p=>p.id==='Allen_putamen_L'))>midX(atlas.parts.find(p=>p.id==='Allen_putamen_R')),'Allen brain L/R orientation');
+  assert.ok(atlas.parts.filter(p=>p.id.startsWith('Allen_')).every(p=>p.system==='nervous'),'Allen brain in nervous system');
+  const pvR=atlas.parts.find(p=>p.id==='VH_F_pulmonary_vein_R_inf');
+  const pvL=atlas.parts.find(p=>p.id==='VH_F_pulmonary_vein_L_inf');
+  assert.match(pvR.name,/^Right inferior pulmonary vein$/i);
+  assert.match(pvL.name,/^Left inferior pulmonary vein$/i);
+  assert.ok(midX(pvR)<0&&midX(pvL)>0);
+  const rlLeft=atlas.parts.find(p=>p.name==='Left round ligament of uterus');
+  const rlRight=atlas.parts.find(p=>p.name==='Right round ligament of uterus');
+  assert.ok(midX(rlLeft)>0&&midX(rlRight)<0,'Female round ligament L/R orientation');
+  for(const id of ['VH_F_superior_rectal_vein','VH_F_inferior_mesenteric_vein','VH_F_left_anterior_descending_artery']){
+   const p=atlas.parts.find(p=>p.id===id);
+   assert.equal(atlas.concepts.find(c=>c.id===p.conceptId)?.name,p.name);
+   assert.match(p.name,id.endsWith('vein')?/vein$/:/left coronary artery/);
+  }
+ }
  assert.equal(atlas.parts.length,model.parts);
  assert.equal(validateAtlas(atlas,model),atlas);
  assert.throws(()=>validateAtlas({...atlas,parts:[{...atlas.parts[0],positions:13}]},model),/geometry record/);

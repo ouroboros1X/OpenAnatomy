@@ -12,7 +12,7 @@ import {PointerTap} from './pointer-tap';
 import {fitCameraBounds,pointerNdc,zoomAnchorOnTargetPlane,zoomAtAnchor} from './camera-math';
 import {clearFramingViewport,framingPanels} from './camera-viewport';
 import {SYSTEMS,type Atlas,type SceneState,type CameraBookmark,type Vector3} from './anatomy';
-import {classifyTissue,clinicalColorForPart,computeVertexCavity,formatClinicalLength,TISSUE_SRGB} from './tissue-material';
+import {surfaceTissue,clinicalColorForPart,computeVertexCavity,formatClinicalLength,TISSUE_SRGB} from './tissue-material';
 import type {Annotation,Measurement} from './workspace-data';
 import {measurementValue} from './workspace-data';
 import {imageFromViewport,type ImageRequest} from './image-export';
@@ -148,7 +148,7 @@ export default function AnatomyScene({atlas,state,onSelect,onProgress,onError,ca
   labelLayer.setAttribute('aria-hidden','true');
   el.appendChild(labelLayer);
   let hoverIndex=-1;
-  const partTissues=atlas.parts.map(p=>classifyTissue(p));
+  const partTissues=atlas.parts.map(p=>surfaceTissue(p));
   const partSeeds=atlas.parts.map(p=>{
    let h=2166136261;
    for(let i=0;i<p.id.length;i++){h^=p.id.charCodeAt(i);h=Math.imul(h,16777619);}

@@ -350,11 +350,12 @@ try{
    }
   }
   const before=await ready();
-  if(recordScreenshot)await screenshot('foot-before-isolate');
+  const subject=narrow==='vascular'?model:'foot';
+  if(recordScreenshot)await screenshot(subject+'-before-isolate');
   await mouse(button('Isolate structure',scope));
   await check(`!!document.querySelector('.detail-sheet.is-isolated')`);
   const isolated=await changed(before);
-  if(recordScreenshot)await screenshot('foot-isolated');
+  if(recordScreenshot)await screenshot(subject+'-isolated');
   const selectedBounds=bounds(model,selections,isolated),center=selectedBounds.getCenter(new Vector3());
   const projected=projectBounds(selectedBounds,isolated);
   const overlays=await evaluate(`[...document.querySelectorAll(
@@ -418,12 +419,12 @@ try{
    return !!values&&values.filter((value,i)=>i%4===3&&value>.5).length===${restoredOriginal.length};
   })()`);
   const restored=await changed(beforeRestore);
-  if(recordScreenshot)await screenshot('foot-restored');
+  if(recordScreenshot)await screenshot(subject+'-restored');
   const restoredVisible=visible(model,restored);
   result.restoration={viewMaxDelta:round(maxChange(before.view,restored.view)),
     projectionMaxDelta:round(maxChange(before.projection,restored.projection)),restoredVisibleCount:restoredVisible.length,
     visibilityRestored:restoredOriginal.length===restoredVisible.length&&restoredOriginal.every(id=>restoredVisible.includes(id))};
-  result.pass=result.insideCanvas&&(!recordScreenshot||result.startingViewDirection[2]>.5)&&
+  result.pass=result.insideCanvas&&(!recordScreenshot||(narrow==='vascular'?result.startingViewDirection[2]<-.5:result.startingViewDirection[2]>.5))&&
    (!resizeDuring||result.resizedWhileIsolated?.insideCanvas)&&!overlapping.length&&result.isolatedOnly&&geometryDelta<=1e-7&&targetDistance<=.002&&
    result.projectedCenterToPrincipalPixels<=1.5&&fitMetrics?.projectedBoxCenterToFreeCenterPixels<=3&&fitMetrics.maximumOccupancy<=.84&&(!result.pan||result.pan.pixels>=5&&result.pan.orientationDegrees<=.1)&&
    result.cameraRotationDegrees<=.5&&(!motion||result.orbitCenterDriftPixels<=1.5)&&
@@ -487,6 +488,17 @@ try{
  }
  await cameraButton('Reset view and layers');
  await ready();
+ if(narrow==='vascular')await scenario('vascular',async()=>{
+  await cameraButton('front view');
+  await isolateCase(['Head and neck vessels'],'male',false,{recordScreenshot:true});
+  await isolateCase(['Left external carotid artery'],'male',false);
+  const model=locator('[aria-label="Anatomical model"]');
+  await evaluate(`(${model}).focus()`);
+  await keys('End','End',35);
+  await check(`window.cameraEvidence.state(0)?.parts.length===4096`,80);
+  await cameraButton('front view');
+  await isolateCase(['Reference blood vessels'],'female',false,{recordScreenshot:true});
+ });
  await scenario('posterior foot',async()=>{
   await cameraButton('back view');
   await ready();
@@ -681,12 +693,15 @@ try{
    const female=await ready();
    assert.ok(visible('female',female).length>0,'Female model showed no geometry.');
    await isolateCase(['Left femur'],'female');
+   for(const vessel of ['Superior rectal vein','Inferior mesenteric vein','Left anterior descending artery (anterior interventricular branch of left coronary artery)','left pulmonary artery']){
+    await isolateCase([vessel],'female');
+   }
    await evaluate(`(${model}).focus()`);
    await keys('Home','Home',36);
    await check(`(${model}).value==='male'`);
    await check(`window.cameraEvidence.state(0)?.parts.length===16384`,80);
    const male=await ready();
-   assert.equal(visible('male',male).length,296,'Switching model left stale selection or visibility.');
+   assert.equal(visible('male',male).length,269,'Switching model left stale selection or visibility.');
    observed.regressions.push({name:'model switch',roundTrip:true});
   });
   await scenario('fullscreen',async()=>{

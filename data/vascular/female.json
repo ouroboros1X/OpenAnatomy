@@ -1,0 +1,803 @@
+{
+  "sha256": "783ff4e4d56c72eca48fc24a3f8ae7590f162ab6b2d825fab5d13688aad2fc9b",
+  "parts": {
+    "VH_F_anterior_cardiac_vein": {
+      "positions": 0,
+      "normals": 20352,
+      "indices": 30528,
+      "vertexCount": 1696,
+      "indexCount": 10044
+    },
+    "VH_F_anterior_segmental_right_hepatic_artery": {
+      "positions": 70704,
+      "normals": 72624,
+      "indices": 73584,
+      "vertexCount": 160,
+      "indexCount": 810
+    },
+    "VH_F_aortic_arch": {
+      "positions": 76824,
+      "normals": 115344,
+      "indices": 134604,
+      "vertexCount": 3210,
+      "indexCount": 18282
+    },
+    "VH_F_ascending_aorta": {
+      "positions": 207732,
+      "normals": 240900,
+      "indices": 257484,
+      "vertexCount": 2764,
+      "indexCount": 16032
+    },
+    "VH_F_brachiocephalic_artery_a": {
+      "positions": 321612,
+      "normals": 326208,
+      "indices": 328508,
+      "vertexCount": 383,
+      "indexCount": 2052
+    },
+    "VH_F_brachiocephalic_artery_b": {
+      "positions": 336716,
+      "normals": 357080,
+      "indices": 367264,
+      "vertexCount": 1697,
+      "indexCount": 10074
+    },
+    "VH_F_celiac_trunk": {
+      "positions": 407560,
+      "normals": 410296,
+      "indices": 411664,
+      "vertexCount": 228,
+      "indexCount": 1152
+    },
+    "VH_F_central_retinal_artery_L": {
+      "positions": 416272,
+      "normals": 520696,
+      "indices": 572908,
+      "vertexCount": 8702,
+      "indexCount": 13056
+    },
+    "VH_F_central_retinal_artery_R": {
+      "positions": 625132,
+      "normals": 729556,
+      "indices": 781768,
+      "vertexCount": 8702,
+      "indexCount": 13056
+    },
+    "VH_F_central_retinal_vein_L": {
+      "positions": 833992,
+      "normals": 883864,
+      "indices": 908800,
+      "vertexCount": 4156,
+      "indexCount": 6234
+    },
+    "VH_F_central_retinal_vein_R": {
+      "positions": 933736,
+      "normals": 983608,
+      "indices": 1008544,
+      "vertexCount": 4156,
+      "indexCount": 6234
+    },
+    "VH_F_common_hepatic_artery": {
+      "positions": 1033480,
+      "normals": 1037356,
+      "indices": 1039296,
+      "vertexCount": 323,
+      "indexCount": 1746
+    },
+    "VH_F_coronary_sinus": {
+      "positions": 1046280,
+      "normals": 1083468,
+      "indices": 1102064,
+      "vertexCount": 3099,
+      "indexCount": 18102
+    },
+    "VH_F_cystic_artery": {
+      "positions": 1174472,
+      "normals": 1183172,
+      "indices": 1187524,
+      "vertexCount": 725,
+      "indexCount": 4290
+    },
+    "VH_F_cystic_vein": {
+      "positions": 1204684,
+      "normals": 1224244,
+      "indices": 1234024,
+      "vertexCount": 1630,
+      "indexCount": 9720
+    },
+    "VH_F_descending_aorta_a": {
+      "positions": 1272904,
+      "normals": 1309384,
+      "indices": 1327624,
+      "vertexCount": 3040,
+      "indexCount": 18012
+    },
+    "VH_F_descending_aorta_b": {
+      "positions": 1399672,
+      "normals": 1448284,
+      "indices": 1472592,
+      "vertexCount": 4051,
+      "indexCount": 23790
+    },
+    "VH_F_diagonal_branch_of_left_anterior_descending_artery": {
+      "positions": 1567752,
+      "normals": 1574928,
+      "indices": 1578516,
+      "vertexCount": 598,
+      "indexCount": 3540
+    },
+    "VH_F_great_cardiac_vein": {
+      "positions": 1592676,
+      "normals": 1634016,
+      "indices": 1654688,
+      "vertexCount": 3445,
+      "indexCount": 20586
+    },
+    "VH_F_hepatic_portal_vein": {
+      "positions": 1737032,
+      "normals": 1751012,
+      "indices": 1758004,
+      "vertexCount": 1165,
+      "indexCount": 6786
+    },
+    "VH_F_ileocolic_artery": {
+      "positions": 1785148,
+      "normals": 1794328,
+      "indices": 1798920,
+      "vertexCount": 765,
+      "indexCount": 4458
+    },
+    "VH_F_ileocolic_vein": {
+      "positions": 1816752,
+      "normals": 1828272,
+      "indices": 1834032,
+      "vertexCount": 960,
+      "indexCount": 5634
+    },
+    "VH_F_inferior_mesenteric_artery": {
+      "positions": 1856568,
+      "normals": 1870212,
+      "indices": 1877036,
+      "vertexCount": 1137,
+      "indexCount": 6537
+    },
+    "VH_F_inferior_mesenteric_vein": {
+      "positions": 1903184,
+      "normals": 1945472,
+      "indices": 1966616,
+      "vertexCount": 3524,
+      "indexCount": 20802
+    },
+    "VH_F_inferior_ophthalmic_vein_L": {
+      "positions": 2049824,
+      "normals": 2250968,
+      "indices": 2351540,
+      "vertexCount": 16762,
+      "indexCount": 25152
+    },
+    "VH_F_inferior_ophthalmic_vein_R": {
+      "positions": 2452148,
+      "normals": 2653292,
+      "indices": 2753864,
+      "vertexCount": 16762,
+      "indexCount": 25152
+    },
+    "VH_F_inferior_pancreaticoduodenal_vein": {
+      "positions": 2854472,
+      "normals": 2865824,
+      "indices": 2871500,
+      "vertexCount": 946,
+      "indexCount": 5568
+    },
+    "VH_F_inferior_rectal_vein_L": {
+      "positions": 2893772,
+      "normals": 2903960,
+      "indices": 2909056,
+      "vertexCount": 849,
+      "indexCount": 5034
+    },
+    "VH_F_inferior_rectal_vein_R": {
+      "positions": 2929192,
+      "normals": 2939332,
+      "indices": 2944404,
+      "vertexCount": 845,
+      "indexCount": 5004
+    },
+    "VH_F_inferior_vena_cava_a": {
+      "positions": 2964420,
+      "normals": 2986476,
+      "indices": 2997504,
+      "vertexCount": 1838,
+      "indexCount": 10842
+    },
+    "VH_F_inferior_vena_cava_b": {
+      "positions": 3040872,
+      "normals": 3107280,
+      "indices": 3140484,
+      "vertexCount": 5534,
+      "indexCount": 32598
+    },
+    "VH_F_internal_iliac_vein_L": {
+      "positions": 3270876,
+      "normals": 3274644,
+      "indices": 3276528,
+      "vertexCount": 314,
+      "indexCount": 1722
+    },
+    "VH_F_internal_iliac_vein_R": {
+      "positions": 3283416,
+      "normals": 3288768,
+      "indices": 3291444,
+      "vertexCount": 446,
+      "indexCount": 2514
+    },
+    "VH_F_internal_pudendal_vein_L": {
+      "positions": 3301500,
+      "normals": 3310140,
+      "indices": 3314460,
+      "vertexCount": 720,
+      "indexCount": 4212
+    },
+    "VH_F_internal_pudendal_vein_R": {
+      "positions": 3331308,
+      "normals": 3340908,
+      "indices": 3345708,
+      "vertexCount": 800,
+      "indexCount": 4680
+    },
+    "VH_F_left_anterior_descending_artery": {
+      "positions": 3364428,
+      "normals": 3384024,
+      "indices": 3393824,
+      "vertexCount": 1633,
+      "indexCount": 9690
+    },
+    "VH_F_left_branch_of_portal_vein": {
+      "positions": 3432584,
+      "normals": 3442568,
+      "indices": 3447560,
+      "vertexCount": 832,
+      "indexCount": 4836
+    },
+    "VH_F_left_circumflex_artery": {
+      "positions": 3466904,
+      "normals": 3476024,
+      "indices": 3480584,
+      "vertexCount": 760,
+      "indexCount": 4446
+    },
+    "VH_F_left_colic_artery": {
+      "positions": 3498368,
+      "normals": 3506204,
+      "indices": 3510124,
+      "vertexCount": 653,
+      "indexCount": 3792
+    },
+    "VH_F_left_colic_vein": {
+      "positions": 3525292,
+      "normals": 3535096,
+      "indices": 3540000,
+      "vertexCount": 817,
+      "indexCount": 4839
+    },
+    "VH_F_left_common_carotid_artery_a": {
+      "positions": 3559356,
+      "normals": 3563676,
+      "indices": 3565836,
+      "vertexCount": 360,
+      "indexCount": 2052
+    },
+    "VH_F_left_common_carotid_artery_b": {
+      "positions": 3574044,
+      "normals": 3590100,
+      "indices": 3598128,
+      "vertexCount": 1338,
+      "indexCount": 7920
+    },
+    "VH_F_left_common_iliac_vein": {
+      "positions": 3629808,
+      "normals": 3641892,
+      "indices": 3647936,
+      "vertexCount": 1007,
+      "indexCount": 5796
+    },
+    "VH_F_left_coronary_artery": {
+      "positions": 3671120,
+      "normals": 3675140,
+      "indices": 3677152,
+      "vertexCount": 335,
+      "indexCount": 1878
+    },
+    "VH_F_left_hepatic_artery": {
+      "positions": 3684664,
+      "normals": 3692656,
+      "indices": 3696652,
+      "vertexCount": 666,
+      "indexCount": 3828
+    },
+    "VH_F_left_hepatic_vein": {
+      "positions": 3711964,
+      "normals": 3716116,
+      "indices": 3718192,
+      "vertexCount": 346,
+      "indexCount": 1950
+    },
+    "VH_F_left_marginal_branch": {
+      "positions": 3725992,
+      "normals": 3732604,
+      "indices": 3735912,
+      "vertexCount": 551,
+      "indexCount": 3252
+    },
+    "VH_F_left_marginal_vein": {
+      "positions": 3748920,
+      "normals": 3769188,
+      "indices": 3779324,
+      "vertexCount": 1689,
+      "indexCount": 10068
+    },
+    "VH_F_left_posterior_descending_branch_of_circumflex_branch_of_left_coronary_artery": {
+      "positions": 3819596,
+      "normals": 3834416,
+      "indices": 3841828,
+      "vertexCount": 1235,
+      "indexCount": 7332
+    },
+    "VH_F_left_renal_artery": {
+      "positions": 3871156,
+      "normals": 3905764,
+      "indices": 3923068,
+      "vertexCount": 2884,
+      "indexCount": 17190
+    },
+    "VH_F_left_renal_vein": {
+      "positions": 3991828,
+      "normals": 4010224,
+      "indices": 4019424,
+      "vertexCount": 1533,
+      "indexCount": 8694
+    },
+    "VH_F_left_subclavian_artery_a": {
+      "positions": 4054200,
+      "normals": 4062312,
+      "indices": 4066368,
+      "vertexCount": 676,
+      "indexCount": 3648
+    },
+    "VH_F_left_subclavian_artery_b": {
+      "positions": 4080960,
+      "normals": 4097484,
+      "indices": 4105748,
+      "vertexCount": 1377,
+      "indexCount": 8058
+    },
+    "VH_F_left_uterine_artery": {
+      "positions": 4137980,
+      "normals": 4146380,
+      "indices": 4150580,
+      "vertexCount": 700,
+      "indexCount": 4146
+    },
+    "VH_F_left_uterine_vein": {
+      "positions": 4167164,
+      "normals": 4182128,
+      "indices": 4189612,
+      "vertexCount": 1247,
+      "indexCount": 7422
+    },
+    "VH_F_long_posterior_ciliary_artery_L": {
+      "positions": 4219300,
+      "normals": 4915816,
+      "indices": 5264076,
+      "vertexCount": 58043,
+      "indexCount": 85638
+    },
+    "VH_F_long_posterior_ciliary_artery_R": {
+      "positions": 5606628,
+      "normals": 6303144,
+      "indices": 6651404,
+      "vertexCount": 58043,
+      "indexCount": 85638
+    },
+    "VH_F_marginal_artery_of_Drummond": {
+      "positions": 6993956,
+      "normals": 7040516,
+      "indices": 7063796,
+      "vertexCount": 3880,
+      "indexCount": 22941
+    },
+    "VH_F_median_sacral_vein": {
+      "positions": 7155560,
+      "normals": 7166696,
+      "indices": 7172264,
+      "vertexCount": 928,
+      "indexCount": 5505
+    },
+    "VH_F_middle_cardiac_vein": {
+      "positions": 7194284,
+      "normals": 7216112,
+      "indices": 7227028,
+      "vertexCount": 1819,
+      "indexCount": 10860
+    },
+    "VH_F_middle_colic_artery": {
+      "positions": 7270468,
+      "normals": 7279240,
+      "indices": 7283628,
+      "vertexCount": 731,
+      "indexCount": 4215
+    },
+    "VH_F_middle_colic_vein": {
+      "positions": 7300488,
+      "normals": 7315872,
+      "indices": 7323564,
+      "vertexCount": 1282,
+      "indexCount": 7518
+    },
+    "VH_F_middle_hepatic_artery_branch_of_left_hepatic_artery": {
+      "positions": 7353636,
+      "normals": 7356672,
+      "indices": 7358192,
+      "vertexCount": 253,
+      "indexCount": 1404
+    },
+    "VH_F_middle_hepatic_vein": {
+      "positions": 7363808,
+      "normals": 7369004,
+      "indices": 7371604,
+      "vertexCount": 433,
+      "indexCount": 2472
+    },
+    "VH_F_middle_rectal_vein_L": {
+      "positions": 7381492,
+      "normals": 7387828,
+      "indices": 7390996,
+      "vertexCount": 528,
+      "indexCount": 3108
+    },
+    "VH_F_middle_rectal_vein_R": {
+      "positions": 7403428,
+      "normals": 7409548,
+      "indices": 7412608,
+      "vertexCount": 510,
+      "indexCount": 3000
+    },
+    "VH_F_oblique_vein_of_left_atrium": {
+      "positions": 7424608,
+      "normals": 7430416,
+      "indices": 7433320,
+      "vertexCount": 484,
+      "indexCount": 2844
+    },
+    "VH_F_ophthalmic_vein_L": {
+      "positions": 7444696,
+      "normals": 7483768,
+      "indices": 7503304,
+      "vertexCount": 3256,
+      "indexCount": 4884
+    },
+    "VH_F_ophthalmic_vein_R": {
+      "positions": 7522840,
+      "normals": 7561912,
+      "indices": 7581448,
+      "vertexCount": 3256,
+      "indexCount": 4884
+    },
+    "VH_F_opthalmic_artery_L": {
+      "positions": 7600984,
+      "normals": 8043232,
+      "indices": 8264356,
+      "vertexCount": 36854,
+      "indexCount": 55296
+    },
+    "VH_F_opthalmic_artery_R": {
+      "positions": 8485540,
+      "normals": 8927788,
+      "indices": 9148912,
+      "vertexCount": 36854,
+      "indexCount": 55296
+    },
+    "VH_F_posterior_left_ventricular_branch": {
+      "positions": 9370096,
+      "normals": 9379924,
+      "indices": 9384840,
+      "vertexCount": 819,
+      "indexCount": 4860
+    },
+    "VH_F_posterior_segmental_right_hepatic_artery": {
+      "positions": 9404280,
+      "normals": 9409176,
+      "indices": 9411624,
+      "vertexCount": 408,
+      "indexCount": 2286
+    },
+    "VH_F_posterior_vein_of_left_ventricle": {
+      "positions": 9420768,
+      "normals": 9445392,
+      "indices": 9457704,
+      "vertexCount": 2052,
+      "indexCount": 12246
+    },
+    "VH_F_proper_hepatic_artery": {
+      "positions": 9506688,
+      "normals": 9510744,
+      "indices": 9512772,
+      "vertexCount": 338,
+      "indexCount": 1860
+    },
+    "VH_F_pulmonary_artery_L": {
+      "positions": 9520212,
+      "normals": 9538212,
+      "indices": 9547212,
+      "vertexCount": 1500,
+      "indexCount": 8838
+    },
+    "VH_F_pulmonary_artery_R": {
+      "positions": 9582564,
+      "normals": 9601212,
+      "indices": 9610536,
+      "vertexCount": 1554,
+      "indexCount": 9180
+    },
+    "VH_F_pulmonary_trunk": {
+      "positions": 9647256,
+      "normals": 9662364,
+      "indices": 9669920,
+      "vertexCount": 1259,
+      "indexCount": 7050
+    },
+    "VH_F_pulmonary_vein_L_inf": {
+      "positions": 9698120,
+      "normals": 9709700,
+      "indices": 9715492,
+      "vertexCount": 965,
+      "indexCount": 5682
+    },
+    "VH_F_pulmonary_vein_L_sup": {
+      "positions": 9738220,
+      "normals": 9751300,
+      "indices": 9757840,
+      "vertexCount": 1090,
+      "indexCount": 6354
+    },
+    "VH_F_pulmonary_vein_R_inf": {
+      "positions": 9783256,
+      "normals": 9793120,
+      "indices": 9798052,
+      "vertexCount": 822,
+      "indexCount": 4788
+    },
+    "VH_F_pulmonary_vein_R_sup": {
+      "positions": 9817204,
+      "normals": 9830740,
+      "indices": 9837508,
+      "vertexCount": 1128,
+      "indexCount": 6624
+    },
+    "VH_F_right_branch_of_portal_vein": {
+      "positions": 9864004,
+      "normals": 9875284,
+      "indices": 9880924,
+      "vertexCount": 940,
+      "indexCount": 5364
+    },
+    "VH_F_right_colic_artery": {
+      "positions": 9902380,
+      "normals": 9912532,
+      "indices": 9917608,
+      "vertexCount": 846,
+      "indexCount": 4950
+    },
+    "VH_F_right_colic_vein": {
+      "positions": 9937408,
+      "normals": 9949408,
+      "indices": 9955408,
+      "vertexCount": 1000,
+      "indexCount": 5874
+    },
+    "VH_F_right_common_iliac_vein": {
+      "positions": 9978904,
+      "normals": 9987640,
+      "indices": 9992008,
+      "vertexCount": 728,
+      "indexCount": 4158
+    },
+    "VH_F_right_coronary_artery": {
+      "positions": 10008640,
+      "normals": 10041652,
+      "indices": 10058160,
+      "vertexCount": 2751,
+      "indexCount": 16338
+    },
+    "VH_F_right_hepatic_artery": {
+      "positions": 10123512,
+      "normals": 10127772,
+      "indices": 10129904,
+      "vertexCount": 355,
+      "indexCount": 1956
+    },
+    "VH_F_right_hepatic_vein": {
+      "positions": 10137728,
+      "normals": 10144208,
+      "indices": 10147448,
+      "vertexCount": 540,
+      "indexCount": 3132
+    },
+    "VH_F_right_marginal_artery": {
+      "positions": 10159976,
+      "normals": 10169912,
+      "indices": 10174880,
+      "vertexCount": 828,
+      "indexCount": 4908
+    },
+    "VH_F_right_renal_artery": {
+      "positions": 10194512,
+      "normals": 10213808,
+      "indices": 10223456,
+      "vertexCount": 1608,
+      "indexCount": 9594
+    },
+    "VH_F_right_renal_vein": {
+      "positions": 10261832,
+      "normals": 10268948,
+      "indices": 10272508,
+      "vertexCount": 593,
+      "indexCount": 3216
+    },
+    "VH_F_right_uterine_artery": {
+      "positions": 10285372,
+      "normals": 10293844,
+      "indices": 10298080,
+      "vertexCount": 706,
+      "indexCount": 4176
+    },
+    "VH_F_right_uterine_vein": {
+      "positions": 10314784,
+      "normals": 10328884,
+      "indices": 10335936,
+      "vertexCount": 1175,
+      "indexCount": 6996
+    },
+    "VH_F_sigmoid_artery_a": {
+      "positions": 10363920,
+      "normals": 10368780,
+      "indices": 10371212,
+      "vertexCount": 405,
+      "indexCount": 2382
+    },
+    "VH_F_sigmoid_artery_b": {
+      "positions": 10380740,
+      "normals": 10383956,
+      "indices": 10385564,
+      "vertexCount": 268,
+      "indexCount": 1560
+    },
+    "VH_F_sigmoid_artery_c": {
+      "positions": 10391804,
+      "normals": 10395776,
+      "indices": 10397764,
+      "vertexCount": 331,
+      "indexCount": 1938
+    },
+    "VH_F_sigmoid_vein_a": {
+      "positions": 10405516,
+      "normals": 10408108,
+      "indices": 10409404,
+      "vertexCount": 216,
+      "indexCount": 1248
+    },
+    "VH_F_sigmoid_vein_b": {
+      "positions": 10414396,
+      "normals": 10424944,
+      "indices": 10430220,
+      "vertexCount": 879,
+      "indexCount": 5196
+    },
+    "VH_F_sigmoid_vein_c": {
+      "positions": 10451004,
+      "normals": 10455360,
+      "indices": 10457540,
+      "vertexCount": 363,
+      "indexCount": 2100
+    },
+    "VH_F_small_cardiac_vein": {
+      "positions": 10465940,
+      "normals": 10494872,
+      "indices": 10509340,
+      "vertexCount": 2411,
+      "indexCount": 14388
+    },
+    "VH_F_splenic_artery": {
+      "positions": 10566892,
+      "normals": 10602412,
+      "indices": 10620172,
+      "vertexCount": 2960,
+      "indexCount": 17682
+    },
+    "VH_F_splenic_vein": {
+      "positions": 10690900,
+      "normals": 10747336,
+      "indices": 10775556,
+      "vertexCount": 4703,
+      "indexCount": 27762
+    },
+    "VH_F_superior_mesenteric_artery": {
+      "positions": 10886604,
+      "normals": 10904328,
+      "indices": 10913192,
+      "vertexCount": 1477,
+      "indexCount": 8499
+    },
+    "VH_F_superior_mesenteric_vein": {
+      "positions": 10947188,
+      "normals": 10972460,
+      "indices": 10985096,
+      "vertexCount": 2106,
+      "indexCount": 12180
+    },
+    "VH_F_superior_ophthalmic_vein_L": {
+      "positions": 11033816,
+      "normals": 11347700,
+      "indices": 11504644,
+      "vertexCount": 26157,
+      "indexCount": 39240
+    },
+    "VH_F_superior_ophthalmic_vein_R": {
+      "positions": 11661604,
+      "normals": 11975488,
+      "indices": 12132432,
+      "vertexCount": 26157,
+      "indexCount": 39240
+    },
+    "VH_F_superior_rectal_artery": {
+      "positions": 12289392,
+      "normals": 12302004,
+      "indices": 12308312,
+      "vertexCount": 1051,
+      "indexCount": 6240
+    },
+    "VH_F_superior_rectal_vein": {
+      "positions": 12333272,
+      "normals": 12354956,
+      "indices": 12365800,
+      "vertexCount": 1807,
+      "indexCount": 10776
+    },
+    "VH_F_superior_vena_cava": {
+      "positions": 12408904,
+      "normals": 12433336,
+      "indices": 12445552,
+      "vertexCount": 2036,
+      "indexCount": 11934
+    },
+    "VH_F_placenta_vessels": {
+      "positions": 12493288,
+      "normals": 12946852,
+      "indices": 13173636,
+      "vertexCount": 37797,
+      "indexCount": 226734
+    },
+    "VH_F_umbilical_artery_1": {
+      "positions": 14080572,
+      "normals": 14144748,
+      "indices": 14176836,
+      "vertexCount": 5348,
+      "indexCount": 31941
+    },
+    "VH_F_umbilical_artery_2": {
+      "positions": 14304600,
+      "normals": 14379144,
+      "indices": 14416416,
+      "vertexCount": 6212,
+      "indexCount": 37260
+    },
+    "VH_F_umbilical_vein": {
+      "positions": 14565456,
+      "normals": 14626440,
+      "indices": 14656932,
+      "vertexCount": 5082,
+      "indexCount": 30480
+    }
+  }
+}

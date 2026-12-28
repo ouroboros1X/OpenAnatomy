@@ -29,8 +29,8 @@ export const TISSUE_SRGB: readonly string[] = [
  '#e3e0d8', // 2 Connective: pearlescent collagen white (ligaments, tendons, cartilage)
  '#c87378', // 3 Mucosa: healthy gingival/oral pink
  '#a6413b', // 4 Muscle: deep oxygenated striated muscle
- '#c9332d', // 5 Arterial: oxygenated arterial red
- '#376fa3', // 6 Venous: venous blue
+ '#af3731', // 5 Blood-inspired lighter red
+ '#692738', // 6 Blood-inspired deeper red
  '#e5c673', // 7 Nervous: peripheral nerve cream-gold
  '#dab59d', // 8 Brain: cerebral pinkish-cream parenchyma
  '#9c3232', // 9 Cardiac: myocardium red
@@ -128,8 +128,18 @@ const anatomicalMap: [RegExp,string][] = [
 
 const teachingPalette = ['#61b8f2','#56cfa6','#e8c547','#ed7d61','#a57ef5','#42d1e0','#f29e4c','#77d968','#e86ea5','#95a8f7'];
 
+// Illustrative blood tint, not a simulation of vessel wall optics or oxygen saturation.
+export function surfaceTissue(part:{name:string;system:SystemId}):TissueKind {
+ const kind=classifyTissue(part);
+ if(kind===TissueKind.Arterial&&/\bpulmonary (?:artery|arteries|trunk)\b/i.test(part.name))return TissueKind.Venous;
+ if(kind===TissueKind.Venous&&/\bpulmonary veins?\b/i.test(part.name))return TissueKind.Arterial;
+ return kind;
+}
+
 export function clinicalColorForPart(part:{id:string;name:string;system:SystemId}):string {
  const tissue=classifyTissue(part);
+ if(tissue===TissueKind.Arterial)return '#c9332d';
+ if(tissue===TissueKind.Venous)return '#376fa3';
  if(tissue===TissueKind.Enamel)return '#f5f1e4';
  if(tissue===TissueKind.Connective)return '#e3e0d8';
  if(tissue===TissueKind.Mucosa)return '#cf7076';

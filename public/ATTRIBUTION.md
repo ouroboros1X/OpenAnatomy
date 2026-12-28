@@ -33,3 +33,11 @@ Phase 2 repacks the male and female model arrays losslessly for system and heigh
 Phase 3 also derives a local relation index from the DBCLS [IS-A inclusion table](https://doi.org/10.18908/lsdba.nbdc00837-003) and [PART-OF inclusion table](https://doi.org/10.18908/lsdba.nbdc00837-004), retaining only resolvable endpoint IDs. Both tables are under the archive's CC BY 4.0 terms.
 
 The home screen preview is a cropped WebP render of the BodyParts3D geometry in Human Atlas. The dataset credit and CC BY 4.0 terms above apply to this preview.
+
+## Vascular detail update
+
+The vascular layers restore published mesh detail without the additional viewer simplification described above. Original BodyParts3D source meshes remain CC BY 4.0. The combined male vascular adaptation including the additional Z-Anatomy geometry is distributed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+- [Z-Anatomy](https://github.com/Z-Anatomy/Models-of-human-anatomy/tree/4a317a3b751835be3f4dcbc5550d3b7cd2cb8e97), CC BY-SA 4.0. Human model based on BodyParts3D, The Database Center for Life Science, CC BY 4.0. Head and neck vessels extracted from Startup.blend, triangulated, converted to Y-up coordinates, trimmed and locally registered at selected junctions. No clinical validation or endorsement is implied.
+- Kristen Browne and Heidi Schlehlein, [Human Reference Atlas Blood Vasculature, Female v1.3](https://doi.org/10.48539/HBM322.KKFC.394), CC BY 4.0.
+- Heidi Schlehlein, [Human Reference Atlas Placenta, Full Term, Female v1.1](https://doi.org/10.48539/HBM593.ZRJH.644), CC BY 4.0. HRA vertices transformed to atlas coordinates and normals quantized. Placental anatomy remains in the pregnancy layer.

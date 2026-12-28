@@ -1,0 +1,238 @@
+{
+  "renderer": "ANGLE (NVIDIA Corporation, NVIDIA GeForce RTX 2050/PCIe/SSE2, OpenGL ES 3.2)",
+  "url": "http://127.0.0.1:42011/",
+  "zoom": [],
+  "isolation": [
+    {
+      "names": [
+        "Head and neck vessels"
+      ],
+      "startingViewDirection": [
+        4.441102152987425e-16,
+        -0.01999599993350791,
+        -0.999800060005329
+      ],
+      "selectedCount": 278,
+      "renderedVisibleCount": 278,
+      "preIsolationVisibleCount": 574,
+      "cameraRotationDegrees": 0,
+      "screenBounds": {
+        "center": {
+          "x": 669.9999976158142,
+          "y": 471.8594621014899,
+          "z": 0.9982359528893648
+        },
+        "minX": 545.8128795160733,
+        "maxX": 794.1871157155553,
+        "minY": 221.44115484277313,
+        "maxY": 725.8713532970629,
+        "depthValid": true
+      },
+      "canvas": {
+        "x": 0,
+        "y": 46,
+        "width": 1440,
+        "height": 854
+      },
+      "overlappingPanels": [],
+      "projectedCenterToPrincipalPixels": 0,
+      "freeRectangle": {
+        "available": {
+          "x": 254,
+          "y": 148,
+          "width": 832,
+          "height": 651.3125,
+          "center": {
+            "x": 670,
+            "y": 473.65625
+          }
+        },
+        "projectedBoxCenterToFreeCenterPixels": 0,
+        "maximumOccupancy": 0.7745
+      },
+      "centerToForwardRayWorld": 0,
+      "geometryTranslationDelta": 0,
+      "insideCanvas": true,
+      "isolatedOnly": true,
+      "restoration": {
+        "viewMaxDelta": 0,
+        "projectionMaxDelta": 0,
+        "restoredVisibleCount": 574,
+        "visibilityRestored": true
+      },
+      "pass": true
+    },
+    {
+      "names": [
+        "Left external carotid artery"
+      ],
+      "startingViewDirection": [
+        4.57651783613687e-16,
+        -0.01999599993350791,
+        -0.999800060005329
+      ],
+      "selectedCount": 1,
+      "renderedVisibleCount": 1,
+      "preIsolationVisibleCount": 297,
+      "cameraRotationDegrees": 0,
+      "screenBounds": {
+        "center": {
+          "x": 670.0000098714511,
+          "y": 473.87042737272157,
+          "z": 0.9905978507516341
+        },
+        "minX": 608.5590635386939,
+        "maxX": 731.4409569170534,
+        "minY": 219.8585334175337,
+        "maxY": 727.4533034033386,
+        "depthValid": true
+      },
+      "canvas": {
+        "x": 0,
+        "y": 46,
+        "width": 1440,
+        "height": 854
+      },
+      "overlappingPanels": [],
+      "projectedCenterToPrincipalPixels": 0.0003,
+      "freeRectangle": {
+        "available": {
+          "x": 254,
+          "y": 148,
+          "width": 832,
+          "height": 651.3125,
+          "center": {
+            "x": 670,
+            "y": 473.65625
+          }
+        },
+        "projectedBoxCenterToFreeCenterPixels": 0.0003,
+        "maximumOccupancy": 0.7793
+      },
+      "centerToForwardRayWorld": 0,
+      "geometryTranslationDelta": 0,
+      "insideCanvas": true,
+      "isolatedOnly": true,
+      "restoration": {
+        "viewMaxDelta": 0,
+        "projectionMaxDelta": 0,
+        "restoredVisibleCount": 297,
+        "visibilityRestored": true
+      },
+      "pass": true
+    },
+    {
+      "names": [
+        "Reference blood vessels"
+      ],
+      "startingViewDirection": [
+        4.440181798774623e-16,
+        -0.01999599993350791,
+        -0.999800060005329
+      ],
+      "selectedCount": 110,
+      "renderedVisibleCount": 110,
+      "preIsolationVisibleCount": 201,
+      "cameraRotationDegrees": 0,
+      "screenBounds": {
+        "center": {
+          "x": 669.9999976158142,
+          "y": 473.40400738606394,
+          "z": 0.9991471827980201
+        },
+        "minX": 608.5621675315269,
+        "maxX": 731.4378277001016,
+        "minY": 219.89652973272482,
+        "maxY": 727.4158861891483,
+        "depthValid": true
+      },
+      "canvas": {
+        "x": 0,
+        "y": 46,
+        "width": 1440,
+        "height": 854
+      },
+      "overlappingPanels": [],
+      "projectedCenterToPrincipalPixels": 0,
+      "freeRectangle": {
+        "available": {
+          "x": 254,
+          "y": 148,
+          "width": 832,
+          "height": 651.3125,
+          "center": {
+            "x": 670,
+            "y": 473.65625
+          }
+        },
+        "projectedBoxCenterToFreeCenterPixels": 0,
+        "maximumOccupancy": 0.7792
+      },
+      "centerToForwardRayWorld": 0,
+      "geometryTranslationDelta": 0,
+      "insideCanvas": true,
+      "isolatedOnly": true,
+      "restoration": {
+        "viewMaxDelta": 0,
+        "projectionMaxDelta": 0,
+        "restoredVisibleCount": 201,
+        "visibilityRestored": true
+      },
+      "pass": true
+    }
+  ],
+  "regressions": [
+    {
+      "name": "idle render on demand",
+      "intervalMs": 240,
+      "draws": 0
+    }
+  ],
+  "initial": {
+    "canvas": {
+      "x": 0,
+      "y": 46,
+      "width": 1440,
+      "height": 854
+    },
+    "projection": [
+      1.939797282218933,
+      0,
+      0,
+      0,
+      0,
+      3.270852565765381,
+      0,
+      0,
+      0,
+      0,
+      -1.0000200271606445,
+      -1,
+      0,
+      0,
+      -0.002000019885599613,
+      0
+    ],
+    "view": [
+      0.9438583850860596,
+      -0.018678313121199608,
+      0.32982194423675537,
+      0,
+      0,
+      0.9984002709388733,
+      0.05654090642929077,
+      0,
+      -0.33035042881965637,
+      -0.053366608917713165,
+      0.9423484802246094,
+      0,
+      -5.065392549852277e-16,
+      -0.6789122223854065,
+      -4.038447856903076,
+      1
+    ],
+    "draws": 77
+  },
+  "exceptions": [],
+  "failures": []
+}
