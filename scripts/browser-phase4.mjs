@@ -35,7 +35,7 @@ export async function checkPhase4(client,waitFor,profile) {
  await capture('after-desktop');
  await click('Home');await check(`document.querySelector('.atlas-intro img')?.naturalWidth>0`);
  await capture('after-home');
- await click('Library');await check(`document.querySelectorAll('.library-title option').length===2`);
+ await click('Library');await check(`document.querySelectorAll('.library-title option').length===3`);
  await check(`!!document.querySelector('.module-card')&&!document.querySelector('.role-switcher')`);
  await click('Find a structure','document.querySelector(".library-sections")');
  await click('compact library view');await check(`!!document.querySelector('.catalog-results.catalog-compact')`);

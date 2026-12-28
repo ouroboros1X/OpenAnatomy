@@ -31,7 +31,24 @@ for(const model of catalog.models){
    if(view.id.startsWith('skull-'))assert.doesNotMatch(part.name,/vertebra|hyoid|artery|vein/i);
   }
  }
- if(model.id==='male'){
+ if(model.id==='female-study'){
+  const hra=JSON.parse(fs.readFileSync('public'+catalog.models.find(m=>m.id==='female').manifest));
+  const cache=new Map();
+  function geometry(a,p){
+   const file='public'+a.chunks[p.chunk].url;
+   if(!cache.has(file))cache.set(file,fs.readFileSync(file));
+   const b=cache.get(file);
+   return [b.subarray(p.positions,p.positions+p.vertexCount*12),b.subarray(p.normals,p.normals+p.vertexCount*6),b.subarray(p.indices,p.indices+p.indexCount*4)];
+  }
+  for(const p of hra.parts.filter(p=>['reproductive','pregnancy','integumentary'].includes(p.system)&&p.id!=='VH_F_skin')){
+   const kept=partsById.get(p.id);
+   assert.equal(kept.name,p.name);
+   assert.deepEqual(geometry(atlas,kept),geometry(hra,p),p.name);
+  }
+  for(const p of atlas.parts)assert.doesNotMatch(p.name,/testicular|penis|penile|scrotal|prostate|spermatic/i);
+  assert.equal(model.coverage.skeletal,catalog.models.find(m=>m.id==='male').coverage.skeletal);
+ }
+ if(model.id==='male'||model.id==='female-study'){
   assert.equal(viewParts('hand-bones').length,27);
   assert.ok(viewParts('hand-bones').some(p=>p.name==='Left trapezoid'));
   assert.ok(viewParts('lower-limb-bones').some(p=>p.name==='Left femur'));

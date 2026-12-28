@@ -3,7 +3,7 @@ import {execFileSync} from 'node:child_process';
 import {mkdirSync, readFileSync, renameSync, writeFileSync} from 'node:fs';
 import {resolve, basename} from 'node:path';
 import {fileURLToPath} from 'node:url';
-import {gzipSync} from 'node:zlib';
+import {gunzipSync,gzipSync} from 'node:zlib';
 import {prepareRelationships} from './prepare-relationships.mjs';
 
 const root = fileURLToPath(new URL('..', import.meta.url));
@@ -240,8 +240,9 @@ function unpack(buffer, part) {
 }
 
 function pack(source, rawManifest, readChunk) {
-  const known = referenceLock[source.id];
-  if (known && digest(rawManifest)!==known[source.id==='female'?'atlas-female.json':'atlas.json']) {
+  const baseId=source.id==='female-study'?'female':source.id;
+  const known = referenceLock[baseId];
+  if (known && digest(rawManifest)!==known[baseId==='female'?'atlas-female.json':'atlas.json']) {
     throw new Error('Reference manifest hash mismatch: '+source.id);
   }
   const atlas = JSON.parse(rawManifest);
@@ -259,9 +260,9 @@ function pack(source, rawManifest, readChunk) {
     return buffer;
   });
   if(source.id==='male')normalizeMaleAtlas(atlas,original);
-  if(source.id==='female')normalizeFemaleAtlas(atlas,original);
-  if(source.id==='male'||source.id==='female'){
-    const prefix=resolve(root,'data/vascular',source.id);
+  if(baseId==='female')normalizeFemaleAtlas(atlas,original);
+  if(source.id==='male'||baseId==='female'){
+    const prefix=resolve(root,'data/vascular',baseId);
     const full=JSON.parse(readFileSync(prefix+'.json','utf8'));
     const bytes=readFileSync(prefix+'.bin');
     if(digest(bytes)!==full.sha256)throw Error('Reference vessel digest mismatch');
@@ -293,7 +294,23 @@ function pack(source, rawManifest, readChunk) {
       (p.id.startsWith('ZA-')||p.bounds[1][1]>1.47||/common carotid|internal jugular|subclavian (artery|vein)|brachiocephalic (artery|vein)|arch of aorta/i.test(p.name)));
     atlas.concepts.push({id:'atlas:head-neck-vessels',name:'Head and neck vessels',elements:vessels.map(p=>p.id)});
   }
-  if(source.id==='female'){
+  if(source.id==='female-study'){
+    // Use one musculoskeletal frame. The HRA skin and joint segments fit a different body.
+    atlas.parts=atlas.parts.filter(p=>!['skeletal','muscular','connective'].includes(p.system)&&p.id!=='VH_F_skin');
+    const retained=new Set(atlas.parts.map(p=>p.id));
+    atlas.concepts=atlas.concepts.map(c=>({...c,elements:c.elements.filter(id=>retained.has(id))})).filter(c=>c.elements.length);
+    const dir=resolve(root,'data/female-study');
+    const study=JSON.parse(readFileSync(resolve(dir,'parts.json')));
+    const bytes=gunzipSync(readFileSync(resolve(dir,'geometry.bin.gz')));
+    if(digest(bytes)!==study.sha256)throw Error('Female study geometry digest mismatch');
+    const chunk=original.push(bytes)-1;
+    for(const part of study.parts){
+      atlas.parts.push({...part,chunk});
+      atlas.concepts.push({id:part.conceptId,name:part.name,elements:[part.id]});
+    }
+    atlas.version=source.version;
+  }
+  if(baseId==='female'){
     atlas.concepts.push({id:'atlas:reference-vessels',name:'Reference blood vessels',elements:atlas.parts.filter(p=>['arterial','venous'].includes(p.system)).map(p=>p.id)});
   }
   const groups = new Map(), ids = new Set(), duplicates = [], fingerprints = new Map();
@@ -368,7 +385,7 @@ function pack(source, rawManifest, readChunk) {
     compressedBytes:chunks.reduce((n,c)=>n+c.gzipBytes,0), chunks:chunks.length, duplicates,
     coverage, meshReviewStatus:'automatically-validated', medicalReviewStatus:'pending-medical-review',
     unmappedMeshConcepts:parts.filter(p=>!conceptIds.has(p.conceptId)).length,
-    sourceRevision:source.id==='female'?femaleRef:undefined,
+    sourceRevision:baseId==='female'?femaleRef:undefined,
     meshesWithoutConceptMembership:parts.filter(p=>!membership.has(p.id)).length,
     manifestInputSha256:digest(rawManifest), inputSha256:original.map(digest)};
 }
@@ -389,7 +406,14 @@ try {
 } catch {
   console.warn('Female reference unavailable. Include the pinned upstream commit or restore its cached source files.');
 }
-if (female) models.push(pack(hra,female,historical));
+if (female) {
+  const study={...hra,id:'female-study',title:'Adult female · Whole-body study',
+    source:'Human Reference Atlas + Female Atlas (adapted BodyParts3D)',version:'1.5 + b0a20fa',
+    url:'https://github.com/HiMahendraBeniwal/female-atlas/tree/b0a20fa3a009ca5f6bfa07b7479312e04c862af2',
+    attribution:hra.attribution+' · BodyParts3D © DBCLS, adapted by Mahendra Beniwal',
+    limitations:'Hybrid study model. HRA organs and adapted BodyParts3D geometry may overlap or leave gaps. Vessels are incomplete. Awaiting anatomical review.'};
+  models.push(pack(study,female,historical),pack({...hra,title:'Female HRA · Organ reference'},female,historical));
+}
 const extra = process.argv[2] || process.env.ATLAS_EXTRA_SOURCE;
 if (extra) {
   const config = JSON.parse(readFileSync(resolve(extra,'source.json')));

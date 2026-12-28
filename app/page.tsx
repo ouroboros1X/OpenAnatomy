@@ -625,6 +625,7 @@ export default function Home(){
    <div className="reference-body">
     <span className="reference-category">Active model</span>
     <h3>{model?.title??'Anatomical model'}</h3>
+    {model?.id==='female-study'&&<p>{model.limitations}</p>}
 
     <dl><div><dt>Pieces</dt><dd>{atlas?.parts.length.toLocaleString()??'—'}</dd></div>
      <div><dt>Concepts</dt><dd>{atlas?.concepts.length.toLocaleString()??'—'}</dd></div></dl>

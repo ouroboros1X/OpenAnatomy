@@ -8,7 +8,7 @@ import {validatePersonalBackup,restorePersonalBackup,encodePersonalBackup,decode
 const plan=validateOfflinePlan(JSON.parse(await readFile('dist/offline-packages.json')));
 assert.deepEqual(resolvePackages(plan,'male-reference').map(pkg=>pkg.id),['male-skeleton','male-reference']);
 const catalog=JSON.parse(await readFile('dist/atlas-assets/catalog.json'));
-for(const id of ['male','female']){
+for(const id of ['male','female-study','female']){
  const model=catalog.models.find(m=>m.id===id);
  const atlas=JSON.parse(await readFile('dist'+model.manifest));
  assert.ok(atlas.chunks.length>0);

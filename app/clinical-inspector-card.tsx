@@ -4,6 +4,7 @@ import {Badge} from '@/components/ui/badge';
 import {Button} from '@/components/ui/button';
 import {Separator} from '@/components/ui/separator';
 import type {Part,SystemId} from './anatomy';
+import {structureNote} from './structure-notes';
 import {clinicalBriefFor} from './clinical-briefs';
 import {nearbyMeshes} from './exploration';
 import {makeFlashcard,readStudySnapshot,saveStudy} from './education';
@@ -26,6 +27,7 @@ export function ClinicalInspectorCard({
 }) {
  const [showNearby,setShowNearby]=useState(false);
  const [cardNotice,setCardNotice]=useState('');
+ const note=structureNote(name);
  const brief=useMemo(()=>clinicalBriefFor(name,system),[name,system]);
  const nearby=useMemo(
   ()=>showNearby?nearbyMeshes(parts,selectedIds,['arterial','venous','nervous'],6):[],
@@ -36,8 +38,8 @@ export function ClinicalInspectorCard({
   try{
    const snap=readStudySnapshot();
    const card=makeFlashcard(
-    `${name} — clinical landmarks & high-yield relevance?`,
-    `${brief.landmarks}\n\nPearl: ${brief.studentPearl}`,
+    note?`Describe ${name}.`:`${name} — clinical landmarks & high-yield relevance?`,
+    note?note.text:`${brief.landmarks}\n\nPearl: ${brief.studentPearl}`,
     system,
    );
    saveStudy({...snap.state,flashcards:[card,...snap.state.flashcards]},snap.raw);
@@ -54,6 +56,12 @@ export function ClinicalInspectorCard({
    </Badge>
   </div>
 
+   {note&&<section className="clinical-block highlight" aria-label="Structure anatomy">
+    <h4>Structure and function</h4>
+    <p>{note.text}</p>
+    <a className="source-link" href={note.url} target="_blank" rel="noreferrer">{note.title}</a>
+    {note.reading&&<p>Further reading · {note.reading}</p>}
+   </section>}
    <div className="clinical-block highlight">
     <h4><Stethoscope size={13}/> Clinical &amp; surgical significance</h4>
     <p>{brief.clinicalSignificance}</p>
