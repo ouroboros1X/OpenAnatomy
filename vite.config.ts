@@ -28,7 +28,7 @@ export default defineConfig({
    const target=join(outDir,'atlas-assets');
    const catalog=JSON.parse(readFileSync(join(generated,'catalog.json'),'utf8'));
    mkdirSync(target,{recursive:true});
-   for(const file of ['ATTRIBUTION.md','favicon.svg','atlas-skeleton.webp']){
+   for(const file of ['ATTRIBUTION.md','favicon.svg','atlas-skeleton.webp','atlas-bust.webp']){
     copyFileSync(join(publicDir,file),join(outDir,file));
    }
    copyFileSync(path('./data/medical-modules.json'),join(outDir,'medical-modules.json'));

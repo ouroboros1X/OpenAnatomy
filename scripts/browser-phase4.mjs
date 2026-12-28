@@ -33,9 +33,11 @@ export async function checkPhase4(client,waitFor,profile) {
  };
  const evidence={layouts:[],themes:[]};
  await capture('after-desktop');
- await click('Home');await check(`document.querySelector('.catalog-hero img')?.naturalWidth>0`);
+ await click('Home');await check(`document.querySelector('.atlas-intro img')?.naturalWidth>0`);
  await capture('after-home');
- await click('Library');await check(`document.querySelectorAll('.catalog-models article').length===2`);
+ await click('Library');await check(`document.querySelectorAll('.library-title option').length===2`);
+ await check(`!!document.querySelector('.module-card')&&!document.querySelector('.role-switcher')`);
+ await click('Find a structure','document.querySelector(".library-sections")');
  await click('compact library view');await check(`!!document.querySelector('.catalog-results.catalog-compact')`);
  await click('grid library view');
  await capture('after-library');
@@ -47,11 +49,11 @@ export async function checkPhase4(client,waitFor,profile) {
  await useKey('Enter','Enter',13);
  await check(`document.querySelector('.detail-sheet .structure-title')?.textContent.toLowerCase().includes('femur')`);
  await click('Bookmark structure');await check(`!!document.querySelector('.bookmark-control[aria-pressed=true]')`);
- assert.equal(await evaluate(`getComputedStyle(document.querySelector('.detail-sheet .primary-action')).color`),'rgb(0, 0, 0)');
- assert.equal(await evaluate(`getComputedStyle(document.querySelector('.detail-sheet .structure-description')).color`),'rgb(170, 178, 199)');
+ assert.equal(await evaluate(`getComputedStyle(document.querySelector('.detail-sheet .primary-action')).color`),'rgb(255, 255, 255)');
+ assert.equal(await evaluate(`getComputedStyle(document.querySelector('.detail-sheet .structure-description')).color`),'rgb(73, 97, 110)');
  await capture('after-inspector');
  const title=await evaluate(`document.querySelector('.detail-sheet .structure-title').textContent`);
- await click('Home');await click(title,'document.querySelector(".catalog-directory")');
+ await click('Home');await click(title,'document.querySelectorAll(".workspace-list")[1]');
  await check(`document.querySelector('.detail-sheet .structure-title')?.textContent===${JSON.stringify(title)}`);
  evidence.libraryAndBookmark=title;
  await click('Reset view and layers');
@@ -59,7 +61,7 @@ export async function checkPhase4(client,waitFor,profile) {
  await capture('after-settings');
  for(const name of ['OLED Black','Arctic Light','Ocean Glass','Clinical White','Midnight Blue','Rose Quartz','Sepia Study','High Contrast','System','Obsidian']){
   await pick('Theme',name);
-  const applied=await check(`document.documentElement.dataset.atlasTheme===${JSON.stringify(name==='System'?'Arctic Light':name)}&&document.documentElement.dataset.atlasTheme`);
+  const applied=await check(`document.documentElement.dataset.atlasTheme===${JSON.stringify(name==='System'?'Paper & Brass':name)}&&document.documentElement.dataset.atlasTheme`);
   evidence.themes.push([name,applied]);
   if(name==='High Contrast'||name==='Arctic Light')await capture('theme-'+name.toLowerCase().split(' ').join('-'));
  }
@@ -98,7 +100,7 @@ export async function checkPhase4(client,waitFor,profile) {
  await send('DOM.setFileInputFiles',{nodeId,files:[testTheme]});
  await check(`document.querySelector('.setting-message')?.textContent==='Theme imported.'`);
  const saved=await evaluate(`JSON.parse(localStorage.getItem('human-atlas-interface-v1'))`);
- assert.equal(saved.accent,'#b6b2ff');assert.equal(saved.blur,20);assert.equal(saved.unsafe,undefined);assert.equal(saved.theme,'Custom');
+ assert.equal(saved.accent,'#086962');assert.equal(saved.blur,20);assert.equal(saved.unsafe,undefined);assert.equal(saved.theme,'Custom');
  evidence.safeThemeRoundTrip=true;
  await useKey('Escape','Escape',27);
  await check(`!document.querySelector('dialog[open]')`);

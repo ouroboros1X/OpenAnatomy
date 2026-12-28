@@ -1,5 +1,7 @@
 import {useMemo,useState} from 'react';
-import {CheckCircle2,ClipboardList,Crosshair,Download,Eye,FileText,GraduationCap,ShieldCheck,Sparkles,Stethoscope,X} from 'lucide-react';
+import {CheckCircle2,Crosshair,Download,Eye,FileText,GraduationCap,ShieldCheck,Sparkles,Stethoscope,X} from 'lucide-react';
+import {Badge} from '@/components/ui/badge';
+import {Separator} from '@/components/ui/separator';
 import type {Atlas,ModelRecord,Part,SystemId} from './anatomy';
 import {SYSTEMS} from './anatomy';
 import {clinicalBriefFor} from './clinical-briefs';
@@ -110,21 +112,25 @@ export function ClinicalWorkbench({
  return <aside className="clinical-workbench glass" aria-label="US Hospital clinical and student workbench">
   <header className="workbench-head">
    <div>
-    <span className="workbench-badge"><ShieldCheck size={12}/> Local-only · Zero PHI</span>
+    <Badge variant="outline" className="workbench-badge !border-[var(--ha-border)] !bg-[var(--ha-raised)] !text-[var(--ha-link)]">
+     <ShieldCheck size={11}/> Local-only · Zero PHI
+    </Badge>
     <h2>Clinical &amp; Study Workbench</h2>
    </div>
    <button type="button" className="workbench-close" aria-label="Close clinical workbench" onClick={()=>{onClearSpotter();onClose();}}><X size={18}/></button>
   </header>
 
   <nav className="workbench-tabs" aria-label="Workbench modes">
-   <button type="button" aria-pressed={tab==='cases'} onClick={()=>{onClearSpotter();setTab('cases');}}><Stethoscope size={14}/> Clinical Cases</button>
-   <button type="button" aria-pressed={tab==='practical'} onClick={()=>setTab('practical')}><GraduationCap size={14}/> 3D Practical</button>
-   <button type="button" aria-pressed={tab==='consult'} onClick={()=>{onClearSpotter();setTab('consult');}}><ClipboardList size={14}/> Patient Consult</button>
+   {(['cases','practical','consult'] as const).map(mode=>
+    <button type="button" key={mode} aria-pressed={tab===mode} onClick={()=>{
+     if(mode!=='practical')onClearSpotter();
+     setTab(mode);
+    }}>{mode[0].toUpperCase()+mode.slice(1)}</button>)}
   </nav>
 
   <div className="workbench-body">
    {tab==='cases'&&<div className="workbench-cases">
-    <p className="workbench-intro">US hospital clinical correlations &amp; USMLE clerkship vignettes. Click <strong>Inspect in 3D</strong> to isolate and orbit the exact anatomical structure.</p>
+    <p className="workbench-intro">Clinical correlations &amp; USMLE clerkship vignettes. Select <strong>Inspect in 3D</strong> to isolate and frame the structure.</p>
     {CLINICAL_CASES.map(c=>{
      const picked=caseAnswers[c.id];
      const answered=picked!==undefined;
@@ -146,6 +152,7 @@ export function ClinicalWorkbench({
        <p>{c.rationale}</p>
        <a href={c.referenceUrl} target="_blank" rel="noreferrer">{c.referenceLabel}</a>
       </div>}
+      <Separator className="!bg-[var(--ha-border)]"/>
       <div className="case-actions">
        <button type="button" className="workbench-primary" disabled={!atlas} onClick={()=>{
         if(!atlas)return;
@@ -168,14 +175,14 @@ export function ClinicalWorkbench({
      <div className="practical-score"><span>Score</span><strong>{spotScore.correct}/{spotScore.attempted}</strong></div>
     </div>
     {!spotter?<div className="practical-empty">
-     <GraduationCap size={28}/>
+     <GraduationCap size={26}/>
      <h3>Interactive 3D Anatomy Spotter</h3>
-     <p>Isolates and frames real structures from {spotRegion} while hiding names in the HUD—just like a US medical school gross anatomy practical.</p>
+     <p>Isolates and frames structures from {spotRegion} while hiding HUD labels—mirroring a gross anatomy lab practical.</p>
      <button type="button" className="workbench-primary" disabled={!atlas} onClick={()=>startNextSpotter(spotRegion)}>Start 3D practical question</button>
     </div>:<article className="spotter-card">
      <span className="case-specialty">{spotter.region} · Pin Identification</span>
      <h3>Identify the highlighted 3D structure</h3>
-     <p className="workbench-intro">Drag or scroll in the 3D viewport beside this panel to examine surrounding landmarks before answering.</p>
+     <p className="workbench-intro">Drag or scroll in the 3D viewport beside this panel to inspect surrounding landmarks before answering.</p>
      <div className="case-options">
       {spotter.options.map(opt=>{
        const answered=spotPick!==null;
@@ -216,7 +223,7 @@ export function ClinicalWorkbench({
       <button type="button" disabled={consultBusy} onClick={()=>exportHandout(true)}><FileText size={14}/> Print Visit Sheet</button>
      </div>
     </>:<div className="practical-empty">
-     <Stethoscope size={28}/>
+     <Stethoscope size={26}/>
      <h3>Select any structure in 3D</h3>
      <p>Tap an organ, bone, vessel, or joint in the 3D viewer to generate plain-language patient explanations, surgical landmarks, and an offline visual handout.</p>
     </div>}

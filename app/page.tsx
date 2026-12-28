@@ -1,7 +1,7 @@
 import {flushSync} from 'react-dom';
 import {registerAtlasTools} from './agent-tools';
 import {lazy,Suspense,useEffect,useMemo,useReducer,useRef,useState,type ComponentProps} from 'react';
-import {Activity,ArrowUpRight,HeartPulse,Bookmark,ChevronRight,Columns2,Focus,FolderOpen,Grid2X2,ListTree,Info,Layers3,Palette,Pause,PenTool,Redo2,RotateCcw,RotateCw,Ruler,Scissors,Search,SlidersHorizontal,Stethoscope,Undo2,X} from 'lucide-react';
+import {BookOpen,Activity,ArrowUpRight,HeartPulse,Bookmark,ChevronRight,Columns2,Focus,FolderOpen,Grid2X2,ListTree,Info,Layers3,Palette,Pause,PenTool,Redo2,RotateCcw,RotateCw,Ruler,Scissors,Search,SlidersHorizontal,Stethoscope,Undo2,X} from 'lucide-react';
 import {Button} from '@/components/ui/button';
 import {Badge} from '@/components/ui/badge';
 import {Slider} from '@/components/ui/slider';
@@ -21,7 +21,6 @@ import {downloadLocal,DrawingLayer} from './drawing-layer';
 import {MAX_SESSION_BYTES,WORKSPACE_STORAGE,readCamera,validateWorkspace,type Annotation,type Measurement,type MeasurementKind,type SavedWorkspace,type WorkspaceData} from './workspace-data';
 import {AtlasCommands,CatalogScreen,StudioHeader,type CommandItem,type StructureLink,type StudioScreen} from './studio-shell';
 import type {ResolvedClinicalModule} from './clinical-modules';
-import type {WorkspaceRole} from './clinical-inspector-card';
 import type {WorkbenchTab} from './clinical-workbench';
 import type {MedicalModule} from './medical-content';
 import {applyInterface,lighting,loadInterface,resolveStage,saveInterface,selectLayout,toolLabels,type InterfaceSettings,type ToolId} from './interface-settings';
@@ -125,7 +124,6 @@ export default function Home(){
  const [presenting,setPresenting]=useState(false),[previewIsolation,setPreviewIsolation]=useState(false);
  const [context,setContext]=useState<{id:string;x:number;y:number}|null>(null);
  const [notes,setNotes]=useState(''),[annotations,setAnnotations]=useState<Annotation[]>([]);
- const [role,setRole]=useState<WorkspaceRole>('clinical');
  const [activeModule,setActiveModule]=useState<ResolvedClinicalModule|null>(null);
  const [workbench,setWorkbench]=useState<{open:boolean;tab:WorkbenchTab}>({open:false,tab:'cases'});
  const [spotterActive,setSpotterActive]=useState<{partId:string;revealed:boolean}|null>(null);
@@ -272,8 +270,8 @@ export default function Home(){
   dispatch({type:'reset'});
   setActiveModule(mod);
   setScreen('viewer');
-  setState(s=>({...endIsolation(s),visible:mod.systems,scope:mod.partIds,selected:[],isolate:false,explode:0,view:mod.view,rotate:false,fitVisible:(s.fitVisible??0)+1}));
-  setAppearance(a=>({...a,colorCoded:!!mod.colorCoded,clips:mod.clips??[],ghost:false,opacity:1}));
+  setState(s=>({...endIsolation(s),reset:s.reset+1,region:undefined,chosen:undefined,visible:mod.systems,scope:mod.partIds,selected:[],isolate:false,explode:0,view:mod.view,rotate:false,fitVisible:(s.fitVisible??0)+1}));
+  setAppearance(a=>({...a,colors:{},colorCoded:!!mod.colorCoded,clips:mod.clips??[],ghost:false,opacity:1}));
  };
  const captureViewportUrl=(done:(url?:string)=>void)=>{
   if(!atlas){done(undefined);return;}
@@ -572,25 +570,23 @@ export default function Home(){
  ];
  return <main className={'studio atlas-interface'+(compare?' is-comparing':'')+(presenting?' atlas-presentation':'')}
    data-left={interfaceSettings.left} data-right={interfaceSettings.right}>
-  <StudioHeader screen={screen} role={role} setRole={next=>{setRole(next);if(next==='consult'){navigate('viewer');setWorkbench({open:true,tab:'consult'});}else if(next==='student'&&workbench.open){setWorkbench(w=>({...w,tab:'practical'}));}}} navigate={navigate} openCommands={()=>setCommandsOpen(true)} settings={()=>{cancelPointerTool();setSettingsOpen(true);}} study={()=>{cancelPointerTool();setEducationOpen(true);}} openClinical={()=>{navigate('viewer');setDetails(false);setWorkbench(w=>({open:!w.open,tab:role==='consult'?'consult':role==='student'?'practical':'cases'}));}}/>
+  <StudioHeader screen={screen} navigate={navigate} openCommands={()=>setCommandsOpen(true)} settings={()=>{cancelPointerTool();setSettingsOpen(true);}} study={()=>{cancelPointerTool();setEducationOpen(true);}} openClinical={()=>{navigate('viewer');setDetails(false);setWorkbench(w=>({open:!w.open,tab:'cases'}));}}/>
   <div className="atlas-viewer" inert={screen!=='viewer'} data-offscreen={screen!=='viewer'}>
   {atlas&&<AnatomyScene atlas={atlas} state={renderState} onSelect={choosePart} onProgress={setProgress} onError={setError} cameraBookmark={cameraBookmark} retry={retry} tools={sceneTools}/>}
   {compare&&<Suspense fallback={null}><CompareView presentation={{stage,lights,reducedMotion:reduced||interfaceSettings.motion===0}} models={catalog} primary={modelId} linkedCamera={cameraBookmark} onClose={()=>setCompare(false)}/></Suspense>}
   <DrawingLayer active={!!drawing} color={drawing??appearance.color} annotations={showAnnotations?annotations:[]} onStroke={onStroke}/>
   <div className="atlas-ribbon">
    <header className="identity viewport-identification">
-    <div className="viewport-heading"><h1>3D explorer</h1><span className="identity-meta">{atlas?.parts.length.toLocaleString()} pieces</span></div>
+    <div className="viewport-heading">{screen==='viewer'&&<h1>3D explorer</h1>}<span className="identity-meta">{atlas?.parts.length.toLocaleString()} pieces</span></div>
     {catalog.length>0&&<label className="anatomy-choice phase2-model">
      <select aria-label="Anatomical model" value={modelId} onChange={e=>setModelId(e.target.value)}>
-      {catalog.map(m=><option value={m.id} key={m.id}>{m.title}</option>)}
+      {catalog.map(m=><option value={m.id} key={m.id}>{m.title.split(' · ')[0]}</option>)}
      </select>
     </label>}
    </header>
    <nav className="atlas-workbar glass" aria-label="Atlas workspace">
-    <Button variant="ghost" aria-label="Regional 3D modules" onClick={()=>navigate('library')}><Grid2X2 size={15}/><span>Modules</span></Button>
-    <Button variant="ghost" aria-label="Clinical cases and consult" aria-pressed={workbench.open} onClick={()=>{cancelPointerTool();setDetails(false);setWorkbench(w=>({open:!w.open,tab:role==='consult'?'consult':role==='student'?'practical':'cases'}));}}><Stethoscope size={15}/><span>Clinical</span></Button>
     <Button variant="ghost" aria-label="Color-code structures" aria-pressed={!!appearance.colorCoded} onClick={()=>updateAppearance({colorCoded:!appearance.colorCoded})}><Palette size={15}/><span>Color</span></Button>
-    <Button variant="ghost" aria-label="Anatomical navigation" aria-pressed={navigator} onClick={()=>{cancelPointerTool();setNavigator(v=>!v);}}><ListTree size={15}/><span>Explore</span></Button>
+    <Button variant="ghost" aria-label="Anatomical navigation" aria-pressed={navigator} onClick={()=>{cancelPointerTool();setNavigator(v=>!v);}}><ListTree size={15}/><span>Hierarchy</span></Button>
     <Button variant="ghost" aria-label="Open workspace" onClick={openWorkspace}><FolderOpen size={15}/><span>Workspace</span></Button>
     {presenting&&<Button variant="ghost" onClick={()=>setPresenting(false)}>Exit presentation</Button>}
    </nav>
@@ -627,23 +623,23 @@ export default function Home(){
   {interfaceSettings.right&&!details&&!compare&&!presenting&&<aside className="reference-panel" aria-label="Model information">
    <header><Info size={16}/><h2>Inspector</h2></header>
    <div className="reference-body">
-    <span className="reference-category">Reference model</span>
+    <span className="reference-category">Active model</span>
     <h3>{model?.title??'Anatomical model'}</h3>
-    {model&&<p>{model.source}</p>}
-    <dl><dt>Modeled pieces</dt><dd>{atlas?.parts.length.toLocaleString()??'—'}</dd>
-     <dt>Named concepts</dt><dd>{atlas?.concepts.length.toLocaleString()??'—'}</dd></dl>
-    <p>{chosen&&selectedParts.length>0?`Active selection: ${chosen.name} (${selectedParts.length.toLocaleString()} ${selectedParts.length===1?'piece':'pieces'}).`:'Click any 3D structure to inspect its anatomy, isolate it, or view relationships.'}</p>
-    <div className="reference-actions">
+
+    <dl><div><dt>Pieces</dt><dd>{atlas?.parts.length.toLocaleString()??'—'}</dd></div>
+     <div><dt>Concepts</dt><dd>{atlas?.concepts.length.toLocaleString()??'—'}</dd></div></dl>
+    <p>{chosen&&selectedParts.length>0?`Active selection: ${chosen.name} (${selectedParts.length.toLocaleString()} ${selectedParts.length===1?'piece':'pieces'}).`:'Select a structure in the viewer to inspect it, isolate it or explore its connections.'}</p>
+    <nav className="reference-actions" aria-label="Inspector shortcuts">
      {chosen&&selectedParts.length>0&&<button type="button" className="reference-primary-link" onClick={()=>setDetails(true)}>View structure details <ArrowUpRight size={14}/></button>}
-     <button type="button" onClick={()=>navigate('library')}>Regional 3D modules <ArrowUpRight size={14}/></button>
-     <button type="button" onClick={()=>setWorkbench({open:true,tab:'cases'})}>Clinical cases &amp; consult <ArrowUpRight size={14}/></button>
-     <button type="button" onClick={()=>setWorkbench({open:true,tab:'practical'})}>3D lab practical <ArrowUpRight size={14}/></button>
-     <button type="button" onClick={()=>openPanel('search')}>Find a structure <ArrowUpRight size={14}/></button>
-     <button type="button" onClick={()=>{cancelPointerTool();setNavigator(true);}}>Explore hierarchy <ArrowUpRight size={14}/></button>
-     <button type="button" onClick={openComparison}>Compare models <ArrowUpRight size={14}/></button>
-     <button type="button" onClick={openAbout}>Source &amp; credits <ArrowUpRight size={14}/></button>
-     {!guideSeen&&<button type="button" onClick={()=>setQuickStart(true)}>Quick start <ArrowUpRight size={14}/></button>}
-    </div>
+     <button type="button" onClick={()=>navigate('library')}><Grid2X2 size={17}/>Regional 3D modules <ArrowUpRight size={14}/></button>
+     <button type="button" onClick={()=>setWorkbench({open:true,tab:'cases'})}><Stethoscope size={17}/>Clinical cases &amp; consult <ArrowUpRight size={14}/></button>
+     <button type="button" onClick={()=>setWorkbench({open:true,tab:'practical'})}><Activity size={17}/>3D lab practical <ArrowUpRight size={14}/></button>
+     <button type="button" onClick={()=>openPanel('search')}><Search size={17}/>Find a structure <ArrowUpRight size={14}/></button>
+     <button type="button" onClick={()=>{cancelPointerTool();setNavigator(true);}}><ListTree size={17}/>Explore hierarchy <ArrowUpRight size={14}/></button>
+     <button type="button" onClick={openComparison}><Columns2 size={17}/>Compare models <ArrowUpRight size={14}/></button>
+     <button type="button" onClick={openAbout}><Info size={17}/>Source &amp; credits <ArrowUpRight size={14}/></button>
+     {!guideSeen&&<button type="button" onClick={()=>setQuickStart(true)}><BookOpen size={17}/>Quick start <ArrowUpRight size={14}/></button>}
+    </nav>
    </div>
   </aside>}
   {interfaceSettings.dock&&interfaceSettings.tools.length>0&&!compare&&!presenting&&(interfaceSettings.dockPosition!=='bottom'||interfaceSettings.vertical)&&<nav className="atlas-tool-dock glass" aria-label="Quick tools"
@@ -680,7 +676,7 @@ export default function Home(){
   <footer className="studio-footer"><span>{state.explode>.8?'Drag to pan':'Drag to orbit'} <b>·</b> Pinch to zoom <b>·</b> Tap to inspect</span><Button variant="ghost" onClick={()=>{setDetails(false);setPanel(null);setAbout(true);}}>Source & credits <ArrowUpRight size={12}/></Button></footer>
   {progress<100&&!error&&<div className="loading glass" role="status"><Activity size={18}/><div><strong>Preparing the anatomy</strong><span>{progress}% · {atlas?'Loading visible anatomy':'Loading catalogue'}</span><progress aria-label="Loading visible anatomy" max={100} value={progress}/></div></div>}
   {error&&<div className="loading glass error" role="alert"><p>{error}</p><Button variant="ghost" onClick={()=>atlas?setRetry(n=>n+1):location.reload()}>Retry</Button><Button variant="ghost" onClick={()=>setOfflineOpen(true)}>Offline library</Button></div>}
-  <Sheet open={details&&selectedParts.length>0} modal={false} disablePointerDismissal onOpenChange={setDetails}><SheetContent initialFocus={detailTitle} className={`detail-sheet glass ${state.isolate?'is-isolated':''}`} showCloseButton={true}><div className="detail-header"><div className="detail-accent" style={{background:system?.color}}/><div className="eyebrow">{selectedSystems.length>1?`${selectedSystems.length} ANATOMICAL SYSTEMS`:system?.name??'ANATOMY'}</div><SheetTitle ref={detailTitle} tabIndex={-1} className="structure-title">{chosen?.name}</SheetTitle><Button variant="ghost" className="bookmark-control" aria-pressed={bookmarked} onClick={toggleBookmark}><Bookmark size={15}/>{bookmarked?'Bookmarked':'Bookmark structure'}</Button></div><div className="detail-scroll" key={`${chosen?.id}-${state.isolate}`}><SheetDescription className="structure-description">{chosen?.description||(chosen&&selected?(EXPLANATIONS[chosen.name.toLowerCase()]??(selectedSystems.length>1?`Includes ${selectedParts.length.toLocaleString()} modeled pieces across ${selectedSystems.map(s=>s.name.toLowerCase()).join(', ')}.`:explanation(chosen.name,selected.system))):'')||'Anatomical name and geometry from the reference dataset.'}</SheetDescription>{chosen&&<span className="context-note">{chosen.review?.replaceAll('-',' ')??'Pending medical review'}{!chosen.description&&!EXPLANATIONS[chosen.name.toLowerCase()]&&selectedSystems.length===1?' · System overview':''}{chosen.latin?' · '+chosen.latin:''}</span>}{chosen&&selected&&<Suspense fallback={null}><ClinicalInspectorCard role={role} name={chosen.name} system={selected.system} parts={atlas?.parts??[]} selectedIds={state.selected} onPickPart={(id,add)=>choosePart(id,add)} onOpenConsult={()=>{setDetails(false);setWorkbench({open:true,tab:'consult'});}}/></Suspense>}<dl className="atlas-detail-fields">
+  <Sheet open={details&&selectedParts.length>0} modal={false} disablePointerDismissal onOpenChange={setDetails}><SheetContent initialFocus={detailTitle} className={`detail-sheet glass ${state.isolate?'is-isolated':''}`} showCloseButton={true}><div className="detail-header"><div className="detail-accent" style={{background:system?.color}}/><div className="eyebrow">{selectedSystems.length>1?`${selectedSystems.length} ANATOMICAL SYSTEMS`:system?.name??'ANATOMY'}</div><SheetTitle ref={detailTitle} tabIndex={-1} className="structure-title">{chosen?.name}</SheetTitle><Button variant="ghost" className="bookmark-control" aria-pressed={bookmarked} onClick={toggleBookmark}><Bookmark size={15}/>{bookmarked?'Bookmarked':'Bookmark structure'}</Button></div><div className="detail-scroll" key={`${chosen?.id}-${state.isolate}`}><SheetDescription className="structure-description">{chosen?.description||(chosen&&selected?(EXPLANATIONS[chosen.name.toLowerCase()]??(selectedSystems.length>1?`Includes ${selectedParts.length.toLocaleString()} modeled pieces across ${selectedSystems.map(s=>s.name.toLowerCase()).join(', ')}.`:explanation(chosen.name,selected.system))):'')||'Anatomical name and geometry from the reference dataset.'}</SheetDescription>{chosen&&<span className="context-note">{chosen.review?.replaceAll('-',' ')??'Pending medical review'}{!chosen.description&&!EXPLANATIONS[chosen.name.toLowerCase()]&&selectedSystems.length===1?' · System overview':''}{chosen.latin?' · '+chosen.latin:''}</span>}{chosen&&selected&&<Suspense fallback={null}><ClinicalInspectorCard name={chosen.name} system={selected.system} parts={atlas?.parts??[]} selectedIds={state.selected} onPickPart={(id,add)=>choosePart(id,add)} onOpenConsult={()=>{setDetails(false);setWorkbench({open:true,tab:'consult'});}}/></Suspense>}<dl className="atlas-detail-fields">
    <dt>Dataset</dt><dd>{model?.source??'Unavailable'}</dd><dt>Display system</dt><dd>{selectedSystems.length?selectedSystems.map(s=>s.name).join(', '):'Unavailable'}</dd>
    <dt>Body region</dt><dd>{selectedRegions.length?selectedRegions.map(r=>r.name).join(', '):'Not specified in source metadata'}</dd>
    <dt>Laterality</dt><dd>{resolveLaterality(chosen,selectedParts)}</dd>
@@ -782,10 +778,10 @@ export default function Home(){
   </div>
   {screen!=='viewer'&&<CatalogScreen key={screen} screen={screen} modelId={modelId} atlas={atlas} activeModuleId={activeModule?.id} models={catalog} counts={counts}
    search={search} bookmarks={bookmarks} recent={recent} sessions={sessions} guides={guides} navigate={navigate} openStructure={openStructure}
-   openModule={openClinicalModule} openClinical={()=>{navigate('viewer');setWorkbench({open:true,tab:role==='consult'?'consult':role==='student'?'practical':'cases'});}}
+   openModule={openClinicalModule} openClinical={()=>{navigate('viewer');setWorkbench({open:true,tab:'cases'});}}
    openGuide={guide=>{navigate('viewer');explore(guide.group,guide,0);}}
-   openModel={id=>{navigate('viewer');setModelId(id);}}
-   openSystem={id=>{navigate('viewer');selectLayers([id]);}}
+   openModel={id=>setModelId(id)}
+   openSystem={id=>{navigate('viewer');reset();selectLayers([id]);setState(s=>({...s,fitVisible:(s.fitVisible??0)+1}));}}
    openSession={item=>{navigate('viewer');loadWorkspace(item.workspace);}}/>}
   {quickStart&&<Suspense fallback={null}><QuickStart close={closeGuide}/></Suspense>}
   {commandsOpen&&<AtlasCommands search={search} commands={commands} onClose={()=>setCommandsOpen(false)} onSelect={concept=>{navigate('viewer');choose(concept);}}/>}

@@ -4,13 +4,13 @@ import type {ResolvedClinicalModule} from './clinical-modules';
 import {fitCameraBounds} from './camera-math';
 import {sectionEquations} from './scene-options';
 import {streamGeometry} from './geometry-stream';
-import {classifyTissue,clinicalColorForPart,computeVertexCavity,TISSUE_SRGB} from './tissue-material';
+import {surfaceTissue,clinicalColorForPart,computeVertexCavity,TISSUE_SRGB} from './tissue-material';
 
 const thumbCache=new Map<string,string>();
 
 function partVertexColors(part:Part,cavity:Float32Array,colorCoded?:boolean):Float32Array {
  const out=new Float32Array(part.vertexCount*3);
- const c=new T.Color(colorCoded?clinicalColorForPart(part):TISSUE_SRGB[classifyTissue(part)]);
+ const c=new T.Color(colorCoded?clinicalColorForPart(part):TISSUE_SRGB[surfaceTissue(part)]);
  const rgb:[number,number,number]=[c.r,c.g,c.b];
  for(let i=0;i<part.vertexCount;i++){
   const ao=.38+.74*cavity[i];
@@ -23,11 +23,11 @@ function partVertexColors(part:Part,cavity:Float32Array,colorCoded?:boolean):Flo
 
 function viewDirection(view:View):T.Vector3 {
  switch(view){
-  case 'front': return new T.Vector3(0,.05,1).normalize();
-  case 'back': return new T.Vector3(0,.05,-1).normalize();
-  case 'side': return new T.Vector3(1,.05,.18).normalize();
-  case 'superior': return new T.Vector3(0,1,.22).normalize();
-  default: return new T.Vector3(.55,.18,.82).normalize();
+  case 'front': return new T.Vector3(0,.02,1).normalize();
+  case 'back': return new T.Vector3(0,.02,-1).normalize();
+  case 'side': return new T.Vector3(1,.02,0).normalize();
+  case 'superior': return new T.Vector3(0,1,.005).normalize();
+  default: return new T.Vector3(.35,.06,1).normalize();
  }
 }
 
@@ -51,8 +51,16 @@ export function renderModuleThumbnails(
  }catch{
   return()=>{};
  }
- renderer.setSize(240,180,false);
- renderer.setClearColor('#04060a');
+ const width=420,height=315;
+ renderer.setSize(width,height,false);
+ // Read a completed GPU frame before disposing the per-module geometry.
+ const pixels=new Uint8Array(width*height*4);
+ const preview=document.createElement('canvas');
+ preview.width=width;preview.height=height;
+ const context=preview.getContext('2d');
+ if(!context){renderer.dispose();return()=>{};}
+ const frame=context.createImageData(width,height);
+ renderer.setClearColor('#112a35');
  renderer.outputColorSpace=T.SRGBColorSpace;
  renderer.toneMapping=T.ACESFilmicToneMapping;
  renderer.toneMappingExposure=1.18;
@@ -118,7 +126,14 @@ export function renderModuleThumbnails(
   if(fit){camera.position.copy(fit.position);camera.lookAt(fit.target);camera.updateMatrixWorld();}
   renderer.render(scene,camera);
   try{
-   const url=renderer.domElement.toDataURL('image/webp',.84);
+   const gl=renderer.getContext();
+   gl.readPixels(0,0,width,height,gl.RGBA,gl.UNSIGNED_BYTE,pixels);
+   const stride=width*4;
+   for(let row=0;row<height;row++){
+    frame.data.set(pixels.subarray(row*stride,(row+1)*stride),(height-row-1)*stride);
+   }
+   context!.putImageData(frame,0,0);
+   const url=preview.toDataURL('image/webp',.9);
    thumbCache.set(atlasKey+':'+mod.id,url);
    onThumbnail(mod.id,url);
   }catch{/* software headless canvas might disallow export */}

@@ -47,7 +47,7 @@ export function publishOffline(out, publicDir, catalog, bundle, appVersion) {
  }
  const plan = {schema:1,appVersion,attributionNotice,packages,files:Object.fromEntries(geometry)};
  writeFileSync(join(out, 'offline-packages.json'), JSON.stringify(plan));
- const shellPaths = ['/index.html','/offline-packages.json','/manifest.webmanifest','/favicon.svg','/atlas-skeleton.webp',
+ const shellPaths = ['/index.html','/offline-packages.json','/manifest.webmanifest','/favicon.svg','/atlas-skeleton.webp','/atlas-bust.webp',
   '/ATTRIBUTION.md','/THIRD_PARTY_LICENSES.md','/medical-modules.json',...icons.map(name=>'/' + name),...metadata,
   ...Object.keys(bundle).filter(name=>name.startsWith('assets/')).map(name=>'/' + name)];
  // Some Vite plugins emit workers outside Rollup's output bundle.

@@ -1,3 +1,4 @@
+import {resolveClinicalModules} from '../app/clinical-modules.ts';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {classifyTissue,surfaceTissue,clinicalColorForPart,TissueKind} from '../app/tissue-material.ts';
@@ -15,6 +16,32 @@ validateCatalog(catalog);
 assert.ok(catalog.models.length>=1);
 for(const model of catalog.models){
  const atlas=JSON.parse(fs.readFileSync('public'+model.manifest));
+ const views=resolveClinicalModules(atlas);
+ const partsById=new Map(atlas.parts.map(p=>[p.id,p]));
+ const viewParts=id=>views.find(view=>view.id===id)?.partIds.map(key=>partsById.get(key));
+ for(const view of views){
+  const ids=new Set(view.partIds);
+  const visible=partVisibility({visible:view.systems,scope:view.partIds,selected:[],isolate:false});
+  assert.deepEqual(atlas.parts.filter(visible).map(p=>p.id),view.partIds,view.id);
+  assert.equal(ids.size,view.partIds.length);
+  for(const part of viewParts(view.id)){
+   if(view.group.endsWith('LIMBS'))assert.doesNotMatch(part.name,/\bright\b/i);
+   if(view.group==='LOWER LIMBS')assert.doesNotMatch(part.name,/finger|thumb|hand|wrist|carpal|uterus|ovary|perineal|forearm|sacrum/i);
+   if(view.id.endsWith('-bones')||view.id==='pelvis-osteology')assert.equal(part.system,'skeletal',part.name);
+   if(view.id.startsWith('skull-'))assert.doesNotMatch(part.name,/vertebra|hyoid|artery|vein/i);
+  }
+ }
+ if(model.id==='male'){
+  assert.equal(viewParts('hand-bones').length,27);
+  assert.ok(viewParts('hand-bones').some(p=>p.name==='Left trapezoid'));
+  assert.ok(viewParts('lower-limb-bones').some(p=>p.name==='Left femur'));
+  assert.deepEqual(viewParts('skull-complete'),viewParts('skull-colored'));
+ }else if(model.id==='female'){
+  assert.equal(viewParts('pelvis-osteology'),undefined);
+  assert.equal(viewParts('skull-complete'),undefined);
+  assert.ok(viewParts('lower-limb-ligaments').some(p=>/cruciate ligament/i.test(p.name)));
+ }
+ console.log(model.id,views.length,'regional selections verified');
  for(const p of atlas.parts){
   if(p.system==='arterial')assert.doesNotMatch(p.name,/\bveins?\b/i);
   if(p.system==='venous')assert.doesNotMatch(p.name,/\bartery\b/i);
