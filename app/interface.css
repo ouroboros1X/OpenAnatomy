@@ -41,7 +41,7 @@ html[data-atlas-theme] a{color:var(--ha-link)}
 }
 .studio-header button:hover,.reference-panel button:hover,.catalog-container button:hover,.studio-dialog button:hover,.settings-file:hover{background:var(--ha-raised);border-color:var(--ha-border)}
 .studio-header .atlas-brand{font-size:.98rem;font-weight:680;letter-spacing:-.025em;white-space:nowrap;padding-inline:4px;gap:8px}
-.atlas-brand svg{color:var(--ha-accent-ink);background:var(--ha-accent);width:34px;height:34px;border-radius:10px;padding:4px}
+.atlas-brand img{width:36px;height:36px;flex:none}
 .atlas-wordmark{display:inline-flex;align-items:baseline;gap:7px}
 .atlas-wordmark strong{font-family:var(--ha-font-display);font-weight:700;font-size:1.21rem;letter-spacing:-.04em;color:var(--ha-text)}
 .studio-kbd-wrap{display:inline-flex;align-items:center;margin-left:4px}
@@ -469,7 +469,7 @@ html[data-atlas-theme] .scene .structure-labels span{color:var(--ha-text);backgr
 @media(max-width:580px){
  .studio-header{gap:8px}
  .studio-header .atlas-brand{padding-inline:0;font-size:.9rem;gap:5px}
- .atlas-brand svg{width:20px;height:20px}
+ .atlas-brand img{width:28px;height:28px}
  .studio-tabs{gap:0;margin-left:auto}
  .studio-tabs button,.studio-header-actions button{padding-inline:6px;min-height:34px;font-size:.72rem;gap:4px}
  .studio-tabs button svg,.studio-header-actions .command-trigger :is(span,kbd){display:none}

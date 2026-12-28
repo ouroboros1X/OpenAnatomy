@@ -1,7 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
- <rect width="48" height="48" rx="11" fill="#191c27"/>
- <g transform="translate(8 8)" fill="none" stroke="#b6b2ff" stroke-width="1.8" stroke-linejoin="round">
-  <path d="M16 3 28 10v12l-12 7L4 22V10L16 3Z"/>
-  <path d="M4 10l12 7 12-7M16 17v12M10 6.5l12 7V20"/>
- </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+ <defs>
+  <linearGradient id="sea" x2=".85" y2="1">
+   <stop stop-color="#098678"/><stop offset="1" stop-color="#07394a"/>
+  </linearGradient>
+ </defs>
+ <rect width="48" height="48" rx="13" fill="url(#sea)"/>
+ <circle cx="24" cy="12.4" r="4.2" fill="#97f5d6"/>
+ <path fill="white" d="M8 14.2Q6.7 11.8 9.5 12.7Q24 23 38.5 12.7Q41.3 11.8 40 14.2L30 24Q28.8 25.3 29.8 27.6L35.2 38Q35.8 39.6 34 39.6H30.7Q29.4 39.6 28.8 38.3L24 28.6L19.2 38.3Q18.6 39.6 17.3 39.6H14Q12.2 39.6 12.8 38L18.2 27.6Q19.2 25.3 18 24Z"/>
+ <path d="M22.3 22.2h3.4M23 25.7h2" stroke="#086660" stroke-width="1.7" stroke-linecap="round"/>
 </svg>

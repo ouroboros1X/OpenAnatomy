@@ -12,18 +12,10 @@ export interface StructureLink {model:string;id:string;name:string}
 export interface CommandItem {key:string;label:string;hint?:string;run:()=>void}
 export type SearchStructures=(query:string,filters?:{system?:SystemId;region?:Region;side?:'left'|'right'})=>Concept[];
 
-export function AtlasMark() {
- return <svg viewBox="0 0 32 32" width="22" height="22" fill="none" aria-hidden="true">
-  <circle cx="16" cy="16" r="12.5" stroke="currentColor" strokeWidth="1.35"/>
-  <circle cx="16" cy="16" r="4.5" stroke="currentColor" strokeWidth="1.35"/>
-  <path d="M16 2.5v5.5M16 24v5.5M2.5 16H8M24 16h5.5M8.2 8.2l3.4 3.4M20.4 20.4l3.4 3.4M23.8 8.2l-3.4 3.4M11.6 20.4l-3.4 3.4" stroke="currentColor" strokeWidth="1.25" strokeLinecap="round"/>
- </svg>;
-}
-
 export function StudioHeader({screen,navigate,openCommands,settings,study,openClinical}:{screen:StudioScreen;navigate:(screen:StudioScreen)=>void;openCommands:()=>void;settings:()=>void;study:()=>void;openClinical:()=>void}) {
  return <header className="studio-header">
   <button type="button" className="atlas-brand" aria-label="Human Atlas home" onClick={()=>navigate('home')}>
-   <AtlasMark/>
+   <img src="/favicon.svg" width="36" height="36" alt=""/>
    <span className="atlas-wordmark">
     <strong>Human Atlas</strong>
    </span>

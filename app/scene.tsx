@@ -85,7 +85,7 @@ export default function AnatomyScene({atlas,state,onSelect,onProgress,onError,ca
   }
   camera.position.set(1.4,1.05,3.6);controls.target.set(0,.85,0);
   controls.enableDamping=true;controls.dampingFactor=.085;controls.minDistance=.008;controls.maxDistance=40;
-  controls.minZoom=.05;controls.maxZoom=95;controls.maxPolarAngle=Math.PI-.002;
+  controls.minZoom=.05;controls.maxZoom=95;controls.maxPolarAngle=Math.PI/2;
   controls.touches.TWO=null;
   const inputPosition=new T.Vector3(),inputTarget=new T.Vector3(),inputRotation=new T.Quaternion();
   let inputZoom=NaN;
@@ -665,6 +665,9 @@ export default function AnatomyScene({atlas,state,onSelect,onProgress,onError,ca
     opacityTexture.needsUpdate=true;
     partTexture.needsUpdate=true;selectionTexture.needsUpdate=true;markerGeometry.attributes.position.needsUpdate=true;lastState=s;lastExtent=amount;dirty=true;
    }
+   // Keep the standing model upright. Isolated anatomy still needs inferior views.
+   const freeOrbit=isolated||!!s.scope?.length||s.view==='inferior';
+   controls.maxPolarAngle=freeOrbit?Math.PI-.002:Math.PI/2;
    const previous=previousCameraState;
    const wasIsolated=!!previous?.isolate&&!previous?.previewIsolation;
    const entering=isolated&&!wasIsolated;
@@ -750,7 +753,10 @@ export default function AnatomyScene({atlas,state,onSelect,onProgress,onError,ca
     else wheel.remaining=0;
    }
    applyPinch();
-   controls.enableRotate=amount<.8;controls.mouseButtons.LEFT=amount<.8?T.MOUSE.ROTATE:T.MOUSE.PAN;controls.touches.ONE=amount<.8?T.TOUCH.ROTATE:T.TOUCH.PAN;ground.visible=platform.visible=ring.visible=innerRing.visible=amount<.5&&!s.isolate;markers.visible=amount>.75;controls.autoRotate=controls.enabled&&s.rotate&&!s.isolate&&amount<.4&&!transition&&!pinch&&(!wheel||performance.now()-wheel.last>180);controls.autoRotateSpeed=.65;controls.update();if(controls.autoRotate)dirty=true;
+   controls.enableRotate=amount<.8;controls.mouseButtons.LEFT=amount<.8?T.MOUSE.ROTATE:T.MOUSE.PAN;controls.touches.ONE=amount<.8?T.TOUCH.ROTATE:T.TOUCH.PAN;markers.visible=amount>.75;controls.autoRotate=controls.enabled&&s.rotate&&!s.isolate&&amount<.4&&!transition&&!pinch&&(!wheel||performance.now()-wheel.last>180);controls.autoRotateSpeed=.65;controls.update();if(controls.autoRotate)dirty=true;
+   // The platform is decorative. Never draw its underside through the feet.
+   const showStage=amount<.5&&!s.isolate&&camera.position.y>0&&camera.position.y>controls.target.y;
+   ground.visible=platform.visible=ring.visible=innerRing.visible=showStage;
    const capture=options?.exportRequest;
    const exporting=capture&&capture!==lastExport;
    if(dirty||exporting){
